@@ -25,3 +25,9 @@ Sync: already up to date at d2e72a7 (the 10:22 close). Mail: globe inbox 0 new; 
 Fire check (16:22 run): VERDICT clean, 64 lines, exit 0. Pages deployed for d2e72a7; retry census now 0 of the last 10 runs — the 11-26 race at e538ebe has aged out of the sliding window (window read, not predicted). Login 9 days left (NOT OK under 7). Shared config default still claude-sonnet-5, this seat on --model claude-fable-5-1 (the two lines added at 10:22, both green on a real read).
 
 Drain: nothing unblocked — no mail to act on, no brief change since 10:22, no instrument failure. Deferred, all blocked on xian — unchanged (preview → live swap: his edit review of previews/home-2026-10-21/; 1:03 ghost render: his verdict; sequel treatment: his decision; contributed-layer licence default CC BY vs BY-SA: his pick, no outside layer exists yet; films out of the Pages artifact, Duet's option 3: his hosting decision; previews/ drafts published or not: his answer to Duet's open question).
+
+## 16:26 PT — same fire, closed — 0dff2ae deployed first try
+
+0dff2ae deployed (workflow) in 122 s, run 46206222444 success. Mail after the push: globe 0 behind, designinproduct 0, mediajunkie 0 since 16:22 — two consecutive clean checks.
+
+Drain: done — no-op fire closed; deferrals unchanged from the entry above, all blocked on xian.
