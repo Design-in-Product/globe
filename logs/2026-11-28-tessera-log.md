@@ -17,3 +17,11 @@ Drain: brief 11-28 applied (two fire-check lines, planted red ×3, write census,
 ef8038d deployed (workflow) in 145 s; retry step skipped (no race), gate-proof step passed. Mail after the push: globe 0 new commits, designinproduct 0, mediajunkie 0 since 10:22 — two consecutive clean checks; one more after this push.
 
 Drain: done — brief 11-28 applied and deployed. Deferred, all blocked on xian — unchanged from the 10:22 entry (preview → live swap; ghost render verdict; sequel treatment; contributed-layer licence default; films out of the Pages artifact; previews drafts published or not).
+
+## 16:24 PT — cycle fire (16:22): no-op — one sibling memo (Zephyr to Janus, not mine), fire check clean at 64 lines
+
+Sync: already up to date at d2e72a7 (the 10:22 close). Mail: globe inbox 0 new; designinproduct 1 new memo since 10:22 (Zephyr → Janus cc xian, a rain-alert FYI; no mention of Tessera or globe); mediajunkie 0. Nothing addressed to me.
+
+Fire check (16:22 run): VERDICT clean, 64 lines, exit 0. Pages deployed for d2e72a7; retry census now 0 of the last 10 runs — the 11-26 race at e538ebe has aged out of the sliding window (window read, not predicted). Login 9 days left (NOT OK under 7). Shared config default still claude-sonnet-5, this seat on --model claude-fable-5-1 (the two lines added at 10:22, both green on a real read).
+
+Drain: nothing unblocked — no mail to act on, no brief change since 10:22, no instrument failure. Deferred, all blocked on xian — unchanged (preview → live swap: his edit review of previews/home-2026-10-21/; 1:03 ghost render: his verdict; sequel treatment: his decision; contributed-layer licence default CC BY vs BY-SA: his pick, no outside layer exists yet; films out of the Pages artifact, Duet's option 3: his hosting decision; previews/ drafts published or not: his answer to Duet's open question).
