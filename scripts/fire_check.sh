@@ -66,12 +66,34 @@ echo "fire check $(ts)"
 # seen. So every check's output is captured and the LAST line is a verdict
 # that counts the failure words, whatever filter sits in front of it.
 run_checks() {
+# Brief 11-29 (Klatch, Theseus unit-530 addendum): driving a frozen arm as a
+# child process to verify its output re-ran that arm's own writeFileSync calls
+# and overwrote the captures under test; the discipline and the hazard were one
+# action, and only a session-wrap git status saw it. This script drives five
+# children (two python checkers, the manifest derivation, the pointer check,
+# wait_pages) plus its own tee. The brief's assert runs here in-flight: the
+# tree's status before the checks must equal its status after them, read at
+# the sentinel below. Reach on 11-29: every open() in the children is a read or
+# an mkstemp outside the tree, and a real run's status matched before/after.
+st0=$(git status --porcelain -uall 2>/dev/null) || st0=$'\x01unmeasurable'
 
 echo "--- sync ---"
 # A fetch failure printed NOTHING here (planted 11-25: && skipped the merge
 # line, and the mail and brief blocks below read a stale origin/main as now).
 if git fetch -q origin 2>/dev/null; then git merge --ff-only origin/main 2>&1 | tail -1
 else echo "  sync: git fetch origin failed — the mail and brief blocks below read a stale origin/main (NOT OK)"; fi
+# Brief 11-29 (Pard, the Wedge restart): a seat restart starts a new transcript,
+# and a clean working tree says nothing about work the agent has not yet
+# written down — Wedge lost three sends and five edits behind a clean tree.
+# My handoff is the pushed log, so the residue a mid-fire restart or crash
+# leaves is exactly what git CAN see at the next fire's start: commits ahead
+# of origin/main and modified tracked paths. Either non-zero means the last
+# session ended before it pushed what it logged; read that before new work.
+ahead=$(git rev-list origin/main..HEAD --count 2>/dev/null) || ahead=""
+if dl=$(git status --porcelain -uno 2>/dev/null); then dirty=$(printf '%s\n' "$dl" | grep -c . || true); else dirty=""; fi
+if [ -z "$ahead" ] || [ -z "$dirty" ]; then echo "  in-flight: ahead count or tracked-path status could not be read — UNMEASURABLE (NOT OK)"
+elif [ "$ahead" -eq 0 ] && [ "$dirty" -eq 0 ]; then echo "  in-flight: 0 commits ahead of origin/main, 0 modified tracked paths — the last session pushed what it logged (a restart now loses transcript, not work)"
+else echo "  in-flight: $ahead commit(s) ahead of origin/main, $dirty modified tracked path(s) — work the last session left unpushed (restart or crash mid-fire); read and push it before new work (NOT OK)"; fi
 
 echo "--- mail (newest 3 per repo, read from origin/main) ---"
 # Sibling repos are read from Tessera's OWN clones in ~/globe-mail (fetch +
@@ -450,6 +472,14 @@ read -r tn tq tsp tctl tnames <<< "${census:-}"
 if [ -z "$census" ]; then echo "  tracked names: census did not run — UNMEASURABLE (NOT OK)"
 elif [ "${tctl:-0}" != 2 ]; then echo "  tracked names: classifier control read $tctl for a planted non-ASCII spaced name, expected 2 — the census is blind (NOT OK)"
 else echo "  tracked names: $tn tracked, $tq git would quote, $tsp with a space${tnames:+ ($tnames)} — the -z readers' live population (control: planted non-ASCII spaced name classified both, 2)"; fi
+# Brief 11-29 (Klatch): the status-after read, compared with st0 taken before
+# the sync. The comparer's control plants one extra status line and must see a
+# difference, so a 0-change verdict is not a broken compare.
+st1=$(git status --porcelain -uall 2>/dev/null) || st1=$'\x01unmeasurable'
+if [ "$st0" = "$st0"$'\n'"?? planted" ]; then echo "  tree during checks: comparer control read a planted extra status line as equal — the compare is blind (NOT OK)"
+elif [ "$st0" = $'\x01unmeasurable' ] || [ "$st1" = $'\x01unmeasurable' ]; then echo "  tree during checks: git status could not be read before or after the checks — UNMEASURABLE (NOT OK)"
+elif [ "$st0" = "$st1" ]; then echo "  tree during checks: status unchanged across the checks ($(printf '%s\n' "$st0" | grep -c .) path(s) before and after) — no child wrote into the tree (control: planted extra line reads as a change, 1)"
+else echo "  tree during checks: status changed while the checks ran — a child wrote into the tree (NOT OK):"; diff <(printf '%s\n' "$st0") <(printf '%s\n' "$st1") | grep '^[<>]' | head -5 | sed 's/^/    /'; fi
 # Completion sentinel: the verdict below requires this as the capture's last
 # line, so a check that aborts the function part-way cannot read as clean.
 echo "--- end of checks ---"
