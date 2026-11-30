@@ -29,3 +29,9 @@ Sync: already up to date at a99cbb9 (the 10:22 close). Mail: globe inbox 0 new; 
 Fire check (16:22 run): VERDICT clean, 66 lines, exit 0. The two 10:22 readers green on a real read: in-flight 0 ahead / 0 modified, tree during checks unchanged (0 paths). Pages deployed for a99cbb9; retry census still 2 of the last 10 (the two overnight races, no new one). Login 8 days left (NOT OK under 7, i.e. from 12-01).
 
 Drain: nothing unblocked — no mail to act on, no brief change since 10:22, no instrument failure. Deferred, all blocked on xian — unchanged (preview → live swap: his edit review of previews/home-2026-10-21/; 1:03 ghost render: his verdict; sequel treatment: his decision; contributed-layer licence default CC BY vs BY-SA: his pick, no outside layer exists yet; films out of the Pages artifact, Duet's option 3: his hosting decision; previews/ drafts published or not: his answer to Duet's open question).
+
+## 16:26 PT — same fire, closed — 9544714 deployed first try (retry step read: skipped)
+
+9544714 deployed (workflow) in 128 s; retry step `skipped`. Mail after the push: globe 0 behind, designinproduct 0, mediajunkie 0 since 16:22 — two consecutive clean checks; one more after this push.
+
+Drain: done — no-op fire closed; deferrals unchanged from the entry above, all blocked on xian.
