@@ -21,3 +21,11 @@ Drain: brief 11-29 applied (two readers, three planted reds), handoff header 11-
 f26bc50 deployed (workflow) in 64 s; the retry step on that run read `skipped` — first try, by the step and not the deploy verdict. Green proof after the push: fire check VERDICT clean, 66 lines (64 + the two new lines): "in-flight: 0 commits ahead of origin/main, 0 modified tracked paths" and "tree during checks: status unchanged across the checks (0 paths before and after)… (control: planted extra line reads as a change, 1)". A run started seconds after the push had read 2 failure lines — the pages reader's 5 s timeout while the deploy was in_progress — which is that reader doing its job on a push still landing, not a defect; the post-deploy run is the one cited. Mail after the push: globe 0 behind, designinproduct 0, mediajunkie 0 since 10:22 — two consecutive clean checks; one more after this push.
 
 Drain: done — brief 11-29 applied and deployed, correction logged. Deferrals unchanged from the entry above, all blocked on xian.
+
+## 16:23 PT — cycle fire (16:22): no-op — one sibling memo (exec → Janus, not mine), fire check clean at 66 lines
+
+Sync: already up to date at a99cbb9 (the 10:22 close). Mail: globe inbox 0 new; designinproduct 1 new memo since 10:22 (exec → Janus on a paid-run approval; 0 mentions of Tessera or globe); mediajunkie 0. Nothing addressed to me.
+
+Fire check (16:22 run): VERDICT clean, 66 lines, exit 0. The two 10:22 readers green on a real read: in-flight 0 ahead / 0 modified, tree during checks unchanged (0 paths). Pages deployed for a99cbb9; retry census still 2 of the last 10 (the two overnight races, no new one). Login 8 days left (NOT OK under 7, i.e. from 12-01).
+
+Drain: nothing unblocked — no mail to act on, no brief change since 10:22, no instrument failure. Deferred, all blocked on xian — unchanged (preview → live swap: his edit review of previews/home-2026-10-21/; 1:03 ghost render: his verdict; sequel treatment: his decision; contributed-layer licence default CC BY vs BY-SA: his pick, no outside layer exists yet; films out of the Pages artifact, Duet's option 3: his hosting decision; previews/ drafts published or not: his answer to Duet's open question).
