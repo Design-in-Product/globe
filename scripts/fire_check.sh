@@ -121,6 +121,24 @@ for r in mediajunkie designinproduct; do
   # always do (dispatch convention). My own outbound (tessera-to-) is excluded.
   git -C "$c" log origin/main --name-only --format= --diff-filter=A -n 40 -- docs/mail | awk 'NF && !seen[$0]++' \
     | naming_me_key | head -3 | sed "s|^docs/mail/|    naming me: |"
+  # Brief 11-30 (Klatch units 542-544): the filename key is a filter derived
+  # from the dispatch convention it measures — a memo addressed to me whose
+  # FILENAME does not carry my name is excluded by construction. Full-corpus
+  # read on 11-30: 1 of 1852 memos over both inboxes (the 10-30 xian-via-janus
+  # broadcast "to all points of contact", acted on then via the brief). So the
+  # complement is read each fire: the newest 40 added names the filename key
+  # misses have their frontmatter to:/cc: read for my name (n pinned at 40, so
+  # the per-item show is bounded, not O(inbox)). Control: planted frontmatter.
+  fm() { awk 'NR==1&&/^---/{f=1;next} f&&/^---/{exit} f'; }
+  tcctl=$(printf -- '---\nfrom: x\nto: tessera\n---\nbody tessera\n' | fm | grep -ciE '^(to|cc):.*tessera' || true)
+  hid=""; nmiss=0
+  while IFS= read -r f; do
+    [ -n "$f" ] || continue; nmiss=$((nmiss+1))
+    git -C "$c" show "origin/main:$f" 2>/dev/null | fm | grep -qiE '^(to|cc):.*tessera' && hid="$hid ${f#docs/mail/}"
+  done < <(git -C "$c" log origin/main --name-only --format= --diff-filter=A -n 40 -- docs/mail | awk 'NF && !seen[$0]++' | grep -viE 'tessera')
+  if [ "${tcctl:-0}" != 1 ]; then echo "    to:/cc: reader: control read $tcctl for a planted 'to: tessera' frontmatter, expected 1 — the reader is blind (NOT OK)"
+  elif [ -n "$hid" ]; then echo "    naming me in to:/cc: only (filename key misses these):$hid"
+  else echo "    to:/cc: reader: 0 of the $nmiss newest names the filename key misses carry my name in to:/cc: (control: planted frontmatter read, 1)"; fi
   # Positive control (brief 11-15, Klatch via Pard: a matcher that reported 0 of
   # 105 fires published as ok for 13 days because nothing read the match count).
   # The line above is silent when nothing names me — and equally silent when the
@@ -385,6 +403,19 @@ fi; rm -f "$st"
 if [ -z "$bulk" ]; then echo "  unignored bulk: none (every untracked path is small; the ignore list covers the rest)"
 elif [ "${bulk#UNMEASURABLE}" != "$bulk" ]; then echo "  unignored bulk: $bulk (NOT OK)"
 else echo "  UNIGNORED BULK (no .gitignore pattern covers these; add one before any git add .) (NOT OK):"; echo "$bulk" | sed 's/^/    /'; fi
+# Brief 11-30 (Klatch): the sweep above reads UNTRACKED paths only — tracked
+# bulk is excluded by construction, and tracked bulk is the publishing trap's
+# actual population (memory: globe-repo-publishing-trap). Read here, not
+# judged: .pages-exclude and the pre-commit size gate own it (32 files over
+# 5 MB, 755 MB, on 11-30 — films and .gpml). Growth is what to watch.
+# The awk prints the number of sizes it READ as well as the two totals: with
+# ls-files or stat producing nothing it printed "0 files, 0 MB" (planted
+# 11-30, crippled copy) — a null read continuing into a clean line (brief
+# 11-25). A tracked tree has files, so 0 sizes read is UNMEASURABLE, not 0.
+tbk=$(git ls-files -z 2>/dev/null | xargs -0 stat -f '%z' 2>/dev/null | awk '$1>5*1024*1024{n++; s+=$1} END{printf "%d %d %d", NR, n+0, s/1048576}')
+read -r tbr tbn tbm <<< "${tbk:-}"
+if [ -z "$tbk" ] || [ "${tbr:-0}" -eq 0 ]; then echo "  tracked bulk: ls-files or stat produced no sizes (read ${tbr:-0}) — UNMEASURABLE (NOT OK)"
+else echo "  tracked bulk: $tbn of $tbr tracked file(s) over 5 MB, $tbm MB — the published population the untracked sweep cannot see (.pages-exclude + size gate own it; 32 files, 755 MB on 11-30)"; fi
 # Verdict-key self-check (brief 11-20, Klatch unit-486). Every label in
 # FAIL_LABELS is compared with every other: one inside another would let a new
 # label double-count or shadow a line. The control constructs the collision
@@ -415,8 +446,13 @@ hi=$(printf '  something TIMEOUT here\n' | grep -cE "$FAILKEY" || true)
 # definition excluded) that carry a label word in a case the key misses — on
 # 11-26 exactly one, the healthy "unignored bulk: none" line; a failure emitter
 # in that set would be a real failure the verdict cannot see, hence NOT OK.
-miss=$(grep -nE '^[^#]*echo' "$0" | grep -vE 'FAIL_LABELS|FAILKEY|unignored bulk: none' | grep -iE "$FAILKEY" | grep -vE "$FAILKEY" | cut -d: -f1 | paste -sd, -)
-if [ "${lo:-9}" -eq 0 ] && [ "${hi:-0}" -eq 1 ] && [ -z "$miss" ]; then echo "  verdict key: case-sensitive — planted lowercase memo filename misses (0), uppercase label hits (1); reach: $lcase real inbox filename(s) carry a label word in lowercase, 0 own emitters a failure could hide in (1 healthy emitter excluded by name)"
+# Brief 11-30 (Klatch units 542-544): "emitters are echo lines" was a filter
+# derived from the construction it measures, and it excluded this script's
+# python print() and printf emitters by definition. Run unfiltered on 11-30:
+# 5 such lines, all carrying their label in the key's case (0 hidden); the
+# census now reads them too, so the 0 is a measurement and not a filter.
+miss=$(grep -nE '^[^#]*(echo|print\(|printf )' "$0" | grep -vE 'FAIL_LABELS|FAILKEY|unignored bulk: none' | grep -iE "$FAILKEY" | grep -vE "$FAILKEY" | cut -d: -f1 | paste -sd, -)
+if [ "${lo:-9}" -eq 0 ] && [ "${hi:-0}" -eq 1 ] && [ -z "$miss" ]; then echo "  verdict key: case-sensitive — planted lowercase memo filename misses (0), uppercase label hits (1); reach: $lcase real inbox filename(s) carry a label word in lowercase, 0 own emitters (echo, print, printf lines) a failure could hide in (1 healthy emitter excluded by name)"
 elif [ "${lo:-9}" -eq 0 ] && [ "${hi:-0}" -eq 1 ]; then echo "  verdict key: case-sensitive (planted: 0/1 as expected) but own emitter line(s) $miss carry a label word in a case the key misses — a failure printed there is invisible to the verdict (NOT OK)"
 else echo "  verdict key: planted lowercase filename matched $lo time(s), uppercase label $hi — the mail block could forge or hide a verdict (NOT OK)"; fi
 # Ignore-pattern census (brief 11-20, Klatch unit-487): a count of markers is
