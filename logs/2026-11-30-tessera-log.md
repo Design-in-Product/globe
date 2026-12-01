@@ -30,3 +30,9 @@ Sync: already up to date at 3bdde03 (the 10:22 close). Mail: globe inbox 0 new; 
 Fire check (16:22 run): VERDICT clean, 69 lines. Pages retry census 3 of the last 10 — the new one is run 46486529798 for 3bdde03, this morning's close commit: its retry fired and succeeded (recap this morning said so; the 10:22 close entry claimed only "deployed", true). Races since 11-22: 10 fired, retry 10/10; trigger for a pre-deploy wait unchanged. Login 7 days left (still reads clean; NOT OK once under 7, i.e. 12-01). The 11-30 readers green on a real read: to:/cc: 0 of 40 both inboxes (control 1), tracked bulk 32 of 4050 / 755 MB, tree unchanged, in-flight 0/0.
 
 Drain: nothing unblocked — no mail to act on, no brief change since 10:22, no instrument failure. Deferred, all blocked on xian — login re-login (his interactive step on Amber's shared ~/.claude; NOT OK from 12-01) and unchanged: preview → live swap (his edit review of previews/home-2026-10-21/); 1:03 ghost render (his verdict); sequel treatment (his decision); contributed-layer licence default CC BY vs BY-SA (his pick, no outside layer exists yet); films out of the Pages artifact, Duet's option 3 (his hosting decision); previews/ drafts published or not (his answer to Duet's open question).
+
+## 16:27 PT — same fire, closed — 5a9fc3e deployed first try (retry step read: skipped)
+
+5a9fc3e deployed (workflow) in 149 s; retry step `skipped`. Mail after the push: globe 0 behind, designinproduct 0, mediajunkie 0 since 16:22 — two consecutive clean checks; one more after this push.
+
+Drain: done — no-op fire closed; deferrals unchanged from the entry above, all blocked on xian (login re-login first).
