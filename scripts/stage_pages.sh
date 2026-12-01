@@ -21,6 +21,12 @@ dest=${1:?dest folder}
 cd "$(dirname "$0")/.."
 [ -e "$dest" ] && { echo "stage_pages: $dest exists — refusing to stage over it" >&2; exit 2; }
 excl=.pages-exclude
+# Brief 12-01 (Piper Morgan, Arch on #2452): a burn-down or exclusion list at
+# zero is the gate itself, not a file to delete — the only place a new entry
+# can go. Until 12-01 a MISSING list read here as zero rules and the stage
+# proceeded with the whole checkout (~809 MB, the 11-10 deploy failures) in
+# silence. Absent refuses; present-but-empty stages and says "0 rule(s)".
+[ -f "$excl" ] || { echo "stage_pages: $excl is missing — the exclusion gate itself is gone and the stage would be the whole checkout (~809 MB, the 11-10 deploy failures); restore it, empty if nothing is excluded (NOT OK)" >&2; exit 2; }
 rules=$(grep -vE '^[[:space:]]*(#|$)' "$excl" 2>/dev/null || true)
 nrules=$(printf '%s\n' "$rules" | grep -c . || true)
 # Brief 11-24 (Klatch units 509/510): git ls-files quotes a non-ASCII path

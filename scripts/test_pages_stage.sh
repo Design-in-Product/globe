@@ -15,6 +15,7 @@ cd "$(dirname "$0")/.."
 MSG_UNRES='not in the upload'
 MSG_STALE='matches no tracked file'
 MSG_NOPAGE='no .html page found'
+MSG_NOEXCL='exclusion gate itself is gone'
 pass=0; fail=0
 T=$(mktemp -d "${TMPDIR:-/tmp}/pages_stage.XXXXXX"); R="$T/repo"
 trap 'rm -rf "$T"' EXIT
@@ -98,6 +99,13 @@ stage 1 "$MSG_NOPAGE" "6: no html page is not a pass"
 # 7. dest exists: refused without touching it
 build; mkdir -p "$T/site7"; printf 'keep' > "$T/site7/marker"
 stage 2 "refusing to stage over" "7: existing dest refused" "$T/site7" && { [ "$(cat "$T/site7/marker")" = keep ] || bad "7: dest was touched"; }
+# 7b. .pages-exclude missing (brief 12-01): the gate itself is gone — refused
+#     (exit 2) rather than staging the whole checkout as "0 rules". A present
+#     but rule-less list must still stage (the file at zero is the gate).
+build; rm -f "$R/.pages-exclude"
+stage 2 "$MSG_NOEXCL" "7b: missing .pages-exclude must refuse"
+build; printf '# nothing excluded today\n' > "$R/.pages-exclude"
+stage 0 - "7c: present but rule-less .pages-exclude stages" && { printf '%s' "$LASTOUT" | grep -qE "excluded by 0 rule" || bad "7c: count line does not say 0 rules: $(printf '%s' "$LASTOUT" | head -1)"; }
 # 8. cripple: remove the gate call; case 2 must now STAGE
 build; printf '<video src="c.mp4"></video>' >> "$R/index.html"
 sed -i.bak '/check_pages_refs.py/d' "$R/scripts/stage_pages.sh" && rm -f "$R/scripts/stage_pages.sh.bak"
