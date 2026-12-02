@@ -97,10 +97,20 @@ while IFS= read -r t; do
   if [ "$(printf '%s\n' "$ns" | grep -c .)" -ne 1 ]; then gap "handoff states different case counts for $t ($(printf '%s' "$ns" | paste -sd, -)) — one is stale"; continue; fi
   n=$ns
   if [ ! -f "$t" ]; then gap "handoff names $t ($n cases) but no such script"; continue; fi
-  summ=$(bash "$t" 2>&1 | grep -oE '[0-9]+ passed, [0-9]+ failed' | tail -1)
-  if [ -z "$summ" ]; then gap "$t printed no 'P passed, F failed' summary — its $n-case claim is unmeasured"; continue; fi
+  # Brief 12-02 (Klatch, Daedalus unit-553): `npm test | tail` reports tail's
+  # exit, not the runner's — a failing suite reads green. Until 2026-12-02 this
+  # line was `bash "$t" 2>&1 | grep -o ... | tail -1`: the summary text was read
+  # and the suite's own exit code discarded in the pipe. Now the output is
+  # captured whole, the exit read beside it, and the two must agree: a suite
+  # that prints "0 failed" and exits non-zero (or the reverse) is a GAP by name,
+  # not a pass on whichever half happened to be read.
+  tout=$(bash "$t" 2>&1); trc=$?
+  summ=$(printf '%s\n' "$tout" | grep -oE '[0-9]+ passed, [0-9]+ failed' | tail -1)
+  if [ -z "$summ" ]; then gap "$t printed no 'P passed, F failed' summary (exit $trc) — its $n-case claim is unmeasured"; continue; fi
   pz=${summ%% passed*}; fz=${summ##*passed, }; fz=${fz%% failed}
-  if [ "$fz" -ne 0 ]; then gap "$t: $summ — the handoff presents it as a passing $n-case suite"
+  if [ "$fz" -eq 0 ] && [ "$trc" -ne 0 ]; then gap "$t: summary says $summ but the suite exited $trc — its exit and its summary disagree; neither is a pass"
+  elif [ "$fz" -ne 0 ] && [ "$trc" -eq 0 ]; then gap "$t: summary says $summ but the suite exited 0 — its exit and its summary disagree; the summary is the failure"
+  elif [ "$fz" -ne 0 ]; then gap "$t: $summ (exit $trc) — the handoff presents it as a passing $n-case suite"
   elif [ $((pz+fz)) -ne "$n" ]; then gap "handoff says $t has $n cases; it ran $((pz+fz)) ($summ) — typed figure is stale"
   else echo "    $t: $summ (handoff says $n cases)"; fi
 done < <(grep -oE '\`scripts/test_[a-z_]+\.sh\`' "$H" | tr -d '\`' | sort -u)
