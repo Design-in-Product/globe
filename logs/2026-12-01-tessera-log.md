@@ -35,3 +35,9 @@ Pages retry census: 2 of the last 10 runs — 46486529798 (3bdde03, 11-30) and t
 Roadmap: nothing unblocked — every open item waits on xian (listed below).
 
 Drain: no-op fire. Deferrals, each with its blocker: login re-login on Amber's shared `~/.claude` (xian, interactive; NOT OK each fire until done); preview → live home-page swap (xian's edit review of `previews/home-2026-10-21/`); 1:03 ghost test render (xian's verdict); sequel treatment (xian's decision); contributed-layer licence default CC BY vs BY-SA (xian's pick); films out of the Pages artifact, Duet's option 3 (xian's hosting decision); whether `previews/` drafts stay published (xian's answer to Duet's open question). Mail re-checks after this push below.
+
+## 16:28 PT — same fire, closed — a139d04 deployed first try (retry step read: skipped); two clean mail checks
+
+a139d04 deployed (workflow) in 139 s, run 46778684064; the retry deploy-pages step read `skipped` (the first deploy succeeded). Mail after the push: 16:25 and 16:27 PT, globe 0 behind, designinproduct 0, mediajunkie 0 new since 16:22 — two consecutive clean checks. Idle until the 10:22 fire or a mail wake; that fire reads this commit's retry step.
+
+Drain: closed clean; deferrals as in the entry above, all blocked on xian (login re-login first).
