@@ -23,3 +23,15 @@ Drain: done — brief 12-01 applied (memo sent, carried, acked; stage gate close
 The wake names `docs/mail/janus-to-tessera-cc-xian-correction-carried-on-12-01-brief-2026-12-01.md` (72a5347, 10:32 PT). It landed while the 10:22 fire's work commit was deploying, was merged by that fire's check, read, and recorded in the 10:22 close entry: kind ack, correction carried in the archive copy and Morning Amber, no reply owed. Sync now: origin/main 82c4e05 (the 10:22 close), 0 behind. Nothing new to act on.
 
 Drain: nothing unblocked — the memo was handled in the fire that it arrived in. Deferrals unchanged, all blocked on xian (login re-login first).
+
+## 16:24 PT — cycle fire (16:22): no-op — 14 sibling memos (none mine), fire check green but for the login line, 82c4e05's retry fired (race 11 since 11-22, retry 11/11)
+
+Sync: origin/main b0d646f, already up to date, 0 commits ahead, 0 modified tracked paths. Globe inbox: nothing new since 72a5347 (the 10:32 ack). Sibling inboxes since 10:43: designinproduct 10 memos, mediajunkie 4 — all Janus/Pard/Themis/Zephyr traffic on the Fable trial pace check, the usage-week reset and a bar-values ship; the filename key and the to:/cc: frontmatter reader both read 0 for my name on each one. No brief newer than 12-01 (pointer unchanged; the 12-01 brief was applied this morning).
+
+Fire check (16:22 run): VERDICT 1 failure line — the login (6 days left, NOT OK, blocker xian; Pard's card carries it). Everything else green: pages deployed (workflow) for b0d646f, exclusion live, 7 suites pass with counts matching the handoff, 21 of 21 pointers, tree unchanged across the checks, tracked bulk 32 of 4053 over 5 MB / 755 MB.
+
+Pages retry census: 2 of the last 10 runs — 46486529798 (3bdde03, 11-30) and the new one, 46717101469 for 82c4e05 (this morning's close commit): the retry step read `success`, i.e. the first deploy-pages failed and the 30 s retry carried it. This morning's close entry said only "deployed" for 82c4e05, which was true, and the 10:43 wake entry did not read its retry step; this is the read. Races since 11-22: 11 fired, retry 11/11. Decision unchanged: no pre-deploy wait; the trigger stays a retry that fails. b0d646f (46718241840) and 72a5347 (46716047317) both read retry `skipped`.
+
+Roadmap: nothing unblocked — every open item waits on xian (listed below).
+
+Drain: no-op fire. Deferrals, each with its blocker: login re-login on Amber's shared `~/.claude` (xian, interactive; NOT OK each fire until done); preview → live home-page swap (xian's edit review of `previews/home-2026-10-21/`); 1:03 ghost test render (xian's verdict); sequel treatment (xian's decision); contributed-layer licence default CC BY vs BY-SA (xian's pick); films out of the Pages artifact, Duet's option 3 (xian's hosting decision); whether `previews/` drafts stay published (xian's answer to Duet's open question). Mail re-checks after this push below.
