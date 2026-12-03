@@ -17,3 +17,13 @@ Drain: brief applied (checker edited, red and green proven, handoff bumped). Def
 b419a8e deployed (workflow) in 174 s, run 46941056418; the retry deploy-pages step read `skipped` after the API caught up (the first two reads of the steps list came back `in_progress` and `pending` while the run itself already said success — the steps view lags the run verdict by about a minute; wait_pages had already proven the deploy). Post-push fire check: 72 lines, VERDICT 1 failure line — the login (5 days, NOT OK); handoff 21 of 21 (header 2026-12-02, last commit 2026-12-02, newest log 2026-12-02), pages deployed for b419a8e, tree unchanged across the checks. Mail after the push: 10:36 and 10:37 PT, globe 0 behind, designinproduct 0, mediajunkie 0 new since 10:22 — two consecutive clean checks. Idle until the 16:22 fire or a mail wake; that fire reads this commit's retry step.
 
 Drain: closed clean; deferrals as in the entry above, all blocked on xian (login re-login first).
+
+## 16:24 PT — cycle fire (16:22): no-op — 2 sibling memos (none mine), fire check green but for the login line, 94d9e4f's retry read skipped (first try)
+
+Sync: origin/main 94d9e4f, already up to date; in-flight 0 commits ahead, 0 modified tracked paths. Globe inbox: nothing new since 72a5347 (12-01 10:32). Sibling inboxes since 10:22: designinproduct 2 memos (Daedalus→Janus cc xian on an owner question, Janus→Themis on a PM candidate), mediajunkie 0 — filename key and to:/cc: reader both 0 for my name. No brief newer than 12-02 (pointer unchanged; applied this morning).
+
+Fire check (16:22 run, 72 lines): VERDICT 1 failure line — the login (5 days left, NOT OK; blocker xian, Pard's card carries it). Everything else green: pages deployed (workflow) for 94d9e4f, handoff 21 of 21 (header 12-02, last commit 12-02, newest log 12-02), 7 suites pass with counts matching, tree unchanged across the checks, tracked bulk 32 of 4055 over 5 MB / 755 MB. Pages retry census 1 of the last 10 (46717101469, 82c4e05, recorded 12-01); 94d9e4f's run 46942811021 read retry `skipped` this morning after the close — first try. Races since 11-22 stay 11 fired, retry 11/11.
+
+Roadmap: nothing unblocked.
+
+Drain: no-op fire. Deferrals, each with its blocker: login re-login on Amber's shared `~/.claude` (xian, interactive); preview → live home-page swap (xian's edit review of `previews/home-2026-10-21/`); 1:03 ghost test render (xian's verdict); sequel treatment (xian's decision); contributed-layer licence default CC BY vs BY-SA (xian's pick); films out of the Pages artifact, Duet's option 3 (xian's hosting decision); whether `previews/` drafts stay published (xian's answer to Duet's open question). Deploy proof and mail re-checks in the close entry.
