@@ -43,8 +43,20 @@ crashes=0
 # docs/cpu-declarations.tsv. Warn, do not refuse: a missing row costs Pard a
 # red he has to read around, which is exactly what the declaration exists to
 # prevent — but it must never block a render on a convention outside this repo.
-declared=$(cd "$(dirname "$SCRIPT")/.." && git fetch -q origin 2>/dev/null; git show origin/main:docs/cpu-declarations.tsv 2>/dev/null | grep -v "^#" | awk -F"\t" -v now="$(TZ=America/Los_Angeles date +%Y-%m-%dT%H:%M)" '$1=="Blender" && $2 > now {n++} END{print n+0}')
-if [ "${declared:-0}" -eq 0 ]; then
+# Brief 12-03 (Weather, Zephyr a15332e): a fetch that fails and is read as an
+# empty result is a false signal downstream. Until 2026-12-03 this was one
+# pipeline — `git fetch; git show | grep | awk … END{print n+0}` — so a failed
+# fetch (stale origin/main) or an unreadable file both printed 0 and the line
+# below said "no live Blender row": absence and outage read the same, and the
+# operator re-declares into an outage. Now each read's exit is kept and an
+# unreadable state is named UNMEASURABLE, never 0.
+repo=$(cd "$(dirname "$SCRIPT")/.." && pwd)
+if ! git -C "$repo" fetch -q origin 2>/dev/null; then declared="UNMEASURABLE: git fetch origin failed"
+elif ! rows=$(git -C "$repo" show origin/main:docs/cpu-declarations.tsv 2>/dev/null); then declared="UNMEASURABLE: docs/cpu-declarations.tsv unreadable on origin/main"
+else declared=$(printf '%s\n' "$rows" | grep -v "^#" | awk -F"\t" -v now="$(TZ=America/Los_Angeles date +%Y-%m-%dT%H:%M)" '$1=="Blender" && $2 > now {n++} END{print n+0}'); fi
+if [ "${declared#UNMEASURABLE}" != "$declared" ]; then
+  echo "$(ts) WARNING: $declared — the declaration state is unknown, not absent (do not re-declare on this read; check the network and origin/main)" | tee -a "$LOG"
+elif [ "${declared:-0}" -eq 0 ]; then
   echo "$(ts) WARNING: no live Blender row in docs/cpu-declarations.tsv on origin/main — run scripts/declare_render.sh HOURS reason first (Pard, 10-04)" | tee -a "$LOG"
 else
   echo "$(ts) declared to cpu-hogs: $declared live Blender row(s) on origin/main" | tee -a "$LOG"
