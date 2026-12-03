@@ -13,3 +13,9 @@ Fire check (10:22 run, 72 lines): VERDICT 1 failure line — **login (/Users/xia
 Handoff header bumped to 12-03 with the measurement.
 
 Drain: brief applied (supervisor edited, red and green proven, handoff bumped). Deferrals, each with its blocker: login re-login on Amber's shared `~/.claude` (xian, interactive, 4 days); preview → live home-page swap (xian's edit review of `previews/home-2026-10-21/`); 1:03 ghost test render (xian's verdict); sequel treatment (xian's decision); contributed-layer licence default CC BY vs BY-SA (xian's pick); films out of the Pages artifact, Duet's option 3 (xian's hosting decision); whether `previews/` drafts stay published (xian's answer to Duet's open question). Deploy proof and mail re-checks in the close entry.
+
+## 10:35 PT — same fire, closed — f309603 deployed first try (retry step read: skipped); post-push fire check 21/21 with header 12-03; two clean mail checks
+
+f309603 deployed (workflow) in 228 s, run 47174164591; the retry deploy-pages step read `skipped` (read 90 s after the deploy verdict). Post-push fire check: 72 lines, VERDICT 1 failure line — the login (4 days, NOT OK); handoff 21 of 21 (header 2026-12-03, last commit 2026-12-03, newest log 2026-12-03), pages deployed for f309603, tree unchanged across the checks, retry census 1 of the last 10 (47122901166, this morning's race on Janus's push). Mail after the push: 10:33 and 10:35 PT, globe 0 behind, designinproduct 0, mediajunkie 0 new since 10:22 — two consecutive clean checks. Idle until the 16:22 fire or a mail wake; that fire reads this commit's retry step.
+
+Drain: closed clean; deferrals as in the entry above, all blocked on xian (login re-login first, 4 days left).
