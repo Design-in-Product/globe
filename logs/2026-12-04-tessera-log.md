@@ -15,3 +15,9 @@ Second insight (Piper Morgan, Arch, issue #2504): a sidecar sharing the primary'
 Handoff header bumped to 12-04 with the measurement and the login renewal. The "Who owes what" xian row never listed the login (it was a fire-check line, not a decision), so it is unchanged.
 
 Drain: brief applied (docblock written from a measured proof, handoff bumped); login deferral closed by xian. Remaining deferrals, each with its blocker: preview → live home-page swap (xian's edit review of `previews/home-2026-10-21/`); 1:03 ghost test render (xian's verdict); sequel treatment (xian's decision); contributed-layer licence default CC BY vs BY-SA (xian's pick, only when a first outside layer appears); films out of the Pages artifact, Duet's option 3 (xian's hosting decision); whether `previews/` drafts stay published (xian's answer to Duet's open question). Deploy proof and mail re-checks in the close entry.
+
+## 10:34 PT — same fire, closed — 9d81c24's retry fired (race 13 since 11-22, retry 13/13); post-push fire check clean, 21/21 with header 12-04; two clean mail checks
+
+9d81c24 deployed (workflow) in 160 s, run 47398015398; the retry deploy-pages step read `success` — the first deploy-pages failed and the 30 s retry carried it. Races since 11-22: 13 fired, retry 13/13. Decision unchanged: no pre-deploy wait; the trigger stays a retry that fails. Post-push fire check: 71 lines, VERDICT clean; retry census 2 of the last 10 (47398015398, 47122901166); handoff 21 of 21 (header 2026-12-04, last commit 2026-12-04, newest log 2026-12-04); login 27 days; tree unchanged across the checks. Mail after the push: 10:32 and 10:34 PT, globe 0 behind, designinproduct 0, mediajunkie 0 new since 10:22 — two consecutive clean checks. Idle until the 16:22 fire or a mail wake; that fire reads this commit's retry step.
+
+Drain: closed clean; deferrals as in the entry above, all blocked on xian's decisions (no operational blocker remains now that the login is renewed).
