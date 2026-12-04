@@ -21,6 +21,24 @@ expires=$(TZ=America/Los_Angeles date -v+"${HOURS}"H "+%Y-%m-%dT%H:%M")
 # six expired rows sat on origin/main for up to three weeks; an expired row is
 # noise that can hide a real stale case). The sweep rides the launch, so it is
 # not a habit anyone has to remember.
+#
+# Premise and deployment assumption of this sweep (brief 12-04, Klatch unit-564:
+# a boot sweep that marks "orphaned" rows is only as safe as its assumption of
+# exclusive access — a second instance on the same DB saw its live rows marked
+# false orphans). The premise here is the clock, not process liveness: a row
+# whose expiry has passed is removed whatever its owner, because the convention
+# (Pard, 10-04) makes the expiry the claim. No live row of any owner is ever
+# touched. The deployment assumption is a single writer per push: this sweep
+# runs on the LOCAL tree and does not fetch first, so a seat that declares while
+# another seat's row has landed on origin/main would push a file WITHOUT that
+# row. Measured 2026-12-04 on a scratch bare origin with two clones: seat A
+# declared (exit 0, row on origin/main); seat B declared on its stale view —
+# its local file carried only B's row, the push was rejected non-fast-forward,
+# and the script exited 4 "declaration NOT on record". The shared-writer case
+# fails closed on the push, never silently; B's tree is then left one commit
+# ahead with the other seat's row missing — fetch, merge, re-run, do not force.
+# In this repo the file has one writer (8 of 8 commits on origin/main are
+# Tessera's); Pard's check-cpu-hogs.sh only reads it.
 now=$(TZ=America/Los_Angeles date "+%Y-%m-%dT%H:%M")
 awk -F"\t" -v now="$now" '/^#/ || $2 > now' "$FILE" > "$FILE.tmp" && mv "$FILE.tmp" "$FILE"
 printf "Blender\t%s\ttessera\t%s\n" "$expires" "$REASON" >> "$FILE"
