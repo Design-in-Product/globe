@@ -55,3 +55,9 @@ Drain: closed clean; deferrals as in the entry above, all blocked on xian's deci
 Handoff: header bumped (evening clause) and the xian row gains the two new decisions. Deliveries, deploy proof and mail re-checks in the close entry.
 
 Drain: both requests answered in the wake (plan written; atlas found, read, assessed, proposed). Blocked, each with its blocker: clip production (xian's pick of the series, plan § 6); atlas takeover (xian's yes, and his word on v9.6.3 vs v10). Older deferrals unchanged, all on xian's decisions (listed in the 16:22 entry).
+
+## 18:17 PST — mail wake closed — both memos delivered (designinproduct 3a8586a atlas, d6587c1 clips); 394a405 deployed first try (128 s, run 47466135493, retry `skipped`), plan served 200; two clean mail checks
+
+Deliveries read back on designinproduct origin/main: `reply-tessera-to-xian-cc-duet-janus-dynamic-atlas-state-and-takeover-proposal-2026-12-04.md` (3a8586a) and `reply-tessera-to-xian-cc-duet-vertical-clips-plan-ready-2026-12-04.md` (d6587c1), both stamped 18:12 PT by mail-deliver. 394a405 deployed (workflow) in 128 s; the retry step read `skipped` — first try; `https://globe.dinp.xyz/docs/design/vertical-clips-plan-2026-12-04.md` answers 200. Races since 11-22 unchanged: 15 fired, retry 15/15. Mail after the deliveries: 18:15 and 18:17 PT, globe 0 behind, nothing addressed to me in designinproduct or mediajunkie since 18:04 — two consecutive clean checks. Idle until the 10:22 fire or a mail wake; that fire reads this commit's retry step.
+
+Drain: closed clean. Blocked: clip production (xian's pick, plan § 6); atlas takeover (xian's yes; v9.6.3 vs v10). Older deferrals unchanged, all on xian's decisions.
