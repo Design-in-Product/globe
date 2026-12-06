@@ -278,10 +278,16 @@ bash -n scripts/hooks/pre-commit 2>/dev/null || hv="${hv:+$hv; }pre-commit does 
 # The scheduler that wakes this seat (brief 11-01: a check needs a reader; the
 # LaunchAgent's own launchd logs are empty by design, so its state is read here,
 # by me, each fire). Fields from `launchctl list`: PID (or -), last exit, label.
+# Control (brief 12-06, Piper Morgan ADR-086: a gate whose trigger is never
+# reached is a facade — prove the failing branch is reachable, not just that the
+# logic is right): the same awk/parse is fed a planted "last exit 78" line and
+# must read 78, or the real reading is declared blind.
 la=$(launchctl list 2>/dev/null | awk '$3=="com.xian.tessera-cycle"{print $1" "$2}')
-if [ -z "$la" ]; then echo "  launchd: com.xian.tessera-cycle NOT LOADED — no fire will come (NOT OK)"
+lac=$(printf -- '- 78 com.xian.tessera-cycle\n' | awk '$3=="com.xian.tessera-cycle"{print $1" "$2}')
+if [ "${lac#* }" != 78 ]; then echo "  launchd: parse control read '${lac}' for a planted last-exit-78 line, expected 78 — the exit-code reader is blind (NOT OK)"
+elif [ -z "$la" ]; then echo "  launchd: com.xian.tessera-cycle NOT LOADED — no fire will come (NOT OK)"
 elif [ "${la#* }" != 0 ]; then echo "  launchd: com.xian.tessera-cycle loaded, last exit ${la#* } (NOT OK)"
-else echo "  launchd: com.xian.tessera-cycle loaded, last exit 0 (10:22 + 16:22 PT)"; fi
+else echo "  launchd: com.xian.tessera-cycle loaded, last exit 0 (10:22 + 16:22 PT) (control: planted last-exit-78 line reads 78, 1)"; fi
 # Brief 11-23 (Piper Morgan via Pard): a fire that stops at a permission prompt
 # nobody is there to answer writes nothing — and launchd still reads "last exit
 # 0" above, because the injector exited, not the fire. The only trace a blocked
@@ -322,9 +328,14 @@ else
   if [ -z "$exp" ]; then echo "  login ($cfg): not logged in or status unreadable — UNMEASURABLE (NOT OK)"
   else
     days=$(python3 -c 'import sys,datetime as d; e=d.datetime.fromisoformat(sys.argv[1].replace("Z","+00:00")); print((e-d.datetime.now(d.timezone.utc)).days)' "$exp" 2>/dev/null) || days=""
+    # Control (brief 12-06): the same days computation on a planted expiry 3 days
+    # ahead must come out under the 7-day threshold, or the renew branch is a facade.
+    pexp=$(python3 -c 'import datetime as d; print((d.datetime.now(d.timezone.utc)+d.timedelta(days=3)).strftime("%Y-%m-%dT%H:%M:%SZ"))')
+    pdays=$(python3 -c 'import sys,datetime as d; e=d.datetime.fromisoformat(sys.argv[1].replace("Z","+00:00")); print((e-d.datetime.now(d.timezone.utc)).days)' "$pexp" 2>/dev/null) || pdays=""
     if [ -z "$days" ]; then echo "  login ($cfg): expiry '$exp' did not parse — UNMEASURABLE (NOT OK)"
+    elif [ -z "$pdays" ] || [ "$pdays" -ge 7 ]; then echo "  login ($cfg): control read '$pdays' days for a planted expiry 3 d ahead, expected under 7 — the renew branch is blind (NOT OK)"
     elif [ "$days" -lt 7 ]; then echo "  login ($cfg): expires $exp — $days days left, renew now (NOT OK)"
-    else echo "  login ($cfg): expires ${exp%T*}, $days days left"; fi
+    else echo "  login ($cfg): expires ${exp%T*}, $days days left (control: planted expiry 3 d ahead reads $pdays, under 7)"; fi
   fi
 fi
 # Shared config default + this seat's own model flag (brief 11-28, Pard: an
