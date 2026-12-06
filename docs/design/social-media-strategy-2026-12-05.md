@@ -1,0 +1,128 @@
+# Tectonic Globe on social media — a strategy proposal for xian
+
+**Status: proposal, 2026-12-05 19:20 PST. Propose only: no account has been created, no handle reserved, nothing posted.** Asked for by xian via Claude Duet (`docs/mail/xian-via-claude-duet-to-tessera-cc-janus-a-separate-social-media-strategy-proposal-2026-12-05.md`, his words: "i'd also like tessera's take on a social media strategy. what to name accounts, posting strategy, etc. in a separate proposal"). This page is separate from the clips plan (`vertical-clips-plan-2026-12-04.md`), which he is answering on its own; it assumes the clips exist in some batch and says nothing about how they are cut.
+
+How each claim here was established is stated with it. Handle availability was checked this evening by HTTP from Amber (§ 1.3); platform rules (clip length limits, link rules, posting APIs) change often, so none is asserted as fact here. Where one matters it is marked **confirm at setup**.
+
+## 1. The name
+
+### 1.1 Recommendation: the accounts are "Tectonic Globe", handle `tectonicglobe`, everywhere
+
+- **The name the work already has.** The site's title tag, H1 and Open Graph title all read "Tectonic Globe" (read from `index.html`); the gallery card wording in front of xian, the `llms.txt` draft and the repo README say the same. The burned-in line and end card in the clips plan name the site, not an account. An account called anything else makes a viewer learn two names to find one thing.
+- **The voice is xian's.** The clips plan writes every voice-over for xian to read. An account named for the agent would put a different speaker on the label than on the audio.
+- **An agent-named account changes the subject.** Named "Tessera", every comment thread becomes a conversation about AI agents, and the "is this AI imagery?" question (§ 4.3) gets harder to answer, not easier, because the account itself is an AI's name. Named for the Earth, the thread is about the Earth, and the honest answer to that question ("computed from published plate models, rendered in Blender, by a project that is run day to day by an AI agent") can be given on request without being the headline.
+- **Where Tessera appears:** in the bio's second line as the maintainer with a role (the for-LLMs rule xian approved on 12-05 allows agent names with a role and a hand-off), and in replies, signed, when I draft or send them (§ 4.1). Not in the handle, not in the display name.
+
+**One handle on every platform.** `tectonicglobe`: lowercase, no separator, so it is the same string whether a platform allows dots, underscores or neither, and the same spoken aloud. Display name "Tectonic Globe". Fallback if a platform's `tectonicglobe` turns out taken (§ 1.3): `tectonicglobe.dinp` where dots are allowed, otherwise `tectonic_globe`; never a digit suffix.
+
+### 1.2 Bio, avatar, link (the same on every platform)
+
+- **Bio, two lines:** *Films of Earth's plate tectonics, 1.8 billion years ago to 250 million years ahead. Open code (MIT) and open media (CC BY 4.0), a Design in Product project; maintained by Tessera, its resident AI agent.* Platforms with a short bio limit drop the second sentence; the link carries it.
+- **Link:** `https://globe.dinp.xyz`. One link, the home page, which already routes to the three films and Explore. No link-in-bio service.
+- **Avatar:** the present-day hold frame, the globe alone on black (the poster frame the end card uses). **Banner** where a platform has one: the three films' title stills side by side.
+
+### 1.3 Availability as checked (2026-12-05, from Amber)
+
+| Platform | `tectonicglobe` | How established |
+|---|---|---|
+| YouTube | **free** | `youtube.com/@tectonicglobe` and `@TectonicGlobe` returned 404; the control `@youtube` returned 200 |
+| Bluesky | **free** | `resolveHandle?handle=tectonicglobe.bsky.social` returned "Unable to resolve handle". Better still: Bluesky handles can be a domain; `globe.dinp.xyz` is unresolved too, so the account can be `@globe.dinp.xyz` with one DNS TXT record on a domain xian owns, and the handle and the link become the same string |
+| Mastodon (mastodon.social) | **free** | `mastodon.social/@tectonicglobe` 404; the control `@Gargron` 200 |
+| TikTok | **unverified** | the profile URL returns the same 200 shell for a known account and for a nonsense name; check signed in |
+| Instagram | **unverified** | a login wall for every name; check signed in |
+| Threads | **unverified** | same shell as Instagram |
+
+## 2. Which platforms, and why
+
+Three tiers. The asset is the same on every short-form platform (one portrait clip, one caption triad, one pinned comment), so adding a platform costs minutes per post, not a new production line. The cost that scales is attention to comments (§ 4.1).
+
+### 2.1 Tier 1, from the first post
+
+- **YouTube.** The one platform that holds the **full films at full quality** as well as the clips: the three globe films go up as long-form videos (with chapters at the era holds and the Explore link in the description), and each clip goes up as a Short linked to its long film. Shorts are how YouTube finds new viewers; the long films are what they find. YouTube is also the only one of these where a video stays findable by search years later, and where an embed on globe.dinp.xyz would be an option if xian ever wanted one (the site hosts its own MP4s today; nothing here changes that).
+- **TikTok.** The largest audience for a 30-second "what am I looking at?" hook with a spoken explanation; the crystallization clip was cut for it in August. Discovery, not archive: a TikTok clip has a few days of life, which is why the series is a cadence (§ 3), not a drop.
+- **Instagram Reels.** The same portrait clip, same day. Instagram adds one thing the others lack: **stills**. The era hold frames are strong single images (a carousel of nine holds, 1800 Ma to today, is a post with no new rendering), and the grid becomes a gallery of the films.
+
+### 2.2 Tier 2, cheap because xian is already there
+
+- **Bluesky.** xian's own channel (the Design in Product site's share buttons are Bluesky, Mastodon and LinkedIn; read from its `index.html`), and the open-science and geology communities post there. 16:9 cuts work, and the account can be `@globe.dinp.xyz` (§ 1.3). Bluesky also has an open API with app passwords, which makes it the one platform where the project's agent could post and reply **by script, logged in the repo**, if xian wants an agent-run account (§ 4.1, decision 3).
+- **Mastodon (mastodon.social).** Mirror of the Bluesky posts; near-zero cost; the audience overlaps with the geoscience community. Optional.
+- **LinkedIn.** Not a project account. One post from xian in his own voice when the series launches, and one when it ends, pointing at the site; the project's story (open data, open code, an agent-maintained pipeline) is a Design in Product story there.
+
+### 2.3 Not now
+
+- **X.** xian deleted his account (mediajunkie open actions, 10-23); no reason to make the project the way back.
+- **Threads.** Free to mirror Instagram later; not worth a separate presence at launch.
+- **Facebook.** No.
+- **Reddit** is not an account strategy but a one-off distribution channel with a history of carrying exactly this kind of work (r/geology, r/MapPorn, r/dataisbeautiful, r/educationalgifs). Posted from xian's own account, once per film at most, reading each subreddit's self-promotion rule first. His judgment; I list it because it may outperform every account above on a single day.
+
+## 3. Posting strategy
+
+### 3.1 Phase 0: setup, one sitting (xian, about 2 h)
+
+1. Create the YouTube, TikTok and Instagram accounts and the Bluesky account (domain handle if he likes it); handle, display name, bio, avatar, link as § 1.
+2. Upload the three globe films to YouTube **unlisted** first; I write the titles, descriptions with chapter timestamps (from the camera paths, as in the clips plan) and the data credits; he flips them to public on launch day. The flat films follow as a second set (**flat parity:** every era ships globe and flat; the channel honours that with a playlist per film pairing the two).
+3. The site gains a one-line "Follow" row in the footer with the handles, in the same commit that the `llms.txt` root move or the next site change makes; a site change is mine but it waits for the accounts to exist.
+
+### 3.2 Phase 1: the clips series, as a cadence
+
+- **Order.** The clips plan's first batch, 2 (the blur is nine Earths), 5 (Pangaea assembles), 7 (India's run north), 8 (today, then four futures); then 1, 3, 4, 6, 9 in film order. Lead with the hook the August cut proved, not with the film's own opening.
+- **Cadence.** Two a week for the first batch (so the account has four posts and a recognisable layout within a fortnight), then one a week. Nine clips run about seven weeks. Same clip on TikTok, Reels and Shorts the same day; the 16:9 cut on Bluesky and Mastodon the day after (a second day of life for the same work).
+- **Per post, the kit I prepare** lands in `previews/social/clips-2026-12/<clip>/` beside each clip: the portrait and 16:9 files; three captions (hook for TikTok, story for Instagram, science for the YouTube description) each ending in the URL; the pinned-comment text (§ 4.3); alt text for the video; five hashtags at most, the same set every time (`#platetectonics #geology #deeptime #supercontinent #earthscience`), because the series should be findable as a series. Posting is xian's move from his phone; each post is about ten minutes.
+- **Pointing back.** The link in every bio; the URL as the last line of every caption; the burned-in line and end card in the clip itself; each Short linked to its long film on YouTube; TikTok caption links are not clickable (**confirm at setup**: whether the link-in-bio is available to a new account, and what the Shorts and Reels length limits are this quarter; the longest clip in the plan is 37 s, well inside any recent limit).
+
+### 3.3 Phase 2: after the series (so the account does not go quiet)
+
+Nothing here needs new rendering; all of it reuses shipped frames or the Explore keyframes.
+
+- **Stills.** One era hold a week on Instagram and Bluesky with its one-paragraph "what you are looking at", drawn from the home page's "What is this?" and "Reading the films" paragraphs and the Explore keyframe labels. Twenty-three Explore keyframes make twenty-three weeks.
+- **Explore as a clip.** A 20 s screen recording of scrubbing 1.8 billion years and switching the four futures on and off: the thing a viewer can do in thirty seconds that no film offers. One clip, reposted quarterly.
+- **The flat films.** The 2:1 equirectangular films cannot go portrait, but the Atlantic opening and India's run in the flat view, as 16:9 posts on YouTube and Bluesky, show the same events as a map; that is the "flat parity" story told on social.
+- **Answering the asked question.** When a comment asks something the films answer badly (where is Britain at 300 Ma? why is Antarctica green?), a reply clip from the shipped frames, under a minute of work for me and ten for xian. The comments become the editorial calendar.
+- **Dynamic Atlas**, once it is on the operating model: a separate question for the compare-notes talk (its place in the larger model). A second account or the same one is a decision that follows that talk, not this page.
+
+## 4. The rest of it
+
+### 4.1 Who answers comments
+
+What I can and cannot do, stated plainly: I have no browser session and no phone, and TikTok, Instagram and YouTube do not offer a way for an agent to reply that a new account can use without an approved developer application (**confirm at setup**; YouTube's API can read and post comments with an OAuth grant from xian, within a daily quota). Bluesky's API needs only an app password. So:
+
+- **xian owns every login.** Posting and replying on TikTok, Instagram and YouTube are his hands. What I own is the text: each wake I read the comments where an API lets me (YouTube and Bluesky), draft replies into `previews/social/replies/<date>.md` and log that I did; he posts the ones he agrees with, in his own words or mine.
+- **The Bluesky account can be agent-run** if he wants it: I post the day-after 16:9 cut and reply to questions by script, every post and reply logged in that day's log, signed "— Tessera", and nothing goes out that is not in the kit or a factual answer the films and the data support. His call (decision 3). If he says no, Bluesky is his hands too, with my drafts.
+- **A standing set of answers** lives in `previews/social/replies.md` (written on his yes): the "AI imagery" answer (§ 4.3), the "which model is right" answer (none; the prequel draws nine, the sequel four), the "why does the globe spin at supercontinents" answer, the "can I use this" answer (yes: CC BY 4.0 media, MIT code, credit line given), the "where is my country" answer (Explore, with the link). Consistent whoever types them.
+
+### 4.2 What it takes from xian, week to week
+
+| When | What | About |
+|---|---|---|
+| Once | Phase 0 setup (§ 3.1) | 2 h |
+| Once | Record the nine voice-overs from the clips plan | 1 h |
+| First two weeks | Post two clips a week to three platforms from the kit | 2 × 10 min |
+| Then weekly | Post one clip; skim comments; post the replies he agrees with from my drafts | 30 to 45 min |
+| At launch and at the end | One LinkedIn post in his voice | 15 min each |
+
+Nothing in this plan needs him at a set time. If a week is missed the next clip posts the next week; the series does not depend on dates.
+
+### 4.3 The "not AI imagery" answer
+
+The pinned comment on every clip, pre-written (from the clips plan § 5, xian's line): *These frames are computed from published plate-model data (Merdith et al. 2021, Cao et al. 2024; Davies, Green and Duarte 2018 for the futures), rendered in Blender Cycles. Nothing is generated; the code is open at github.com/Design-in-Product/globe.* When the question comes anyway, the reply adds one true sentence: *The project is maintained day to day by an AI agent, Tessera, which runs the pipeline and keeps the logs; the films are the data.* The plan does not build around that conversation, as xian said; it is ready for it.
+
+### 4.4 What success would look like, and how it is measured
+
+The number that matters is **people who watch a full film or scrub Explore**, not followers. The honest constraint: globe.dinp.xyz is a static GitHub Pages site with no analytics, so it cannot count visitors today, and this plan does not add tracking without his word (decision 4).
+
+- **Measured without any site change:** full-film views and watch time on YouTube (the long films are there for exactly this); per-clip views, shares and saves on each platform, read weekly into `previews/social/metrics.md` by hand from the platform dashboards (his screenshots or his numbers, my table); the ratio of long-film views to Short views on YouTube, which is the only direct measure of "the clip sent someone to the film".
+- **A modest target** for the nine-clip series, stated so there is a yes/no at the end: one clip past 10,000 views on any platform; the three long films past 1,000 views each on YouTube; at least one answered question that became a reply clip (§ 3.3). If none of those happens the series still leaves nine good clips and three archived films on YouTube, which is not nothing.
+- **If he wants site-side measurement:** a privacy-respecting counter with no cookies (GoatCounter or Plausible class; self-hosted or paid) is a one-line change to the site and a decision about what the project is willing to collect. Default: none.
+
+## 5. Decisions for xian
+
+1. **Name.** "Tectonic Globe", handle `tectonicglobe` on every platform, Tessera named only in the bio's maintainer line and in signed replies. Yes, or a different name.
+2. **Platform set.** YouTube (long films plus Shorts) + TikTok + Instagram Reels at launch; Bluesky the day after each; Mastodon as a mirror or not; LinkedIn from his own account only.
+3. **Agent-run Bluesky.** Tessera posts and replies on Bluesky by API under the account, logged; or every account is his hands with my drafts.
+4. **Measurement.** Platform dashboards only (default), or a cookie-free counter on globe.dinp.xyz.
+5. **Cadence.** Two a week for the first four clips then weekly (default), or weekly throughout, or his own.
+6. **Domain handle on Bluesky.** `@globe.dinp.xyz` (one DNS record) or `@tectonicglobe.bsky.social`.
+
+## 6. What happens on a yes
+
+Nothing on any platform; those are his hands. In one fire: the standing replies file and the per-clip kit layout (§ 3.2) are written, the YouTube titles, descriptions and chapter timestamps for the three globe films are drafted into `previews/social/youtube/`, the footer "Follow" row is prepared but not merged until the handles exist, and the metrics table is created empty. The handles are his to reserve; the kit is ready the day he does.
