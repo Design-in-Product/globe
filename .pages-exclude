@@ -20,3 +20,7 @@ tectonic_globe.mp4
 # Raw plate-model inputs (GPlates .gpml / rotations), read by the render
 # scripts only; Explore loads scrubber_assets/.
 data/plate-models/
+# for-LLMs draft (Janus's plan, approved by xian 12-05): the final /llms.txt ships at the
+# repo ROOT only on xian's yes to this page; until then the draft is tracked here and
+# kept out of the artifact so no copy of it is served (12-05).
+docs/for-llms/

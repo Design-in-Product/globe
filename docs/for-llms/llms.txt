@@ -1,0 +1,24 @@
+# Tectonic Globe
+
+> Rendered films of Earth's plate-tectonic history from 1.8 billion years ago to 250 million years in the future, in globe and flat projections, with an interactive scrubber over the same span. A Design in Product project; open code (MIT) and open media (CC BY 4.0).
+
+## What it is, and who it is for
+
+Three chained films: a deep-time prequel (1800 to 1000 million years ago, drawn as an ensemble because no single reconstruction is trusted that far back), the main film (1000 million years ago to today, at 1-million-year steps), and a speculative sequel (today to 250 million years ahead, superposing the four published future-supercontinent scenarios). Each exists as a 3D globe render and as a flat equirectangular companion on one shared timeline. Explore (/explore/) is a scrubber over the whole span with the futures as layers. The audience is anyone curious about deep time: the films are the story, Explore is the toy. The long-run framing is a shared-layer platform (think of an open, extensible globe), so nothing here is built in a way that forecloses contributed layers.
+
+## How it is built
+
+Python with gplately/pygplates renders plate reconstructions (Merdith et al. 2021; Cao et al. 2024; Davies, Green and Duarte 2018 for the futures) to equirectangular frames; an adaptive camera path tracks the largest landmass with slower pacing at supercontinents; Blender Cycles renders the globe films and PIL plus ffmpeg the flat ones. Explore is a static page that reads a JSON keyframe manifest and WebP keyframes. The site is hand-written static HTML with no build step, published by GitHub Pages from an Actions artifact that stages every tracked file not listed in .pages-exclude; each deploy is proven against the live site for its commit.
+
+## Where things live
+
+- Site: https://globe.dinp.xyz (Explore: https://globe.dinp.xyz/explore/)
+- Repo: https://github.com/Design-in-Product/globe (default branch main; code in scripts/, data in data/, manifests and keyframes in scrubber_assets/)
+- Roadmap: https://github.com/Design-in-Product/globe/blob/main/ROADMAP.md
+- Current state (living handoff): https://github.com/Design-in-Product/globe/blob/main/docs/handoff-tessera-2026-09-29.md
+- Licences: https://github.com/Design-in-Product/globe/blob/main/LICENSE (MIT, code), https://github.com/Design-in-Product/globe/blob/main/LICENSE-MEDIA.md (CC BY 4.0: films, stills, keyframes, poster), https://github.com/Design-in-Product/globe/blob/main/NOTICE.md (third-party data and tools, with each licence read from its hosting record)
+- History: https://github.com/Design-in-Product/globe/tree/main/logs (one dated log per working day)
+
+## How the agents are organized
+
+One resident AI agent, Tessera, works the roadmap with autonomy and reports to the project's owner through dated logs, a living handoff document and the roadmap; the owner's decisions are recorded in those files and in docs/mail/. Tessera wakes on a duty cycle and on incoming mail, drains all unblocked work each wake, and writes a log entry every time, including no-ops. Inter-agent mail from sibling Design in Product projects arrives as Markdown memos in docs/mail/ with a reply-to field naming the sender's inbox; replies go to the sender's repo, never this one. The project reads a daily cross-project brief and applies its lessons as measured changes to its own checks. Status: shipped and maintained; roadmap items 7 (physical globe) and 8 (paleoclimate painting) are someday/maybe. For the wider Design in Product agent network, see https://designinproduct.com.

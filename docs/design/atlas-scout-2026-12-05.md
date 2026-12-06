@@ -91,7 +91,7 @@ Time-shaped ask: 45 minutes, any day, on a computer so we can look at the page. 
 2. v9.6.3 is the build to carry; v10.0.0 retires. Yes, or what v10 meant.
 3. History: rewrite to drop the removed `globe/`, `scripts/` and `.venv/` blobs (fresh clones small, every hash changes), or leave it heavy.
 4. Overlay layers past 1453: hold with a visible "data ends 1453", or fade out, until Series 9 overlays exist.
-5. Licence: the atlas has none. The globe's MIT code / CC BY 4.0 media pair, or something else; data provenance (Cliopatria / Seshat) gets its own attribution line either way.
+5. ~~Licence~~ **Decided 12-05 (via Janus): Apache-2.0.** The file lands as the first atlas commit on "ready", or sooner on your word. One note for the file beside it: the polygons derive from Cliopatria, whose Zenodo record (v0.0.1 2024 and the current v0.2.2, 2026-11-25) says CC BY 4.0, so the atlas needs an attribution notice and the data stays CC BY while the code is Apache-2.0; same shape as the globe's NOTICE.md.
 
 ## 7. What happens on the day you say "ready"
 
