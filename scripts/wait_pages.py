@@ -18,7 +18,13 @@ script change. Prints which mode it checked so the log can quote it.
 Exit 0 only when the target commit is built/deployed successfully. 1 on
 errored/failure, 2 on timeout.
 
-Usage: python3 scripts/wait_pages.py [--sha <full sha>] [--timeout 300]
+Usage: python3 scripts/wait_pages.py [--sha <full sha>] [--timeout 480]
+Default timeout 480 s (2026-12-07): the retry path of pages.yml is a failed
+first deploy-pages, a 30 s wait, then a second deploy-pages, and on 12-07 that
+second deploy alone took 168 s — 354 s from run creation to done, so the old
+300 s default reported TIMEOUT for a deploy that then succeeded. First-try
+deploys since 12-01 measured 96–234 s; 480 s covers the retry path with room
+and still ends before the LaunchAgent's next fire.
 """
 import argparse, json, subprocess, sys, time
 
@@ -80,7 +86,7 @@ def workflow(want):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--sha", default=None, help="default: origin/main")
-    ap.add_argument("--timeout", type=int, default=300)
+    ap.add_argument("--timeout", type=int, default=480)
     ap.add_argument("--every", type=int, default=10)
     a = ap.parse_args()
     # the deployments API matches the full sha only; expand a short one
