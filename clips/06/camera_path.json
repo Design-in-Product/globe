@@ -1,0 +1,4740 @@
+{
+"metadata": {
+"clip": "06",
+"title": "The Atlantic opens",
+"release": 1,
+"source_path": "camera_path_spin_v8.json",
+"source_anim_frames": [
+2263,
+2461
+],
+"speed": 0.6,
+"aim_true": [
+10.0,
+-30.0
+],
+"frames_dir": "~/globe-render/frames",
+"frame_prefix": "globe_frame_",
+"fps": 24,
+"time_range": "200 Ma to 101 Ma",
+"pacing": "shipped path at 0.6x",
+"anim_frames": 332,
+"duration_sec": 13.83,
+"portrait": [
+1080,
+1920
+]
+},
+"eras": [
+{
+"time_ma": 1000,
+"label": "Rodinia assembling"
+},
+{
+"time_ma": 900,
+"label": "Rodinia assembled"
+},
+{
+"time_ma": 750,
+"label": "Rodinia breaking up"
+},
+{
+"time_ma": 550,
+"label": "Gondwana assembling"
+},
+{
+"time_ma": 480,
+"label": "Gondwana assembled"
+},
+{
+"time_ma": 380,
+"label": "Laurussia forming"
+},
+{
+"time_ma": 350,
+"label": "Pangaea assembling"
+},
+{
+"time_ma": 300,
+"label": "Pangaea coalescing"
+},
+{
+"time_ma": 250,
+"label": "Pangaea assembled"
+},
+{
+"time_ma": 200,
+"label": "Pangaea breaking up"
+},
+{
+"time_ma": 150,
+"label": "Atlantic Ocean opening"
+},
+{
+"time_ma": 100,
+"label": "India racing north"
+},
+{
+"time_ma": 66,
+"label": "K-Pg extinction"
+},
+{
+"time_ma": 50,
+"label": "Modern world forming"
+},
+{
+"time_ma": 0,
+"label": "Present day"
+}
+],
+"frames": [
+{
+"anim_frame": 0,
+"time_ma": 200.0,
+"geo_frame_idx": 800,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.2968367653137093,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2263,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 1,
+"time_ma": 200.0,
+"geo_frame_idx": 800,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.2968367653137093,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2263,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 2,
+"time_ma": 200.0,
+"geo_frame_idx": 800,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.2968367653137093,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2264,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 3,
+"time_ma": 200.0,
+"geo_frame_idx": 800,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.2968367653137093,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2264,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 4,
+"time_ma": 199.0,
+"geo_frame_idx": 801,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.29908027863345343,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2265,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 5,
+"time_ma": 199.0,
+"geo_frame_idx": 801,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.29908027863345343,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2266,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 6,
+"time_ma": 199.0,
+"geo_frame_idx": 801,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.29908027863345343,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2266,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 7,
+"time_ma": 198.0,
+"geo_frame_idx": 802,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.30135054572130604,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2267,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 8,
+"time_ma": 198.0,
+"geo_frame_idx": 802,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.30135054572130604,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2267,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 9,
+"time_ma": 198.0,
+"geo_frame_idx": 802,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.30135054572130604,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2268,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 10,
+"time_ma": 197.0,
+"geo_frame_idx": 803,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.30364744752486406,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2269,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 11,
+"time_ma": 197.0,
+"geo_frame_idx": 803,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.30364744752486406,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2269,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 12,
+"time_ma": 197.0,
+"geo_frame_idx": 803,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.30364744752486406,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2270,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 13,
+"time_ma": 197.0,
+"geo_frame_idx": 803,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.30364744752486406,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2270,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 14,
+"time_ma": 196.0,
+"geo_frame_idx": 804,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3059709158341788,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2271,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 15,
+"time_ma": 196.0,
+"geo_frame_idx": 804,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3059709158341788,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2272,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 16,
+"time_ma": 196.0,
+"geo_frame_idx": 804,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3059709158341788,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2272,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 17,
+"time_ma": 195.0,
+"geo_frame_idx": 805,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.30832097183007806,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2273,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 18,
+"time_ma": 195.0,
+"geo_frame_idx": 805,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.30832097183007806,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2273,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 19,
+"time_ma": 195.0,
+"geo_frame_idx": 805,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.30832097183007806,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2274,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 20,
+"time_ma": 194.0,
+"geo_frame_idx": 806,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3106973536174017,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2275,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 21,
+"time_ma": 194.0,
+"geo_frame_idx": 806,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3106973536174017,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2275,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 22,
+"time_ma": 194.0,
+"geo_frame_idx": 806,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3106973536174017,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2276,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 23,
+"time_ma": 194.0,
+"geo_frame_idx": 806,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3106973536174017,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2276,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 24,
+"time_ma": 193.0,
+"geo_frame_idx": 807,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3130999190940771,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2277,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 25,
+"time_ma": 193.0,
+"geo_frame_idx": 807,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3130999190940771,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2278,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 26,
+"time_ma": 193.0,
+"geo_frame_idx": 807,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3130999190940771,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2278,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 27,
+"time_ma": 192.0,
+"geo_frame_idx": 808,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3155285563038111,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2279,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 28,
+"time_ma": 192.0,
+"geo_frame_idx": 808,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3155285563038111,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2279,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 29,
+"time_ma": 192.0,
+"geo_frame_idx": 808,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3155285563038111,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2280,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 30,
+"time_ma": 191.0,
+"geo_frame_idx": 809,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.317983133667465,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2281,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 31,
+"time_ma": 191.0,
+"geo_frame_idx": 809,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.317983133667465,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2281,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 32,
+"time_ma": 191.0,
+"geo_frame_idx": 809,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.317983133667465,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2282,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 33,
+"time_ma": 191.0,
+"geo_frame_idx": 809,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.317983133667465,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2282,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 34,
+"time_ma": 190.0,
+"geo_frame_idx": 810,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.32046353285412144,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2283,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 35,
+"time_ma": 190.0,
+"geo_frame_idx": 810,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.32046353285412144,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2284,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 36,
+"time_ma": 190.0,
+"geo_frame_idx": 810,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.32046353285412144,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2284,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 37,
+"time_ma": 189.0,
+"geo_frame_idx": 811,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3229696117496564,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2285,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 38,
+"time_ma": 189.0,
+"geo_frame_idx": 811,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3229696117496564,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2285,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 39,
+"time_ma": 189.0,
+"geo_frame_idx": 811,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3229696117496564,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2286,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 40,
+"time_ma": 188.0,
+"geo_frame_idx": 812,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3255012115536302,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2287,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 41,
+"time_ma": 188.0,
+"geo_frame_idx": 812,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3255012115536302,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2287,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 42,
+"time_ma": 188.0,
+"geo_frame_idx": 812,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3255012115536302,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2288,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 43,
+"time_ma": 188.0,
+"geo_frame_idx": 812,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3255012115536302,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2288,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 44,
+"time_ma": 187.0,
+"geo_frame_idx": 813,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3280582359001192,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2289,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 45,
+"time_ma": 187.0,
+"geo_frame_idx": 813,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3280582359001192,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2290,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 46,
+"time_ma": 187.0,
+"geo_frame_idx": 813,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3280582359001192,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2290,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 47,
+"time_ma": 186.0,
+"geo_frame_idx": 814,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.33064053779075103,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2291,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 48,
+"time_ma": 186.0,
+"geo_frame_idx": 814,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.33064053779075103,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2291,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 49,
+"time_ma": 186.0,
+"geo_frame_idx": 814,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.33064053779075103,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2292,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 50,
+"time_ma": 185.0,
+"geo_frame_idx": 815,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3332479752593382,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2293,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 51,
+"time_ma": 185.0,
+"geo_frame_idx": 815,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3332479752593382,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2293,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 52,
+"time_ma": 185.0,
+"geo_frame_idx": 815,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3332479752593382,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2294,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 53,
+"time_ma": 185.0,
+"geo_frame_idx": 815,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3332479752593382,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2294,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 54,
+"time_ma": 184.0,
+"geo_frame_idx": 816,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.33588040295189336,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2295,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 55,
+"time_ma": 184.0,
+"geo_frame_idx": 816,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.33588040295189336,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2296,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 56,
+"time_ma": 184.0,
+"geo_frame_idx": 816,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.33588040295189336,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2296,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 57,
+"time_ma": 183.0,
+"geo_frame_idx": 817,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3385376316883573,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2297,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 58,
+"time_ma": 183.0,
+"geo_frame_idx": 817,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3385376316883573,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2297,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 59,
+"time_ma": 183.0,
+"geo_frame_idx": 817,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3385376316883573,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2298,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 60,
+"time_ma": 182.0,
+"geo_frame_idx": 818,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.34121948340221203,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2299,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 61,
+"time_ma": 182.0,
+"geo_frame_idx": 818,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.34121948340221203,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2299,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 62,
+"time_ma": 182.0,
+"geo_frame_idx": 818,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.34121948340221203,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2300,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 63,
+"time_ma": 182.0,
+"geo_frame_idx": 818,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.34121948340221203,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2300,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 64,
+"time_ma": 181.0,
+"geo_frame_idx": 819,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3439257787943531,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2301,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 65,
+"time_ma": 181.0,
+"geo_frame_idx": 819,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3439257787943531,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2302,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 66,
+"time_ma": 181.0,
+"geo_frame_idx": 819,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3439257787943531,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2302,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 67,
+"time_ma": 180.0,
+"geo_frame_idx": 820,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3466563367616225,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2303,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 68,
+"time_ma": 180.0,
+"geo_frame_idx": 820,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3466563367616225,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2303,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 69,
+"time_ma": 180.0,
+"geo_frame_idx": 820,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3466563367616225,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2304,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 70,
+"time_ma": 179.0,
+"geo_frame_idx": 821,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.349410935707162,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2305,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 71,
+"time_ma": 179.0,
+"geo_frame_idx": 821,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.349410935707162,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2305,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 72,
+"time_ma": 179.0,
+"geo_frame_idx": 821,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.349410935707162,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2306,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 73,
+"time_ma": 179.0,
+"geo_frame_idx": 821,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.349410935707162,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2306,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 74,
+"time_ma": 178.0,
+"geo_frame_idx": 822,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3521894080909822,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2307,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 75,
+"time_ma": 178.0,
+"geo_frame_idx": 822,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3521894080909822,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2308,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 76,
+"time_ma": 178.0,
+"geo_frame_idx": 822,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3521894080909822,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2308,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 77,
+"time_ma": 177.0,
+"geo_frame_idx": 823,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.35499154734318994,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2309,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 78,
+"time_ma": 177.0,
+"geo_frame_idx": 823,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.35499154734318994,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2309,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 79,
+"time_ma": 177.0,
+"geo_frame_idx": 823,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.35499154734318994,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2310,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 80,
+"time_ma": 176.0,
+"geo_frame_idx": 824,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.35781714784891416,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2311,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 81,
+"time_ma": 176.0,
+"geo_frame_idx": 824,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.35781714784891416,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2311,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 82,
+"time_ma": 176.0,
+"geo_frame_idx": 824,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.35781714784891416,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2312,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 83,
+"time_ma": 176.0,
+"geo_frame_idx": 824,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.35781714784891416,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2312,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 84,
+"time_ma": 175.0,
+"geo_frame_idx": 825,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3606659955342677,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2313,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 85,
+"time_ma": 175.0,
+"geo_frame_idx": 825,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3606659955342677,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2314,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 86,
+"time_ma": 175.0,
+"geo_frame_idx": 825,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3606659955342677,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2314,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 87,
+"time_ma": 174.0,
+"geo_frame_idx": 826,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.36353786674626637,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2315,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 88,
+"time_ma": 174.0,
+"geo_frame_idx": 826,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.36353786674626637,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2315,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 89,
+"time_ma": 174.0,
+"geo_frame_idx": 826,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.36353786674626637,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2316,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 90,
+"time_ma": 173.0,
+"geo_frame_idx": 827,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.36643253008903315,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2317,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 91,
+"time_ma": 173.0,
+"geo_frame_idx": 827,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.36643253008903315,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2317,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 92,
+"time_ma": 173.0,
+"geo_frame_idx": 827,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.36643253008903315,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2318,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 93,
+"time_ma": 173.0,
+"geo_frame_idx": 827,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.36643253008903315,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2318,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 94,
+"time_ma": 172.0,
+"geo_frame_idx": 828,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.369349757736422,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2319,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 95,
+"time_ma": 172.0,
+"geo_frame_idx": 828,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.369349757736422,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2320,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 96,
+"time_ma": 172.0,
+"geo_frame_idx": 828,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.369349757736422,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2320,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 97,
+"time_ma": 171.0,
+"geo_frame_idx": 829,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3722892970085483,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2321,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 98,
+"time_ma": 171.0,
+"geo_frame_idx": 829,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3722892970085483,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2321,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 99,
+"time_ma": 171.0,
+"geo_frame_idx": 829,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3722892970085483,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2322,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 100,
+"time_ma": 170.0,
+"geo_frame_idx": 830,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.37525091395677135,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2323,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 101,
+"time_ma": 170.0,
+"geo_frame_idx": 830,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.37525091395677135,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2323,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 102,
+"time_ma": 170.0,
+"geo_frame_idx": 830,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.37525091395677135,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2324,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 103,
+"time_ma": 170.0,
+"geo_frame_idx": 830,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.37525091395677135,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2324,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 104,
+"time_ma": 169.0,
+"geo_frame_idx": 831,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.37823392782193727,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2325,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 105,
+"time_ma": 169.0,
+"geo_frame_idx": 831,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.37823392782193727,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2326,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 106,
+"time_ma": 169.0,
+"geo_frame_idx": 831,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.37823392782193727,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2326,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 107,
+"time_ma": 168.0,
+"geo_frame_idx": 832,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.38123848847121405,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2327,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 108,
+"time_ma": 168.0,
+"geo_frame_idx": 832,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.38123848847121405,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2327,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 109,
+"time_ma": 168.0,
+"geo_frame_idx": 832,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.38123848847121405,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2328,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 110,
+"time_ma": 167.0,
+"geo_frame_idx": 833,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.38426432653592824,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2329,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 111,
+"time_ma": 167.0,
+"geo_frame_idx": 833,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.38426432653592824,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2329,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 112,
+"time_ma": 167.0,
+"geo_frame_idx": 833,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.38426432653592824,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2330,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 113,
+"time_ma": 167.0,
+"geo_frame_idx": 833,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.38426432653592824,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2330,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 114,
+"time_ma": 166.0,
+"geo_frame_idx": 834,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3873111727062634,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2331,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 115,
+"time_ma": 166.0,
+"geo_frame_idx": 834,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3873111727062634,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2332,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 116,
+"time_ma": 166.0,
+"geo_frame_idx": 834,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3873111727062634,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2332,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 117,
+"time_ma": 165.0,
+"geo_frame_idx": 835,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.390378753899975,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2333,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 118,
+"time_ma": 165.0,
+"geo_frame_idx": 835,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.390378753899975,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2333,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 119,
+"time_ma": 165.0,
+"geo_frame_idx": 835,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.390378753899975,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2334,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 120,
+"time_ma": 164.0,
+"geo_frame_idx": 836,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.39346678054272555,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2335,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 121,
+"time_ma": 164.0,
+"geo_frame_idx": 836,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.39346678054272555,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2335,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 122,
+"time_ma": 164.0,
+"geo_frame_idx": 836,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.39346678054272555,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2336,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 123,
+"time_ma": 164.0,
+"geo_frame_idx": 836,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.39346678054272555,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2336,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 124,
+"time_ma": 163.0,
+"geo_frame_idx": 837,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3965749587899074,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2337,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 125,
+"time_ma": 163.0,
+"geo_frame_idx": 837,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3965749587899074,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2338,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 126,
+"time_ma": 163.0,
+"geo_frame_idx": 837,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.3965749587899074,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2338,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 127,
+"time_ma": 162.0,
+"geo_frame_idx": 838,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.39970299652351715,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2339,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 128,
+"time_ma": 162.0,
+"geo_frame_idx": 838,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.39970299652351715,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2339,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 129,
+"time_ma": 162.0,
+"geo_frame_idx": 838,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.39970299652351715,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2340,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 130,
+"time_ma": 161.0,
+"geo_frame_idx": 839,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.40285058045620453,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2341,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 131,
+"time_ma": 161.0,
+"geo_frame_idx": 839,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.40285058045620453,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2341,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 132,
+"time_ma": 161.0,
+"geo_frame_idx": 839,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.40285058045620453,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2342,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 133,
+"time_ma": 161.0,
+"geo_frame_idx": 839,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.40285058045620453,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2342,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 134,
+"time_ma": 160.0,
+"geo_frame_idx": 840,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.40601739529699155,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2343,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 135,
+"time_ma": 160.0,
+"geo_frame_idx": 840,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.40601739529699155,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2344,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 136,
+"time_ma": 160.0,
+"geo_frame_idx": 840,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.40601739529699155,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2344,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 137,
+"time_ma": 159.0,
+"geo_frame_idx": 841,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4092030995380369,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2345,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 138,
+"time_ma": 159.0,
+"geo_frame_idx": 841,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4092030995380369,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2345,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 139,
+"time_ma": 159.0,
+"geo_frame_idx": 841,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4092030995380369,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2346,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 140,
+"time_ma": 158.0,
+"geo_frame_idx": 842,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.412407572118141,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2347,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 141,
+"time_ma": 158.0,
+"geo_frame_idx": 842,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.412407572118141,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2347,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 142,
+"time_ma": 158.0,
+"geo_frame_idx": 842,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.412407572118141,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2348,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 143,
+"time_ma": 158.0,
+"geo_frame_idx": 842,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.412407572118141,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2348,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 144,
+"time_ma": 157.0,
+"geo_frame_idx": 843,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4156303170801909,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2349,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 145,
+"time_ma": 157.0,
+"geo_frame_idx": 843,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4156303170801909,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2350,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 146,
+"time_ma": 157.0,
+"geo_frame_idx": 843,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4156303170801909,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2350,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 147,
+"time_ma": 156.0,
+"geo_frame_idx": 844,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4188709939137704,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2351,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 148,
+"time_ma": 156.0,
+"geo_frame_idx": 844,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4188709939137704,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2351,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 149,
+"time_ma": 156.0,
+"geo_frame_idx": 844,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4188709939137704,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2352,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 150,
+"time_ma": 155.0,
+"geo_frame_idx": 845,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4221290841590058,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2353,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 151,
+"time_ma": 155.0,
+"geo_frame_idx": 845,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4221290841590058,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2353,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 152,
+"time_ma": 155.0,
+"geo_frame_idx": 845,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4221290841590058,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2354,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 153,
+"time_ma": 155.0,
+"geo_frame_idx": 845,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4221290841590058,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2354,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 154,
+"time_ma": 154.0,
+"geo_frame_idx": 846,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4254044092231081,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2355,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 155,
+"time_ma": 154.0,
+"geo_frame_idx": 846,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4254044092231081,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2356,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 156,
+"time_ma": 154.0,
+"geo_frame_idx": 846,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4254044092231081,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2356,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 157,
+"time_ma": 153.0,
+"geo_frame_idx": 847,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.42869660637828005,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2357,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 158,
+"time_ma": 153.0,
+"geo_frame_idx": 847,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.42869660637828005,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2357,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 159,
+"time_ma": 153.0,
+"geo_frame_idx": 847,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.42869660637828005,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2358,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 160,
+"time_ma": 152.0,
+"geo_frame_idx": 848,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.43200531171937195,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2359,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 161,
+"time_ma": 152.0,
+"geo_frame_idx": 848,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.43200531171937195,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2359,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 162,
+"time_ma": 152.0,
+"geo_frame_idx": 848,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.43200531171937195,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2360,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 163,
+"time_ma": 152.0,
+"geo_frame_idx": 848,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.43200531171937195,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2360,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 164,
+"time_ma": 151.0,
+"geo_frame_idx": 849,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.43533015119588375,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2361,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 165,
+"time_ma": 151.0,
+"geo_frame_idx": 849,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.43533015119588375,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2362,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 166,
+"time_ma": 151.0,
+"geo_frame_idx": 849,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.43533015119588375,
+"era_label": "Pangaea breaking up",
+"source_anim_frame": 2362,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 167,
+"time_ma": 150.0,
+"geo_frame_idx": 850,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4386709399303397,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2363,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 168,
+"time_ma": 150.0,
+"geo_frame_idx": 850,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4386709399303397,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2363,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 169,
+"time_ma": 150.0,
+"geo_frame_idx": 850,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4386709399303397,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2364,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 170,
+"time_ma": 149.0,
+"geo_frame_idx": 851,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4420271034319181,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2365,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 171,
+"time_ma": 149.0,
+"geo_frame_idx": 851,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4420271034319181,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2365,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 172,
+"time_ma": 149.0,
+"geo_frame_idx": 851,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4420271034319181,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2366,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 173,
+"time_ma": 149.0,
+"geo_frame_idx": 851,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4420271034319181,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2366,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 174,
+"time_ma": 148.0,
+"geo_frame_idx": 852,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.44539826238406066,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2367,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 175,
+"time_ma": 148.0,
+"geo_frame_idx": 852,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.44539826238406066,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2368,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 176,
+"time_ma": 148.0,
+"geo_frame_idx": 852,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.44539826238406066,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2368,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 177,
+"time_ma": 147.0,
+"geo_frame_idx": 853,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4487838380337211,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2369,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 178,
+"time_ma": 147.0,
+"geo_frame_idx": 853,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4487838380337211,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2369,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 179,
+"time_ma": 147.0,
+"geo_frame_idx": 853,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4487838380337211,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2370,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 180,
+"time_ma": 146.0,
+"geo_frame_idx": 854,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.45218360619829084,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2371,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 181,
+"time_ma": 146.0,
+"geo_frame_idx": 854,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.45218360619829084,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2371,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 182,
+"time_ma": 146.0,
+"geo_frame_idx": 854,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.45218360619829084,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2372,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 183,
+"time_ma": 146.0,
+"geo_frame_idx": 854,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.45218360619829084,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2372,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 184,
+"time_ma": 145.0,
+"geo_frame_idx": 855,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.45559716013213697,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2373,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 185,
+"time_ma": 145.0,
+"geo_frame_idx": 855,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.45559716013213697,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2374,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 186,
+"time_ma": 145.0,
+"geo_frame_idx": 855,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.45559716013213697,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2374,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 187,
+"time_ma": 144.0,
+"geo_frame_idx": 856,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.45902408153832275,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2375,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 188,
+"time_ma": 144.0,
+"geo_frame_idx": 856,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.45902408153832275,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2375,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 189,
+"time_ma": 144.0,
+"geo_frame_idx": 856,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.45902408153832275,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2376,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 190,
+"time_ma": 143.0,
+"geo_frame_idx": 857,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4624639519226813,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2377,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 191,
+"time_ma": 143.0,
+"geo_frame_idx": 857,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4624639519226813,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2377,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 192,
+"time_ma": 143.0,
+"geo_frame_idx": 857,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4624639519226813,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2378,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 193,
+"time_ma": 143.0,
+"geo_frame_idx": 857,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4624639519226813,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2378,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 194,
+"time_ma": 142.0,
+"geo_frame_idx": 858,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4659163471645687,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2379,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 195,
+"time_ma": 142.0,
+"geo_frame_idx": 858,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4659163471645687,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2380,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 196,
+"time_ma": 142.0,
+"geo_frame_idx": 858,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4659163471645687,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2380,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 197,
+"time_ma": 141.0,
+"geo_frame_idx": 859,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4693808056694014,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2381,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 198,
+"time_ma": 141.0,
+"geo_frame_idx": 859,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4693808056694014,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2381,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 199,
+"time_ma": 141.0,
+"geo_frame_idx": 859,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4693808056694014,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2382,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 200,
+"time_ma": 140.0,
+"geo_frame_idx": 860,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4728569224874557,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2383,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 201,
+"time_ma": 140.0,
+"geo_frame_idx": 860,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4728569224874557,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2383,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 202,
+"time_ma": 140.0,
+"geo_frame_idx": 860,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4728569224874557,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2384,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 203,
+"time_ma": 140.0,
+"geo_frame_idx": 860,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4728569224874557,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2384,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 204,
+"time_ma": 139.0,
+"geo_frame_idx": 861,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4763442510565834,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2385,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 205,
+"time_ma": 139.0,
+"geo_frame_idx": 861,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4763442510565834,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2386,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 206,
+"time_ma": 139.0,
+"geo_frame_idx": 861,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4763442510565834,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2386,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 207,
+"time_ma": 138.0,
+"geo_frame_idx": 862,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4798423514922381,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2387,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 208,
+"time_ma": 138.0,
+"geo_frame_idx": 862,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4798423514922381,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2387,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 209,
+"time_ma": 138.0,
+"geo_frame_idx": 862,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4798423514922381,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2388,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 210,
+"time_ma": 137.0,
+"geo_frame_idx": 863,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4833507742575611,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2389,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 211,
+"time_ma": 137.0,
+"geo_frame_idx": 863,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4833507742575611,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2389,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 212,
+"time_ma": 137.0,
+"geo_frame_idx": 863,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4833507742575611,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2390,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 213,
+"time_ma": 137.0,
+"geo_frame_idx": 863,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.4833507742575611,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2390,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 214,
+"time_ma": 136.0,
+"geo_frame_idx": 864,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.48686905278476944,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2391,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 215,
+"time_ma": 136.0,
+"geo_frame_idx": 864,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.48686905278476944,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2392,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 216,
+"time_ma": 136.0,
+"geo_frame_idx": 864,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.48686905278476944,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2392,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 217,
+"time_ma": 135.0,
+"geo_frame_idx": 865,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.49039671962961595,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2393,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 218,
+"time_ma": 135.0,
+"geo_frame_idx": 865,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.49039671962961595,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2393,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 219,
+"time_ma": 135.0,
+"geo_frame_idx": 865,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.49039671962961595,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2394,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 220,
+"time_ma": 134.0,
+"geo_frame_idx": 866,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.49393330288219967,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2395,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 221,
+"time_ma": 134.0,
+"geo_frame_idx": 866,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.49393330288219967,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2395,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 222,
+"time_ma": 134.0,
+"geo_frame_idx": 866,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.49393330288219967,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2396,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 223,
+"time_ma": 134.0,
+"geo_frame_idx": 866,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.49393330288219967,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2396,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 224,
+"time_ma": 133.0,
+"geo_frame_idx": 867,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.497478330462625,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2397,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 225,
+"time_ma": 133.0,
+"geo_frame_idx": 867,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.497478330462625,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2398,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 226,
+"time_ma": 133.0,
+"geo_frame_idx": 867,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.497478330462625,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2398,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 227,
+"time_ma": 132.0,
+"geo_frame_idx": 868,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5010313229385909,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2399,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 228,
+"time_ma": 132.0,
+"geo_frame_idx": 868,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5010313229385909,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2399,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 229,
+"time_ma": 132.0,
+"geo_frame_idx": 868,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5010313229385909,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2400,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 230,
+"time_ma": 131.0,
+"geo_frame_idx": 869,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5045917949320059,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2401,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 231,
+"time_ma": 131.0,
+"geo_frame_idx": 869,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5045917949320059,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2401,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 232,
+"time_ma": 131.0,
+"geo_frame_idx": 869,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5045917949320059,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2402,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 233,
+"time_ma": 131.0,
+"geo_frame_idx": 869,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5045917949320059,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2402,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 234,
+"time_ma": 130.0,
+"geo_frame_idx": 870,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5081592522925475,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2403,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 235,
+"time_ma": 130.0,
+"geo_frame_idx": 870,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5081592522925475,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2404,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 236,
+"time_ma": 130.0,
+"geo_frame_idx": 870,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5081592522925475,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2404,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 237,
+"time_ma": 129.0,
+"geo_frame_idx": 871,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5117332038491719,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2405,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 238,
+"time_ma": 129.0,
+"geo_frame_idx": 871,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5117332038491719,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2405,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 239,
+"time_ma": 129.0,
+"geo_frame_idx": 871,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5117332038491719,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2406,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 240,
+"time_ma": 128.0,
+"geo_frame_idx": 872,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5153131491175369,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2407,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 241,
+"time_ma": 128.0,
+"geo_frame_idx": 872,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5153131491175369,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2407,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 242,
+"time_ma": 128.0,
+"geo_frame_idx": 872,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5153131491175369,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2408,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 243,
+"time_ma": 128.0,
+"geo_frame_idx": 872,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5153131491175369,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2408,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 244,
+"time_ma": 127.0,
+"geo_frame_idx": 873,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5188985894497534,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2409,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 245,
+"time_ma": 127.0,
+"geo_frame_idx": 873,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5188985894497534,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2410,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 246,
+"time_ma": 127.0,
+"geo_frame_idx": 873,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5188985894497534,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2410,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 247,
+"time_ma": 126.0,
+"geo_frame_idx": 874,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5224890160937369,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2411,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 248,
+"time_ma": 126.0,
+"geo_frame_idx": 874,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5224890160937369,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2411,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 249,
+"time_ma": 126.0,
+"geo_frame_idx": 874,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5224890160937369,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2412,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 250,
+"time_ma": 125.0,
+"geo_frame_idx": 875,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5260839161037867,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2413,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 251,
+"time_ma": 125.0,
+"geo_frame_idx": 875,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5260839161037867,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2413,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 252,
+"time_ma": 125.0,
+"geo_frame_idx": 875,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5260839161037867,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2414,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 253,
+"time_ma": 125.0,
+"geo_frame_idx": 875,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5260839161037867,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2414,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 254,
+"time_ma": 124.0,
+"geo_frame_idx": 876,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5296827735578887,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2415,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 255,
+"time_ma": 124.0,
+"geo_frame_idx": 876,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5296827735578887,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2416,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 256,
+"time_ma": 124.0,
+"geo_frame_idx": 876,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5296827735578887,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2416,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 257,
+"time_ma": 123.0,
+"geo_frame_idx": 877,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5332850695315953,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2417,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 258,
+"time_ma": 123.0,
+"geo_frame_idx": 877,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5332850695315953,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2417,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 259,
+"time_ma": 123.0,
+"geo_frame_idx": 877,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5332850695315953,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2418,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 260,
+"time_ma": 122.0,
+"geo_frame_idx": 878,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5368902809932851,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2419,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 261,
+"time_ma": 122.0,
+"geo_frame_idx": 878,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5368902809932851,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2419,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 262,
+"time_ma": 122.0,
+"geo_frame_idx": 878,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5368902809932851,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2420,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 263,
+"time_ma": 122.0,
+"geo_frame_idx": 878,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5368902809932851,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2420,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 264,
+"time_ma": 121.0,
+"geo_frame_idx": 879,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5404978805671294,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2421,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 265,
+"time_ma": 121.0,
+"geo_frame_idx": 879,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5404978805671294,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2422,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 266,
+"time_ma": 121.0,
+"geo_frame_idx": 879,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5404978805671294,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2422,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 267,
+"time_ma": 120.0,
+"geo_frame_idx": 880,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5441073342456997,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2423,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 268,
+"time_ma": 120.0,
+"geo_frame_idx": 880,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5441073342456997,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2423,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 269,
+"time_ma": 120.0,
+"geo_frame_idx": 880,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5441073342456997,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2424,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 270,
+"time_ma": 119.0,
+"geo_frame_idx": 881,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5477181090770497,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2425,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 271,
+"time_ma": 119.0,
+"geo_frame_idx": 881,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5477181090770497,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2425,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 272,
+"time_ma": 119.0,
+"geo_frame_idx": 881,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5477181090770497,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2426,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 273,
+"time_ma": 119.0,
+"geo_frame_idx": 881,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5477181090770497,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2426,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 274,
+"time_ma": 118.0,
+"geo_frame_idx": 882,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5513296473802233,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2427,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 275,
+"time_ma": 118.0,
+"geo_frame_idx": 882,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5513296473802233,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2428,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 276,
+"time_ma": 118.0,
+"geo_frame_idx": 882,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5513296473802233,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2428,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 277,
+"time_ma": 117.0,
+"geo_frame_idx": 883,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.554941435626307,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2429,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 278,
+"time_ma": 117.0,
+"geo_frame_idx": 883,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.554941435626307,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2429,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 279,
+"time_ma": 117.0,
+"geo_frame_idx": 883,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.554941435626307,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2430,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 280,
+"time_ma": 116.0,
+"geo_frame_idx": 884,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.558552924469386,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2431,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 281,
+"time_ma": 116.0,
+"geo_frame_idx": 884,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.558552924469386,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2431,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 282,
+"time_ma": 116.0,
+"geo_frame_idx": 884,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.558552924469386,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2432,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 283,
+"time_ma": 116.0,
+"geo_frame_idx": 884,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.558552924469386,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2432,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 284,
+"time_ma": 115.0,
+"geo_frame_idx": 885,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5621635715340135,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2433,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 285,
+"time_ma": 115.0,
+"geo_frame_idx": 885,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5621635715340135,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2434,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 286,
+"time_ma": 115.0,
+"geo_frame_idx": 885,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5621635715340135,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2434,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 287,
+"time_ma": 114.0,
+"geo_frame_idx": 886,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5657728296221726,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2435,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 288,
+"time_ma": 114.0,
+"geo_frame_idx": 886,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5657728296221726,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2435,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 289,
+"time_ma": 114.0,
+"geo_frame_idx": 886,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5657728296221726,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2436,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 290,
+"time_ma": 113.0,
+"geo_frame_idx": 887,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5693801470210444,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2437,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 291,
+"time_ma": 113.0,
+"geo_frame_idx": 887,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5693801470210444,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2437,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 292,
+"time_ma": 113.0,
+"geo_frame_idx": 887,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5693801470210444,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2438,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 293,
+"time_ma": 113.0,
+"geo_frame_idx": 887,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5693801470210444,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2438,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 294,
+"time_ma": 112.0,
+"geo_frame_idx": 888,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5729849784051562,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2439,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 295,
+"time_ma": 112.0,
+"geo_frame_idx": 888,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5729849784051562,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2440,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 296,
+"time_ma": 112.0,
+"geo_frame_idx": 888,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5729849784051562,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2440,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 297,
+"time_ma": 111.0,
+"geo_frame_idx": 889,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.57658677091021,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2441,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 298,
+"time_ma": 111.0,
+"geo_frame_idx": 889,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.57658677091021,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2441,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 299,
+"time_ma": 111.0,
+"geo_frame_idx": 889,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.57658677091021,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2442,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 300,
+"time_ma": 110.0,
+"geo_frame_idx": 890,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.580184956435593,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2443,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 301,
+"time_ma": 110.0,
+"geo_frame_idx": 890,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.580184956435593,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2443,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 302,
+"time_ma": 110.0,
+"geo_frame_idx": 890,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.580184956435593,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2444,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 303,
+"time_ma": 110.0,
+"geo_frame_idx": 890,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.580184956435593,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2444,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 304,
+"time_ma": 109.0,
+"geo_frame_idx": 891,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5837789391532873,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2445,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 305,
+"time_ma": 109.0,
+"geo_frame_idx": 891,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5837789391532873,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2446,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 306,
+"time_ma": 109.0,
+"geo_frame_idx": 891,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5837789391532873,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2446,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 307,
+"time_ma": 108.0,
+"geo_frame_idx": 892,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5873681710614155,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2447,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 308,
+"time_ma": 108.0,
+"geo_frame_idx": 892,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5873681710614155,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2447,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 309,
+"time_ma": 108.0,
+"geo_frame_idx": 892,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5873681710614155,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2448,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 310,
+"time_ma": 107.0,
+"geo_frame_idx": 893,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5909520909267418,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2449,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 311,
+"time_ma": 107.0,
+"geo_frame_idx": 893,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5909520909267418,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2449,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 312,
+"time_ma": 107.0,
+"geo_frame_idx": 893,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5909520909267418,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2450,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 313,
+"time_ma": 107.0,
+"geo_frame_idx": 893,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5909520909267418,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2450,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 314,
+"time_ma": 106.0,
+"geo_frame_idx": 894,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.59453014572212,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2451,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 315,
+"time_ma": 106.0,
+"geo_frame_idx": 894,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.59453014572212,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2452,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 316,
+"time_ma": 106.0,
+"geo_frame_idx": 894,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.59453014572212,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2452,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 317,
+"time_ma": 105.0,
+"geo_frame_idx": 895,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5981017816787773,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2453,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 318,
+"time_ma": 105.0,
+"geo_frame_idx": 895,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5981017816787773,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2453,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 319,
+"time_ma": 105.0,
+"geo_frame_idx": 895,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.5981017816787773,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2454,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 320,
+"time_ma": 104.0,
+"geo_frame_idx": 896,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.6016664252248101,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2455,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 321,
+"time_ma": 104.0,
+"geo_frame_idx": 896,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.6016664252248101,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2455,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 322,
+"time_ma": 104.0,
+"geo_frame_idx": 896,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.6016664252248101,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2456,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 323,
+"time_ma": 104.0,
+"geo_frame_idx": 896,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.6016664252248101,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2456,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 324,
+"time_ma": 103.0,
+"geo_frame_idx": 897,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.6052235318602907,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2457,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 325,
+"time_ma": 103.0,
+"geo_frame_idx": 897,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.6052235318602907,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2458,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 326,
+"time_ma": 103.0,
+"geo_frame_idx": 897,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.6052235318602907,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2458,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 327,
+"time_ma": 102.0,
+"geo_frame_idx": 898,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.6087724691947519,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2459,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 328,
+"time_ma": 102.0,
+"geo_frame_idx": 898,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.6087724691947519,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2459,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 329,
+"time_ma": 102.0,
+"geo_frame_idx": 898,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.6087724691947519,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2460,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 330,
+"time_ma": 101.0,
+"geo_frame_idx": 899,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.6123126393005112,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2461,
+"aim_true": [
+10.0,
+-30.0
+]
+},
+{
+"anim_frame": 331,
+"time_ma": 101.0,
+"geo_frame_idx": 899,
+"camera_lon": -30.0,
+"camera_lat": 0.0,
+"dispersal": 0.6123126393005112,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2461,
+"aim_true": [
+10.0,
+-30.0
+]
+}
+]
+}

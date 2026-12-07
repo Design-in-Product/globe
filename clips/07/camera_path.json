@@ -1,0 +1,3382 @@
+{
+"metadata": {
+"clip": "07",
+"title": "India's run north, to today",
+"release": 1,
+"source_path": "camera_path_spin_v8.json",
+"source_anim_frames": [
+2462,
+2555
+],
+"speed": 0.4,
+"aim_true": [
+0.0,
+75.0
+],
+"frames_dir": "~/globe-render/frames",
+"frame_prefix": "globe_frame_",
+"fps": 24,
+"time_range": "101 Ma to 51 Ma",
+"pacing": "shipped path at 0.4x",
+"anim_frames": 235,
+"duration_sec": 9.79,
+"portrait": [
+1080,
+1920
+]
+},
+"eras": [
+{
+"time_ma": 1000,
+"label": "Rodinia assembling"
+},
+{
+"time_ma": 900,
+"label": "Rodinia assembled"
+},
+{
+"time_ma": 750,
+"label": "Rodinia breaking up"
+},
+{
+"time_ma": 550,
+"label": "Gondwana assembling"
+},
+{
+"time_ma": 480,
+"label": "Gondwana assembled"
+},
+{
+"time_ma": 380,
+"label": "Laurussia forming"
+},
+{
+"time_ma": 350,
+"label": "Pangaea assembling"
+},
+{
+"time_ma": 300,
+"label": "Pangaea coalescing"
+},
+{
+"time_ma": 250,
+"label": "Pangaea assembled"
+},
+{
+"time_ma": 200,
+"label": "Pangaea breaking up"
+},
+{
+"time_ma": 150,
+"label": "Atlantic Ocean opening"
+},
+{
+"time_ma": 100,
+"label": "India racing north"
+},
+{
+"time_ma": 66,
+"label": "K-Pg extinction"
+},
+{
+"time_ma": 50,
+"label": "Modern world forming"
+},
+{
+"time_ma": 0,
+"label": "Present day"
+}
+],
+"frames": [
+{
+"anim_frame": 0,
+"time_ma": 101.0,
+"geo_frame_idx": 899,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6123126393005112,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2462,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 1,
+"time_ma": 101.0,
+"geo_frame_idx": 899,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6123126393005112,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2462,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 2,
+"time_ma": 101.0,
+"geo_frame_idx": 899,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6123126393005112,
+"era_label": "Atlantic Ocean opening",
+"source_anim_frame": 2462,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 3,
+"time_ma": 100.0,
+"geo_frame_idx": 900,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.615843467680732,
+"era_label": "India racing north",
+"source_anim_frame": 2463,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 4,
+"time_ma": 100.0,
+"geo_frame_idx": 900,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.615843467680732,
+"era_label": "India racing north",
+"source_anim_frame": 2463,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 5,
+"time_ma": 100.0,
+"geo_frame_idx": 900,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.615843467680732,
+"era_label": "India racing north",
+"source_anim_frame": 2464,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 6,
+"time_ma": 100.0,
+"geo_frame_idx": 900,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.615843467680732,
+"era_label": "India racing north",
+"source_anim_frame": 2464,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 7,
+"time_ma": 100.0,
+"geo_frame_idx": 900,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.615843467680732,
+"era_label": "India racing north",
+"source_anim_frame": 2464,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 8,
+"time_ma": 99.0,
+"geo_frame_idx": 901,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6193643577634429,
+"era_label": "India racing north",
+"source_anim_frame": 2465,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 9,
+"time_ma": 99.0,
+"geo_frame_idx": 901,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6193643577634429,
+"era_label": "India racing north",
+"source_anim_frame": 2465,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 10,
+"time_ma": 99.0,
+"geo_frame_idx": 901,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6193643577634429,
+"era_label": "India racing north",
+"source_anim_frame": 2466,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 11,
+"time_ma": 99.0,
+"geo_frame_idx": 901,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6193643577634429,
+"era_label": "India racing north",
+"source_anim_frame": 2466,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 12,
+"time_ma": 99.0,
+"geo_frame_idx": 901,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6193643577634429,
+"era_label": "India racing north",
+"source_anim_frame": 2466,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 13,
+"time_ma": 98.0,
+"geo_frame_idx": 902,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6228747593564846,
+"era_label": "India racing north",
+"source_anim_frame": 2467,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 14,
+"time_ma": 98.0,
+"geo_frame_idx": 902,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6228747593564846,
+"era_label": "India racing north",
+"source_anim_frame": 2467,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 15,
+"time_ma": 98.0,
+"geo_frame_idx": 902,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6228747593564846,
+"era_label": "India racing north",
+"source_anim_frame": 2468,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 16,
+"time_ma": 98.0,
+"geo_frame_idx": 902,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6228747593564846,
+"era_label": "India racing north",
+"source_anim_frame": 2468,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 17,
+"time_ma": 98.0,
+"geo_frame_idx": 902,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6228747593564846,
+"era_label": "India racing north",
+"source_anim_frame": 2468,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 18,
+"time_ma": 97.0,
+"geo_frame_idx": 903,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6263740978815391,
+"era_label": "India racing north",
+"source_anim_frame": 2469,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 19,
+"time_ma": 97.0,
+"geo_frame_idx": 903,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6263740978815391,
+"era_label": "India racing north",
+"source_anim_frame": 2469,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 20,
+"time_ma": 97.0,
+"geo_frame_idx": 903,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6263740978815391,
+"era_label": "India racing north",
+"source_anim_frame": 2470,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 21,
+"time_ma": 97.0,
+"geo_frame_idx": 903,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6263740978815391,
+"era_label": "India racing north",
+"source_anim_frame": 2470,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 22,
+"time_ma": 97.0,
+"geo_frame_idx": 903,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6263740978815391,
+"era_label": "India racing north",
+"source_anim_frame": 2470,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 23,
+"time_ma": 96.0,
+"geo_frame_idx": 904,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6298617855832982,
+"era_label": "India racing north",
+"source_anim_frame": 2471,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 24,
+"time_ma": 96.0,
+"geo_frame_idx": 904,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6298617855832982,
+"era_label": "India racing north",
+"source_anim_frame": 2471,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 25,
+"time_ma": 96.0,
+"geo_frame_idx": 904,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6298617855832982,
+"era_label": "India racing north",
+"source_anim_frame": 2472,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 26,
+"time_ma": 96.0,
+"geo_frame_idx": 904,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6298617855832982,
+"era_label": "India racing north",
+"source_anim_frame": 2472,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 27,
+"time_ma": 96.0,
+"geo_frame_idx": 904,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6298617855832982,
+"era_label": "India racing north",
+"source_anim_frame": 2472,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 28,
+"time_ma": 95.0,
+"geo_frame_idx": 905,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6333372589194595,
+"era_label": "India racing north",
+"source_anim_frame": 2473,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 29,
+"time_ma": 95.0,
+"geo_frame_idx": 905,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6333372589194595,
+"era_label": "India racing north",
+"source_anim_frame": 2473,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 30,
+"time_ma": 95.0,
+"geo_frame_idx": 905,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6333372589194595,
+"era_label": "India racing north",
+"source_anim_frame": 2474,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 31,
+"time_ma": 95.0,
+"geo_frame_idx": 905,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6333372589194595,
+"era_label": "India racing north",
+"source_anim_frame": 2474,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 32,
+"time_ma": 95.0,
+"geo_frame_idx": 905,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6333372589194595,
+"era_label": "India racing north",
+"source_anim_frame": 2474,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 33,
+"time_ma": 94.0,
+"geo_frame_idx": 906,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6367999466978019,
+"era_label": "India racing north",
+"source_anim_frame": 2475,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 34,
+"time_ma": 94.0,
+"geo_frame_idx": 906,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6367999466978019,
+"era_label": "India racing north",
+"source_anim_frame": 2475,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 35,
+"time_ma": 94.0,
+"geo_frame_idx": 906,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6367999466978019,
+"era_label": "India racing north",
+"source_anim_frame": 2476,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 36,
+"time_ma": 94.0,
+"geo_frame_idx": 906,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6367999466978019,
+"era_label": "India racing north",
+"source_anim_frame": 2476,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 37,
+"time_ma": 94.0,
+"geo_frame_idx": 906,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6367999466978019,
+"era_label": "India racing north",
+"source_anim_frame": 2476,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 38,
+"time_ma": 93.0,
+"geo_frame_idx": 907,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6402492617640727,
+"era_label": "India racing north",
+"source_anim_frame": 2477,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 39,
+"time_ma": 93.0,
+"geo_frame_idx": 907,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6402492617640727,
+"era_label": "India racing north",
+"source_anim_frame": 2477,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 40,
+"time_ma": 93.0,
+"geo_frame_idx": 907,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6402492617640727,
+"era_label": "India racing north",
+"source_anim_frame": 2478,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 41,
+"time_ma": 93.0,
+"geo_frame_idx": 907,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6402492617640727,
+"era_label": "India racing north",
+"source_anim_frame": 2478,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 42,
+"time_ma": 93.0,
+"geo_frame_idx": 907,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6402492617640727,
+"era_label": "India racing north",
+"source_anim_frame": 2478,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 43,
+"time_ma": 92.0,
+"geo_frame_idx": 908,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.643684624336634,
+"era_label": "India racing north",
+"source_anim_frame": 2479,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 44,
+"time_ma": 92.0,
+"geo_frame_idx": 908,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.643684624336634,
+"era_label": "India racing north",
+"source_anim_frame": 2479,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 45,
+"time_ma": 92.0,
+"geo_frame_idx": 908,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.643684624336634,
+"era_label": "India racing north",
+"source_anim_frame": 2480,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 46,
+"time_ma": 92.0,
+"geo_frame_idx": 908,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.643684624336634,
+"era_label": "India racing north",
+"source_anim_frame": 2480,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 47,
+"time_ma": 92.0,
+"geo_frame_idx": 908,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.643684624336634,
+"era_label": "India racing north",
+"source_anim_frame": 2480,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 48,
+"time_ma": 91.0,
+"geo_frame_idx": 909,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6471054336200812,
+"era_label": "India racing north",
+"source_anim_frame": 2481,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 49,
+"time_ma": 91.0,
+"geo_frame_idx": 909,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6471054336200812,
+"era_label": "India racing north",
+"source_anim_frame": 2481,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 50,
+"time_ma": 91.0,
+"geo_frame_idx": 909,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6471054336200812,
+"era_label": "India racing north",
+"source_anim_frame": 2482,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 51,
+"time_ma": 91.0,
+"geo_frame_idx": 909,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6471054336200812,
+"era_label": "India racing north",
+"source_anim_frame": 2482,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 52,
+"time_ma": 91.0,
+"geo_frame_idx": 909,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6471054336200812,
+"era_label": "India racing north",
+"source_anim_frame": 2482,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 53,
+"time_ma": 90.0,
+"geo_frame_idx": 910,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6505111226485164,
+"era_label": "India racing north",
+"source_anim_frame": 2483,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 54,
+"time_ma": 90.0,
+"geo_frame_idx": 910,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6505111226485164,
+"era_label": "India racing north",
+"source_anim_frame": 2483,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 55,
+"time_ma": 90.0,
+"geo_frame_idx": 910,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6505111226485164,
+"era_label": "India racing north",
+"source_anim_frame": 2484,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 56,
+"time_ma": 90.0,
+"geo_frame_idx": 910,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6505111226485164,
+"era_label": "India racing north",
+"source_anim_frame": 2484,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 57,
+"time_ma": 90.0,
+"geo_frame_idx": 910,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6505111226485164,
+"era_label": "India racing north",
+"source_anim_frame": 2484,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 58,
+"time_ma": 89.0,
+"geo_frame_idx": 911,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.653901109101252,
+"era_label": "India racing north",
+"source_anim_frame": 2485,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 59,
+"time_ma": 89.0,
+"geo_frame_idx": 911,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.653901109101252,
+"era_label": "India racing north",
+"source_anim_frame": 2485,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 60,
+"time_ma": 89.0,
+"geo_frame_idx": 911,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.653901109101252,
+"era_label": "India racing north",
+"source_anim_frame": 2486,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 61,
+"time_ma": 89.0,
+"geo_frame_idx": 911,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.653901109101252,
+"era_label": "India racing north",
+"source_anim_frame": 2486,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 62,
+"time_ma": 89.0,
+"geo_frame_idx": 911,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.653901109101252,
+"era_label": "India racing north",
+"source_anim_frame": 2486,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 63,
+"time_ma": 88.0,
+"geo_frame_idx": 912,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6572747820467476,
+"era_label": "India racing north",
+"source_anim_frame": 2487,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 64,
+"time_ma": 88.0,
+"geo_frame_idx": 912,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6572747820467476,
+"era_label": "India racing north",
+"source_anim_frame": 2487,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 65,
+"time_ma": 88.0,
+"geo_frame_idx": 912,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6572747820467476,
+"era_label": "India racing north",
+"source_anim_frame": 2488,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 66,
+"time_ma": 88.0,
+"geo_frame_idx": 912,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6572747820467476,
+"era_label": "India racing north",
+"source_anim_frame": 2488,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 67,
+"time_ma": 88.0,
+"geo_frame_idx": 912,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6572747820467476,
+"era_label": "India racing north",
+"source_anim_frame": 2488,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 68,
+"time_ma": 87.0,
+"geo_frame_idx": 913,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6606315800521112,
+"era_label": "India racing north",
+"source_anim_frame": 2489,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 69,
+"time_ma": 87.0,
+"geo_frame_idx": 913,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6606315800521112,
+"era_label": "India racing north",
+"source_anim_frame": 2489,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 70,
+"time_ma": 87.0,
+"geo_frame_idx": 913,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6606315800521112,
+"era_label": "India racing north",
+"source_anim_frame": 2490,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 71,
+"time_ma": 87.0,
+"geo_frame_idx": 913,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6606315800521112,
+"era_label": "India racing north",
+"source_anim_frame": 2490,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 72,
+"time_ma": 87.0,
+"geo_frame_idx": 913,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6606315800521112,
+"era_label": "India racing north",
+"source_anim_frame": 2490,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 73,
+"time_ma": 86.0,
+"geo_frame_idx": 914,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6639709212183476,
+"era_label": "India racing north",
+"source_anim_frame": 2491,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 74,
+"time_ma": 86.0,
+"geo_frame_idx": 914,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6639709212183476,
+"era_label": "India racing north",
+"source_anim_frame": 2491,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 75,
+"time_ma": 86.0,
+"geo_frame_idx": 914,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6639709212183476,
+"era_label": "India racing north",
+"source_anim_frame": 2492,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 76,
+"time_ma": 86.0,
+"geo_frame_idx": 914,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6639709212183476,
+"era_label": "India racing north",
+"source_anim_frame": 2492,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 77,
+"time_ma": 86.0,
+"geo_frame_idx": 914,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6639709212183476,
+"era_label": "India racing north",
+"source_anim_frame": 2492,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 78,
+"time_ma": 85.0,
+"geo_frame_idx": 915,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6672922258448984,
+"era_label": "India racing north",
+"source_anim_frame": 2493,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 79,
+"time_ma": 85.0,
+"geo_frame_idx": 915,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6672922258448984,
+"era_label": "India racing north",
+"source_anim_frame": 2493,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 80,
+"time_ma": 85.0,
+"geo_frame_idx": 915,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6672922258448984,
+"era_label": "India racing north",
+"source_anim_frame": 2494,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 81,
+"time_ma": 85.0,
+"geo_frame_idx": 915,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6672922258448984,
+"era_label": "India racing north",
+"source_anim_frame": 2494,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 82,
+"time_ma": 85.0,
+"geo_frame_idx": 915,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6672922258448984,
+"era_label": "India racing north",
+"source_anim_frame": 2494,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 83,
+"time_ma": 84.0,
+"geo_frame_idx": 916,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6705949212448093,
+"era_label": "India racing north",
+"source_anim_frame": 2495,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 84,
+"time_ma": 84.0,
+"geo_frame_idx": 916,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6705949212448093,
+"era_label": "India racing north",
+"source_anim_frame": 2495,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 85,
+"time_ma": 84.0,
+"geo_frame_idx": 916,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6705949212448093,
+"era_label": "India racing north",
+"source_anim_frame": 2496,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 86,
+"time_ma": 84.0,
+"geo_frame_idx": 916,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6705949212448093,
+"era_label": "India racing north",
+"source_anim_frame": 2496,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 87,
+"time_ma": 84.0,
+"geo_frame_idx": 916,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6705949212448093,
+"era_label": "India racing north",
+"source_anim_frame": 2496,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 88,
+"time_ma": 83.0,
+"geo_frame_idx": 917,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6738784282622212,
+"era_label": "India racing north",
+"source_anim_frame": 2497,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 89,
+"time_ma": 83.0,
+"geo_frame_idx": 917,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6738784282622212,
+"era_label": "India racing north",
+"source_anim_frame": 2497,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 90,
+"time_ma": 83.0,
+"geo_frame_idx": 917,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6738784282622212,
+"era_label": "India racing north",
+"source_anim_frame": 2498,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 91,
+"time_ma": 83.0,
+"geo_frame_idx": 917,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6738784282622212,
+"era_label": "India racing north",
+"source_anim_frame": 2498,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 92,
+"time_ma": 83.0,
+"geo_frame_idx": 917,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6738784282622212,
+"era_label": "India racing north",
+"source_anim_frame": 2498,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 93,
+"time_ma": 82.0,
+"geo_frame_idx": 918,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6771421695288157,
+"era_label": "India racing north",
+"source_anim_frame": 2499,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 94,
+"time_ma": 82.0,
+"geo_frame_idx": 918,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6771421695288157,
+"era_label": "India racing north",
+"source_anim_frame": 2499,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 95,
+"time_ma": 82.0,
+"geo_frame_idx": 918,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6771421695288157,
+"era_label": "India racing north",
+"source_anim_frame": 2500,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 96,
+"time_ma": 82.0,
+"geo_frame_idx": 918,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6771421695288157,
+"era_label": "India racing north",
+"source_anim_frame": 2500,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 97,
+"time_ma": 82.0,
+"geo_frame_idx": 918,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6771421695288157,
+"era_label": "India racing north",
+"source_anim_frame": 2500,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 98,
+"time_ma": 81.0,
+"geo_frame_idx": 919,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6803855745047069,
+"era_label": "India racing north",
+"source_anim_frame": 2501,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 99,
+"time_ma": 81.0,
+"geo_frame_idx": 919,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6803855745047069,
+"era_label": "India racing north",
+"source_anim_frame": 2501,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 100,
+"time_ma": 81.0,
+"geo_frame_idx": 919,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6803855745047069,
+"era_label": "India racing north",
+"source_anim_frame": 2502,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 101,
+"time_ma": 81.0,
+"geo_frame_idx": 919,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6803855745047069,
+"era_label": "India racing north",
+"source_anim_frame": 2502,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 102,
+"time_ma": 81.0,
+"geo_frame_idx": 919,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6803855745047069,
+"era_label": "India racing north",
+"source_anim_frame": 2502,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 103,
+"time_ma": 80.0,
+"geo_frame_idx": 920,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6836080631449694,
+"era_label": "India racing north",
+"source_anim_frame": 2503,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 104,
+"time_ma": 80.0,
+"geo_frame_idx": 920,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6836080631449694,
+"era_label": "India racing north",
+"source_anim_frame": 2503,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 105,
+"time_ma": 80.0,
+"geo_frame_idx": 920,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6836080631449694,
+"era_label": "India racing north",
+"source_anim_frame": 2504,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 106,
+"time_ma": 80.0,
+"geo_frame_idx": 920,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6836080631449694,
+"era_label": "India racing north",
+"source_anim_frame": 2504,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 107,
+"time_ma": 80.0,
+"geo_frame_idx": 920,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6836080631449694,
+"era_label": "India racing north",
+"source_anim_frame": 2504,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 108,
+"time_ma": 79.0,
+"geo_frame_idx": 921,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6868090681936471,
+"era_label": "India racing north",
+"source_anim_frame": 2505,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 109,
+"time_ma": 79.0,
+"geo_frame_idx": 921,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6868090681936471,
+"era_label": "India racing north",
+"source_anim_frame": 2505,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 110,
+"time_ma": 79.0,
+"geo_frame_idx": 921,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6868090681936471,
+"era_label": "India racing north",
+"source_anim_frame": 2506,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 111,
+"time_ma": 79.0,
+"geo_frame_idx": 921,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6868090681936471,
+"era_label": "India racing north",
+"source_anim_frame": 2506,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 112,
+"time_ma": 79.0,
+"geo_frame_idx": 921,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6868090681936471,
+"era_label": "India racing north",
+"source_anim_frame": 2506,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 113,
+"time_ma": 78.0,
+"geo_frame_idx": 922,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6899880055689727,
+"era_label": "India racing north",
+"source_anim_frame": 2507,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 114,
+"time_ma": 78.0,
+"geo_frame_idx": 922,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6899880055689727,
+"era_label": "India racing north",
+"source_anim_frame": 2507,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 115,
+"time_ma": 78.0,
+"geo_frame_idx": 922,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6899880055689727,
+"era_label": "India racing north",
+"source_anim_frame": 2508,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 116,
+"time_ma": 78.0,
+"geo_frame_idx": 922,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6899880055689727,
+"era_label": "India racing north",
+"source_anim_frame": 2508,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 117,
+"time_ma": 78.0,
+"geo_frame_idx": 922,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6899880055689727,
+"era_label": "India racing north",
+"source_anim_frame": 2508,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 118,
+"time_ma": 77.0,
+"geo_frame_idx": 923,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6931442962267174,
+"era_label": "India racing north",
+"source_anim_frame": 2509,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 119,
+"time_ma": 77.0,
+"geo_frame_idx": 923,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6931442962267174,
+"era_label": "India racing north",
+"source_anim_frame": 2509,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 120,
+"time_ma": 77.0,
+"geo_frame_idx": 923,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6931442962267174,
+"era_label": "India racing north",
+"source_anim_frame": 2510,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 121,
+"time_ma": 77.0,
+"geo_frame_idx": 923,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6931442962267174,
+"era_label": "India racing north",
+"source_anim_frame": 2510,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 122,
+"time_ma": 77.0,
+"geo_frame_idx": 923,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6931442962267174,
+"era_label": "India racing north",
+"source_anim_frame": 2510,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 123,
+"time_ma": 76.0,
+"geo_frame_idx": 924,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6962773683753544,
+"era_label": "India racing north",
+"source_anim_frame": 2511,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 124,
+"time_ma": 76.0,
+"geo_frame_idx": 924,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6962773683753544,
+"era_label": "India racing north",
+"source_anim_frame": 2511,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 125,
+"time_ma": 76.0,
+"geo_frame_idx": 924,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6962773683753544,
+"era_label": "India racing north",
+"source_anim_frame": 2512,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 126,
+"time_ma": 76.0,
+"geo_frame_idx": 924,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6962773683753544,
+"era_label": "India racing north",
+"source_anim_frame": 2512,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 127,
+"time_ma": 76.0,
+"geo_frame_idx": 924,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6962773683753544,
+"era_label": "India racing north",
+"source_anim_frame": 2512,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 128,
+"time_ma": 75.0,
+"geo_frame_idx": 925,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6993866584396266,
+"era_label": "India racing north",
+"source_anim_frame": 2513,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 129,
+"time_ma": 75.0,
+"geo_frame_idx": 925,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6993866584396266,
+"era_label": "India racing north",
+"source_anim_frame": 2513,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 130,
+"time_ma": 75.0,
+"geo_frame_idx": 925,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6993866584396266,
+"era_label": "India racing north",
+"source_anim_frame": 2514,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 131,
+"time_ma": 75.0,
+"geo_frame_idx": 925,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6993866584396266,
+"era_label": "India racing north",
+"source_anim_frame": 2514,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 132,
+"time_ma": 75.0,
+"geo_frame_idx": 925,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.6993866584396266,
+"era_label": "India racing north",
+"source_anim_frame": 2514,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 133,
+"time_ma": 74.0,
+"geo_frame_idx": 926,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.702471599105645,
+"era_label": "India racing north",
+"source_anim_frame": 2515,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 134,
+"time_ma": 74.0,
+"geo_frame_idx": 926,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.702471599105645,
+"era_label": "India racing north",
+"source_anim_frame": 2515,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 135,
+"time_ma": 74.0,
+"geo_frame_idx": 926,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.702471599105645,
+"era_label": "India racing north",
+"source_anim_frame": 2516,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 136,
+"time_ma": 74.0,
+"geo_frame_idx": 926,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.702471599105645,
+"era_label": "India racing north",
+"source_anim_frame": 2516,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 137,
+"time_ma": 74.0,
+"geo_frame_idx": 926,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.702471599105645,
+"era_label": "India racing north",
+"source_anim_frame": 2516,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 138,
+"time_ma": 73.0,
+"geo_frame_idx": 927,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7055316267844226,
+"era_label": "India racing north",
+"source_anim_frame": 2517,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 139,
+"time_ma": 73.0,
+"geo_frame_idx": 927,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7055316267844226,
+"era_label": "India racing north",
+"source_anim_frame": 2517,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 140,
+"time_ma": 73.0,
+"geo_frame_idx": 927,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7055316267844226,
+"era_label": "India racing north",
+"source_anim_frame": 2518,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 141,
+"time_ma": 73.0,
+"geo_frame_idx": 927,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7055316267844226,
+"era_label": "India racing north",
+"source_anim_frame": 2518,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 142,
+"time_ma": 73.0,
+"geo_frame_idx": 927,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7055316267844226,
+"era_label": "India racing north",
+"source_anim_frame": 2518,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 143,
+"time_ma": 72.0,
+"geo_frame_idx": 928,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7085661833516315,
+"era_label": "India racing north",
+"source_anim_frame": 2519,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 144,
+"time_ma": 72.0,
+"geo_frame_idx": 928,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7085661833516315,
+"era_label": "India racing north",
+"source_anim_frame": 2519,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 145,
+"time_ma": 72.0,
+"geo_frame_idx": 928,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7085661833516315,
+"era_label": "India racing north",
+"source_anim_frame": 2520,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 146,
+"time_ma": 72.0,
+"geo_frame_idx": 928,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7085661833516315,
+"era_label": "India racing north",
+"source_anim_frame": 2520,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 147,
+"time_ma": 72.0,
+"geo_frame_idx": 928,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7085661833516315,
+"era_label": "India racing north",
+"source_anim_frame": 2520,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 148,
+"time_ma": 71.0,
+"geo_frame_idx": 929,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.711574709913177,
+"era_label": "India racing north",
+"source_anim_frame": 2521,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 149,
+"time_ma": 71.0,
+"geo_frame_idx": 929,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.711574709913177,
+"era_label": "India racing north",
+"source_anim_frame": 2521,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 150,
+"time_ma": 71.0,
+"geo_frame_idx": 929,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.711574709913177,
+"era_label": "India racing north",
+"source_anim_frame": 2522,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 151,
+"time_ma": 71.0,
+"geo_frame_idx": 929,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.711574709913177,
+"era_label": "India racing north",
+"source_anim_frame": 2522,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 152,
+"time_ma": 71.0,
+"geo_frame_idx": 929,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.711574709913177,
+"era_label": "India racing north",
+"source_anim_frame": 2522,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 153,
+"time_ma": 70.0,
+"geo_frame_idx": 930,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7145566501186668,
+"era_label": "India racing north",
+"source_anim_frame": 2523,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 154,
+"time_ma": 70.0,
+"geo_frame_idx": 930,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7145566501186668,
+"era_label": "India racing north",
+"source_anim_frame": 2523,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 155,
+"time_ma": 70.0,
+"geo_frame_idx": 930,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7145566501186668,
+"era_label": "India racing north",
+"source_anim_frame": 2524,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 156,
+"time_ma": 70.0,
+"geo_frame_idx": 930,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7145566501186668,
+"era_label": "India racing north",
+"source_anim_frame": 2524,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 157,
+"time_ma": 70.0,
+"geo_frame_idx": 930,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7145566501186668,
+"era_label": "India racing north",
+"source_anim_frame": 2524,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 158,
+"time_ma": 69.0,
+"geo_frame_idx": 931,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7175114346648591,
+"era_label": "India racing north",
+"source_anim_frame": 2525,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 159,
+"time_ma": 69.0,
+"geo_frame_idx": 931,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7175114346648591,
+"era_label": "India racing north",
+"source_anim_frame": 2525,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 160,
+"time_ma": 69.0,
+"geo_frame_idx": 931,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7175114346648591,
+"era_label": "India racing north",
+"source_anim_frame": 2526,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 161,
+"time_ma": 69.0,
+"geo_frame_idx": 931,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7175114346648591,
+"era_label": "India racing north",
+"source_anim_frame": 2526,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 162,
+"time_ma": 69.0,
+"geo_frame_idx": 931,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7175114346648591,
+"era_label": "India racing north",
+"source_anim_frame": 2526,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 163,
+"time_ma": 68.0,
+"geo_frame_idx": 932,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7204385287054502,
+"era_label": "India racing north",
+"source_anim_frame": 2527,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 164,
+"time_ma": 68.0,
+"geo_frame_idx": 932,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7204385287054502,
+"era_label": "India racing north",
+"source_anim_frame": 2527,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 165,
+"time_ma": 68.0,
+"geo_frame_idx": 932,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7204385287054502,
+"era_label": "India racing north",
+"source_anim_frame": 2528,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 166,
+"time_ma": 68.0,
+"geo_frame_idx": 932,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7204385287054502,
+"era_label": "India racing north",
+"source_anim_frame": 2528,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 167,
+"time_ma": 68.0,
+"geo_frame_idx": 932,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7204385287054502,
+"era_label": "India racing north",
+"source_anim_frame": 2528,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 168,
+"time_ma": 67.0,
+"geo_frame_idx": 933,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7233373842704748,
+"era_label": "India racing north",
+"source_anim_frame": 2529,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 169,
+"time_ma": 67.0,
+"geo_frame_idx": 933,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7233373842704748,
+"era_label": "India racing north",
+"source_anim_frame": 2529,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 170,
+"time_ma": 67.0,
+"geo_frame_idx": 933,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7233373842704748,
+"era_label": "India racing north",
+"source_anim_frame": 2530,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 171,
+"time_ma": 67.0,
+"geo_frame_idx": 933,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7233373842704748,
+"era_label": "India racing north",
+"source_anim_frame": 2530,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 172,
+"time_ma": 67.0,
+"geo_frame_idx": 933,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7233373842704748,
+"era_label": "India racing north",
+"source_anim_frame": 2530,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 173,
+"time_ma": 66.0,
+"geo_frame_idx": 934,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7262074552242064,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2531,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 174,
+"time_ma": 66.0,
+"geo_frame_idx": 934,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7262074552242064,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2531,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 175,
+"time_ma": 66.0,
+"geo_frame_idx": 934,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7262074552242064,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2532,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 176,
+"time_ma": 66.0,
+"geo_frame_idx": 934,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7262074552242064,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2532,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 177,
+"time_ma": 66.0,
+"geo_frame_idx": 934,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7262074552242064,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2532,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 178,
+"time_ma": 65.0,
+"geo_frame_idx": 935,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7290482034533713,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2533,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 179,
+"time_ma": 65.0,
+"geo_frame_idx": 935,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7290482034533713,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2533,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 180,
+"time_ma": 65.0,
+"geo_frame_idx": 935,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7290482034533713,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2534,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 181,
+"time_ma": 65.0,
+"geo_frame_idx": 935,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7290482034533713,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2534,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 182,
+"time_ma": 65.0,
+"geo_frame_idx": 935,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7290482034533713,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2534,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 183,
+"time_ma": 64.0,
+"geo_frame_idx": 936,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7318590896323788,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2535,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 184,
+"time_ma": 64.0,
+"geo_frame_idx": 936,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7318590896323788,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2535,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 185,
+"time_ma": 64.0,
+"geo_frame_idx": 936,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7318590896323788,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2536,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 186,
+"time_ma": 64.0,
+"geo_frame_idx": 936,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7318590896323788,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2536,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 187,
+"time_ma": 64.0,
+"geo_frame_idx": 936,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7318590896323788,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2536,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 188,
+"time_ma": 63.0,
+"geo_frame_idx": 937,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7346395832447103,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2537,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 189,
+"time_ma": 63.0,
+"geo_frame_idx": 937,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7346395832447103,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2537,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 190,
+"time_ma": 63.0,
+"geo_frame_idx": 937,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7346395832447103,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2538,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 191,
+"time_ma": 63.0,
+"geo_frame_idx": 937,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7346395832447103,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2538,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 192,
+"time_ma": 63.0,
+"geo_frame_idx": 937,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7346395832447103,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2538,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 193,
+"time_ma": 62.0,
+"geo_frame_idx": 938,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.737389145352939,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2539,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 194,
+"time_ma": 62.0,
+"geo_frame_idx": 938,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.737389145352939,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2539,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 195,
+"time_ma": 62.0,
+"geo_frame_idx": 938,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.737389145352939,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2540,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 196,
+"time_ma": 62.0,
+"geo_frame_idx": 938,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.737389145352939,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2540,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 197,
+"time_ma": 62.0,
+"geo_frame_idx": 938,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.737389145352939,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2540,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 198,
+"time_ma": 61.0,
+"geo_frame_idx": 939,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7401072545372964,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2541,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 199,
+"time_ma": 61.0,
+"geo_frame_idx": 939,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7401072545372964,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2541,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 200,
+"time_ma": 61.0,
+"geo_frame_idx": 939,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7401072545372964,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2542,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 201,
+"time_ma": 61.0,
+"geo_frame_idx": 939,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7401072545372964,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2542,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 202,
+"time_ma": 61.0,
+"geo_frame_idx": 939,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7401072545372964,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2542,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 203,
+"time_ma": 60.0,
+"geo_frame_idx": 940,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7427933876794733,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2543,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 204,
+"time_ma": 60.0,
+"geo_frame_idx": 940,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7427933876794733,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2543,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 205,
+"time_ma": 60.0,
+"geo_frame_idx": 940,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7427933876794733,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2544,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 206,
+"time_ma": 60.0,
+"geo_frame_idx": 940,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7427933876794733,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2544,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 207,
+"time_ma": 60.0,
+"geo_frame_idx": 940,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7427933876794733,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2544,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 208,
+"time_ma": 59.0,
+"geo_frame_idx": 941,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.745447026125658,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2545,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 209,
+"time_ma": 59.0,
+"geo_frame_idx": 941,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.745447026125658,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2545,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 210,
+"time_ma": 59.0,
+"geo_frame_idx": 941,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.745447026125658,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2546,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 211,
+"time_ma": 59.0,
+"geo_frame_idx": 941,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.745447026125658,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2546,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 212,
+"time_ma": 59.0,
+"geo_frame_idx": 941,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.745447026125658,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2546,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 213,
+"time_ma": 58.0,
+"geo_frame_idx": 942,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7480676590150239,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2547,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 214,
+"time_ma": 58.0,
+"geo_frame_idx": 942,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7480676590150239,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2547,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 215,
+"time_ma": 58.0,
+"geo_frame_idx": 942,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7480676590150239,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2548,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 216,
+"time_ma": 58.0,
+"geo_frame_idx": 942,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7480676590150239,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2548,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 217,
+"time_ma": 58.0,
+"geo_frame_idx": 942,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7480676590150239,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2548,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 218,
+"time_ma": 57.0,
+"geo_frame_idx": 943,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7506547733201874,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2549,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 219,
+"time_ma": 57.0,
+"geo_frame_idx": 943,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7506547733201874,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2549,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 220,
+"time_ma": 56.0,
+"geo_frame_idx": 944,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7532078641459303,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2550,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 221,
+"time_ma": 56.0,
+"geo_frame_idx": 944,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7532078641459303,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2550,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 222,
+"time_ma": 56.0,
+"geo_frame_idx": 944,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7532078641459303,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2550,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 223,
+"time_ma": 55.0,
+"geo_frame_idx": 945,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7557264279528467,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2551,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 224,
+"time_ma": 55.0,
+"geo_frame_idx": 945,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7557264279528467,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2551,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 225,
+"time_ma": 54.0,
+"geo_frame_idx": 946,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.758209973033952,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2552,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 226,
+"time_ma": 54.0,
+"geo_frame_idx": 946,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.758209973033952,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2552,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 227,
+"time_ma": 54.0,
+"geo_frame_idx": 946,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.758209973033952,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2552,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 228,
+"time_ma": 53.0,
+"geo_frame_idx": 947,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7606580067911991,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2553,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 229,
+"time_ma": 53.0,
+"geo_frame_idx": 947,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.7606580067911991,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2553,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 230,
+"time_ma": 52.0,
+"geo_frame_idx": 948,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.763070040607733,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2554,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 231,
+"time_ma": 52.0,
+"geo_frame_idx": 948,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.763070040607733,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2554,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 232,
+"time_ma": 52.0,
+"geo_frame_idx": 948,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.763070040607733,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2554,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 233,
+"time_ma": 51.0,
+"geo_frame_idx": 949,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.765445594842497,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2555,
+"aim_true": [
+0.0,
+75.0
+]
+},
+{
+"anim_frame": 234,
+"time_ma": 51.0,
+"geo_frame_idx": 949,
+"camera_lon": 78.76230546745046,
+"camera_lat": 42.13841523870687,
+"dispersal": 0.765445594842497,
+"era_label": "K-Pg extinction",
+"source_anim_frame": 2555,
+"aim_true": [
+0.0,
+75.0
+]
+}
+]
+}

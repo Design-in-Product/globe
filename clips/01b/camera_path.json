@@ -1,0 +1,2389 @@
+{
+"metadata": {
+"clip": "01b",
+"title": "One slow turn (drift at 2x)",
+"release": 2,
+"source_path": "prequel_camera_path_v3.json",
+"source_anim_frames": [
+132,
+599
+],
+"speed": 2.0,
+"aim_true": null,
+"frames_dir": "~/globe-render/prequel_frames",
+"frame_prefix": "prequel_frame_",
+"fps": 24,
+"time_range": "1800 Ma to 1606 Ma",
+"pacing": "shipped path at 2.0x",
+"anim_frames": 234,
+"duration_sec": 9.75,
+"portrait": [
+1080,
+1920
+]
+},
+"eras": [
+{
+"start_ma": 1800,
+"end_ma": 1600,
+"label": "Statherian Period"
+},
+{
+"start_ma": 1600,
+"end_ma": 1400,
+"label": "Calymmian Period"
+},
+{
+"start_ma": 1400,
+"end_ma": 1200,
+"label": "Ectasian Period"
+},
+{
+"start_ma": 1200,
+"end_ma": 1000,
+"label": "Stenian Period"
+}
+],
+"frames": [
+{
+"anim_frame": 0,
+"time_ma": 1800.0,
+"geo_frame_idx": 0,
+"camera_lon": -110.0,
+"camera_lat": 10.0,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 132
+},
+{
+"anim_frame": 1,
+"time_ma": 1799.0,
+"geo_frame_idx": 1,
+"camera_lon": -110.0445716286398,
+"camera_lat": 10.022285814319906,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 134
+},
+{
+"anim_frame": 2,
+"time_ma": 1798.0,
+"geo_frame_idx": 2,
+"camera_lon": -110.08905993337204,
+"camera_lat": 10.044529966686026,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 136
+},
+{
+"anim_frame": 3,
+"time_ma": 1798.0,
+"geo_frame_idx": 2,
+"camera_lon": -110.13346480091546,
+"camera_lat": 10.06673240045773,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 138
+},
+{
+"anim_frame": 4,
+"time_ma": 1797.0,
+"geo_frame_idx": 3,
+"camera_lon": -110.17778611798876,
+"camera_lat": 10.08889305899438,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 140
+},
+{
+"anim_frame": 5,
+"time_ma": 1796.0,
+"geo_frame_idx": 4,
+"camera_lon": -110.22202377131069,
+"camera_lat": 10.111011885655344,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 142
+},
+{
+"anim_frame": 6,
+"time_ma": 1795.0,
+"geo_frame_idx": 5,
+"camera_lon": -110.26617764759997,
+"camera_lat": 10.133088823799993,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 144
+},
+{
+"anim_frame": 7,
+"time_ma": 1794.0,
+"geo_frame_idx": 6,
+"camera_lon": -110.31024763357537,
+"camera_lat": 10.15512381678769,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 146
+},
+{
+"anim_frame": 8,
+"time_ma": 1793.0,
+"geo_frame_idx": 7,
+"camera_lon": -110.3542336159556,
+"camera_lat": 10.177116807977802,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 148
+},
+{
+"anim_frame": 9,
+"time_ma": 1793.0,
+"geo_frame_idx": 7,
+"camera_lon": -110.39813548145939,
+"camera_lat": 10.199067740729694,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 150
+},
+{
+"anim_frame": 10,
+"time_ma": 1792.0,
+"geo_frame_idx": 8,
+"camera_lon": -110.44195311680546,
+"camera_lat": 10.22097655840274,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 152
+},
+{
+"anim_frame": 11,
+"time_ma": 1791.0,
+"geo_frame_idx": 9,
+"camera_lon": -110.4856864087126,
+"camera_lat": 10.242843204356301,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 154
+},
+{
+"anim_frame": 12,
+"time_ma": 1790.0,
+"geo_frame_idx": 10,
+"camera_lon": -110.52933524389948,
+"camera_lat": 10.264667621949746,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 156
+},
+{
+"anim_frame": 13,
+"time_ma": 1789.0,
+"geo_frame_idx": 11,
+"camera_lon": -110.57289950908486,
+"camera_lat": 10.28644975454244,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 158
+},
+{
+"anim_frame": 14,
+"time_ma": 1788.0,
+"geo_frame_idx": 12,
+"camera_lon": -110.61637909098751,
+"camera_lat": 10.308189545493752,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 160
+},
+{
+"anim_frame": 15,
+"time_ma": 1788.0,
+"geo_frame_idx": 12,
+"camera_lon": -110.6597738763261,
+"camera_lat": 10.32988693816305,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 162
+},
+{
+"anim_frame": 16,
+"time_ma": 1787.0,
+"geo_frame_idx": 13,
+"camera_lon": -110.70308375181939,
+"camera_lat": 10.351541875909696,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 164
+},
+{
+"anim_frame": 17,
+"time_ma": 1786.0,
+"geo_frame_idx": 14,
+"camera_lon": -110.74630860418613,
+"camera_lat": 10.373154302093061,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 166
+},
+{
+"anim_frame": 18,
+"time_ma": 1785.0,
+"geo_frame_idx": 15,
+"camera_lon": -110.78944832014501,
+"camera_lat": 10.394724160072512,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 168
+},
+{
+"anim_frame": 19,
+"time_ma": 1784.0,
+"geo_frame_idx": 16,
+"camera_lon": -110.83250278641484,
+"camera_lat": 10.416251393207414,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 170
+},
+{
+"anim_frame": 20,
+"time_ma": 1783.0,
+"geo_frame_idx": 17,
+"camera_lon": -110.87547188971428,
+"camera_lat": 10.437735944857137,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 172
+},
+{
+"anim_frame": 21,
+"time_ma": 1783.0,
+"geo_frame_idx": 17,
+"camera_lon": -110.91835551676208,
+"camera_lat": 10.459177758381044,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 174
+},
+{
+"anim_frame": 22,
+"time_ma": 1782.0,
+"geo_frame_idx": 18,
+"camera_lon": -110.961153554277,
+"camera_lat": 10.480576777138502,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 176
+},
+{
+"anim_frame": 23,
+"time_ma": 1781.0,
+"geo_frame_idx": 19,
+"camera_lon": -111.00386588897777,
+"camera_lat": 10.50193294448888,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 178
+},
+{
+"anim_frame": 24,
+"time_ma": 1780.0,
+"geo_frame_idx": 20,
+"camera_lon": -111.0464924075831,
+"camera_lat": 10.523246203791546,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 180
+},
+{
+"anim_frame": 25,
+"time_ma": 1779.0,
+"geo_frame_idx": 21,
+"camera_lon": -111.08903299681172,
+"camera_lat": 10.544516498405866,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 182
+},
+{
+"anim_frame": 26,
+"time_ma": 1778.0,
+"geo_frame_idx": 22,
+"camera_lon": -111.1314875433824,
+"camera_lat": 10.565743771691205,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 184
+},
+{
+"anim_frame": 27,
+"time_ma": 1778.0,
+"geo_frame_idx": 22,
+"camera_lon": -111.17385593401387,
+"camera_lat": 10.58692796700693,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 186
+},
+{
+"anim_frame": 28,
+"time_ma": 1777.0,
+"geo_frame_idx": 23,
+"camera_lon": -111.21613805542482,
+"camera_lat": 10.60806902771241,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 188
+},
+{
+"anim_frame": 29,
+"time_ma": 1776.0,
+"geo_frame_idx": 24,
+"camera_lon": -111.25833379433402,
+"camera_lat": 10.629166897167012,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 190
+},
+{
+"anim_frame": 30,
+"time_ma": 1775.0,
+"geo_frame_idx": 25,
+"camera_lon": -111.3004430374602,
+"camera_lat": 10.6502215187301,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 192
+},
+{
+"anim_frame": 31,
+"time_ma": 1774.0,
+"geo_frame_idx": 26,
+"camera_lon": -111.34246567152209,
+"camera_lat": 10.671232835761046,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 194
+},
+{
+"anim_frame": 32,
+"time_ma": 1773.0,
+"geo_frame_idx": 27,
+"camera_lon": -111.38440158323841,
+"camera_lat": 10.692200791619213,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 196
+},
+{
+"anim_frame": 33,
+"time_ma": 1773.0,
+"geo_frame_idx": 27,
+"camera_lon": -111.42625065932793,
+"camera_lat": 10.713125329663967,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 198
+},
+{
+"anim_frame": 34,
+"time_ma": 1772.0,
+"geo_frame_idx": 28,
+"camera_lon": -111.46801278650935,
+"camera_lat": 10.734006393254678,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 200
+},
+{
+"anim_frame": 35,
+"time_ma": 1771.0,
+"geo_frame_idx": 29,
+"camera_lon": -111.50968785150141,
+"camera_lat": 10.754843925750711,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 202
+},
+{
+"anim_frame": 36,
+"time_ma": 1770.0,
+"geo_frame_idx": 30,
+"camera_lon": -111.55127574102286,
+"camera_lat": 10.775637870511432,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 204
+},
+{
+"anim_frame": 37,
+"time_ma": 1769.0,
+"geo_frame_idx": 31,
+"camera_lon": -111.59277634179243,
+"camera_lat": 10.79638817089621,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 206
+},
+{
+"anim_frame": 38,
+"time_ma": 1768.0,
+"geo_frame_idx": 32,
+"camera_lon": -111.63418954052882,
+"camera_lat": 10.817094770264413,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 208
+},
+{
+"anim_frame": 39,
+"time_ma": 1768.0,
+"geo_frame_idx": 32,
+"camera_lon": -111.67551522395081,
+"camera_lat": 10.837757611975405,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 210
+},
+{
+"anim_frame": 40,
+"time_ma": 1767.0,
+"geo_frame_idx": 33,
+"camera_lon": -111.7167532787771,
+"camera_lat": 10.858376639388553,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 212
+},
+{
+"anim_frame": 41,
+"time_ma": 1766.0,
+"geo_frame_idx": 34,
+"camera_lon": -111.75790359172645,
+"camera_lat": 10.878951795863227,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 214
+},
+{
+"anim_frame": 42,
+"time_ma": 1765.0,
+"geo_frame_idx": 35,
+"camera_lon": -111.79896604951757,
+"camera_lat": 10.89948302475879,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 216
+},
+{
+"anim_frame": 43,
+"time_ma": 1764.0,
+"geo_frame_idx": 36,
+"camera_lon": -111.83994053886923,
+"camera_lat": 10.91997026943461,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 218
+},
+{
+"anim_frame": 44,
+"time_ma": 1763.0,
+"geo_frame_idx": 37,
+"camera_lon": -111.88082694650012,
+"camera_lat": 10.940413473250059,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 220
+},
+{
+"anim_frame": 45,
+"time_ma": 1763.0,
+"geo_frame_idx": 37,
+"camera_lon": -111.921625159129,
+"camera_lat": 10.960812579564497,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 222
+},
+{
+"anim_frame": 46,
+"time_ma": 1762.0,
+"geo_frame_idx": 38,
+"camera_lon": -111.96233506347457,
+"camera_lat": 10.981167531737293,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 224
+},
+{
+"anim_frame": 47,
+"time_ma": 1761.0,
+"geo_frame_idx": 39,
+"camera_lon": -112.00295654625563,
+"camera_lat": 11.001478273127816,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 226
+},
+{
+"anim_frame": 48,
+"time_ma": 1760.0,
+"geo_frame_idx": 40,
+"camera_lon": -112.04348949419087,
+"camera_lat": 11.02174474709543,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 228
+},
+{
+"anim_frame": 49,
+"time_ma": 1759.0,
+"geo_frame_idx": 41,
+"camera_lon": -112.08393379399901,
+"camera_lat": 11.041966896999504,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 230
+},
+{
+"anim_frame": 50,
+"time_ma": 1758.0,
+"geo_frame_idx": 42,
+"camera_lon": -112.1242893323988,
+"camera_lat": 11.062144666199405,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 232
+},
+{
+"anim_frame": 51,
+"time_ma": 1758.0,
+"geo_frame_idx": 42,
+"camera_lon": -112.16455599610899,
+"camera_lat": 11.082277998054497,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 234
+},
+{
+"anim_frame": 52,
+"time_ma": 1757.0,
+"geo_frame_idx": 43,
+"camera_lon": -112.2047336718483,
+"camera_lat": 11.10236683592415,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 236
+},
+{
+"anim_frame": 53,
+"time_ma": 1756.0,
+"geo_frame_idx": 44,
+"camera_lon": -112.24482224633546,
+"camera_lat": 11.122411123167732,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 238
+},
+{
+"anim_frame": 54,
+"time_ma": 1755.0,
+"geo_frame_idx": 45,
+"camera_lon": -112.28482160628921,
+"camera_lat": 11.142410803144605,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 240
+},
+{
+"anim_frame": 55,
+"time_ma": 1754.0,
+"geo_frame_idx": 46,
+"camera_lon": -112.32473163842828,
+"camera_lat": 11.162365819214141,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 242
+},
+{
+"anim_frame": 56,
+"time_ma": 1753.0,
+"geo_frame_idx": 47,
+"camera_lon": -112.3645522294714,
+"camera_lat": 11.182276114735703,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 244
+},
+{
+"anim_frame": 57,
+"time_ma": 1753.0,
+"geo_frame_idx": 47,
+"camera_lon": -112.40428326613731,
+"camera_lat": 11.20214163306866,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 246
+},
+{
+"anim_frame": 58,
+"time_ma": 1752.0,
+"geo_frame_idx": 48,
+"camera_lon": -112.44392463514474,
+"camera_lat": 11.221962317572379,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 248
+},
+{
+"anim_frame": 59,
+"time_ma": 1751.0,
+"geo_frame_idx": 49,
+"camera_lon": -112.48347622321246,
+"camera_lat": 11.241738111606226,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 250
+},
+{
+"anim_frame": 60,
+"time_ma": 1750.0,
+"geo_frame_idx": 50,
+"camera_lon": -112.52293791705914,
+"camera_lat": 11.261468958529568,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 252
+},
+{
+"anim_frame": 61,
+"time_ma": 1749.0,
+"geo_frame_idx": 51,
+"camera_lon": -112.56230960340355,
+"camera_lat": 11.281154801701774,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 254
+},
+{
+"anim_frame": 62,
+"time_ma": 1748.0,
+"geo_frame_idx": 52,
+"camera_lon": -112.6015911689644,
+"camera_lat": 11.30079558448221,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 256
+},
+{
+"anim_frame": 63,
+"time_ma": 1748.0,
+"geo_frame_idx": 52,
+"camera_lon": -112.64078250046049,
+"camera_lat": 11.320391250230239,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 258
+},
+{
+"anim_frame": 64,
+"time_ma": 1747.0,
+"geo_frame_idx": 53,
+"camera_lon": -112.67988348461046,
+"camera_lat": 11.339941742305232,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 260
+},
+{
+"anim_frame": 65,
+"time_ma": 1746.0,
+"geo_frame_idx": 54,
+"camera_lon": -112.7188940081331,
+"camera_lat": 11.359447004066554,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 262
+},
+{
+"anim_frame": 66,
+"time_ma": 1745.0,
+"geo_frame_idx": 55,
+"camera_lon": -112.75781395774715,
+"camera_lat": 11.378906978873575,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 264
+},
+{
+"anim_frame": 67,
+"time_ma": 1744.0,
+"geo_frame_idx": 56,
+"camera_lon": -112.79664322017133,
+"camera_lat": 11.398321610085658,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 266
+},
+{
+"anim_frame": 68,
+"time_ma": 1743.0,
+"geo_frame_idx": 57,
+"camera_lon": -112.83538168212435,
+"camera_lat": 11.417690841062173,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 268
+},
+{
+"anim_frame": 69,
+"time_ma": 1743.0,
+"geo_frame_idx": 57,
+"camera_lon": -112.87402923032496,
+"camera_lat": 11.437014615162486,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 270
+},
+{
+"anim_frame": 70,
+"time_ma": 1742.0,
+"geo_frame_idx": 58,
+"camera_lon": -112.91258575149192,
+"camera_lat": 11.456292875745962,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 272
+},
+{
+"anim_frame": 71,
+"time_ma": 1741.0,
+"geo_frame_idx": 59,
+"camera_lon": -112.95105113234395,
+"camera_lat": 11.475525566171969,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 274
+},
+{
+"anim_frame": 72,
+"time_ma": 1740.0,
+"geo_frame_idx": 60,
+"camera_lon": -112.98942525959976,
+"camera_lat": 11.494712629799876,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 276
+},
+{
+"anim_frame": 73,
+"time_ma": 1739.0,
+"geo_frame_idx": 61,
+"camera_lon": -113.02770801997809,
+"camera_lat": 11.513854009989048,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 278
+},
+{
+"anim_frame": 74,
+"time_ma": 1738.0,
+"geo_frame_idx": 62,
+"camera_lon": -113.06589930019769,
+"camera_lat": 11.532949650098852,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 280
+},
+{
+"anim_frame": 75,
+"time_ma": 1738.0,
+"geo_frame_idx": 62,
+"camera_lon": -113.10399898697732,
+"camera_lat": 11.551999493488655,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 282
+},
+{
+"anim_frame": 76,
+"time_ma": 1737.0,
+"geo_frame_idx": 63,
+"camera_lon": -113.14200696703566,
+"camera_lat": 11.571003483517824,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 284
+},
+{
+"anim_frame": 77,
+"time_ma": 1736.0,
+"geo_frame_idx": 64,
+"camera_lon": -113.17992312709146,
+"camera_lat": 11.589961563545724,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 286
+},
+{
+"anim_frame": 78,
+"time_ma": 1735.0,
+"geo_frame_idx": 65,
+"camera_lon": -113.21774735386346,
+"camera_lat": 11.608873676931728,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 288
+},
+{
+"anim_frame": 79,
+"time_ma": 1734.0,
+"geo_frame_idx": 66,
+"camera_lon": -113.25547953407039,
+"camera_lat": 11.627739767035196,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 290
+},
+{
+"anim_frame": 80,
+"time_ma": 1733.0,
+"geo_frame_idx": 67,
+"camera_lon": -113.29311955443099,
+"camera_lat": 11.646559777215497,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 292
+},
+{
+"anim_frame": 81,
+"time_ma": 1733.0,
+"geo_frame_idx": 67,
+"camera_lon": -113.330667301664,
+"camera_lat": 11.665333650832,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 294
+},
+{
+"anim_frame": 82,
+"time_ma": 1732.0,
+"geo_frame_idx": 68,
+"camera_lon": -113.36812266248813,
+"camera_lat": 11.68406133124407,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 296
+},
+{
+"anim_frame": 83,
+"time_ma": 1731.0,
+"geo_frame_idx": 69,
+"camera_lon": -113.40548552362216,
+"camera_lat": 11.702742761811075,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 298
+},
+{
+"anim_frame": 84,
+"time_ma": 1730.0,
+"geo_frame_idx": 70,
+"camera_lon": -113.44275577178476,
+"camera_lat": 11.72137788589238,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 300
+},
+{
+"anim_frame": 85,
+"time_ma": 1729.0,
+"geo_frame_idx": 71,
+"camera_lon": -113.4799332936947,
+"camera_lat": 11.739966646847355,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 302
+},
+{
+"anim_frame": 86,
+"time_ma": 1728.0,
+"geo_frame_idx": 72,
+"camera_lon": -113.51701797607072,
+"camera_lat": 11.758508988035365,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 304
+},
+{
+"anim_frame": 87,
+"time_ma": 1728.0,
+"geo_frame_idx": 72,
+"camera_lon": -113.55400970563156,
+"camera_lat": 11.777004852815775,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 306
+},
+{
+"anim_frame": 88,
+"time_ma": 1727.0,
+"geo_frame_idx": 73,
+"camera_lon": -113.59090836909591,
+"camera_lat": 11.795454184547955,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 308
+},
+{
+"anim_frame": 89,
+"time_ma": 1726.0,
+"geo_frame_idx": 74,
+"camera_lon": -113.62771385318254,
+"camera_lat": 11.813856926591273,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 310
+},
+{
+"anim_frame": 90,
+"time_ma": 1725.0,
+"geo_frame_idx": 75,
+"camera_lon": -113.66442604461018,
+"camera_lat": 11.83221302230509,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 312
+},
+{
+"anim_frame": 91,
+"time_ma": 1724.0,
+"geo_frame_idx": 76,
+"camera_lon": -113.70104483009756,
+"camera_lat": 11.85052241504878,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 314
+},
+{
+"anim_frame": 92,
+"time_ma": 1723.0,
+"geo_frame_idx": 77,
+"camera_lon": -113.73757009636341,
+"camera_lat": 11.868785048181705,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 316
+},
+{
+"anim_frame": 93,
+"time_ma": 1723.0,
+"geo_frame_idx": 77,
+"camera_lon": -113.77400173012646,
+"camera_lat": 11.887000865063232,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 318
+},
+{
+"anim_frame": 94,
+"time_ma": 1722.0,
+"geo_frame_idx": 78,
+"camera_lon": -113.81033961810546,
+"camera_lat": 11.905169809052731,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 320
+},
+{
+"anim_frame": 95,
+"time_ma": 1721.0,
+"geo_frame_idx": 79,
+"camera_lon": -113.84658364701914,
+"camera_lat": 11.923291823509569,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 322
+},
+{
+"anim_frame": 96,
+"time_ma": 1720.0,
+"geo_frame_idx": 80,
+"camera_lon": -113.88273370358623,
+"camera_lat": 11.94136685179311,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 324
+},
+{
+"anim_frame": 97,
+"time_ma": 1719.0,
+"geo_frame_idx": 81,
+"camera_lon": -113.91878967452544,
+"camera_lat": 11.959394837262721,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 326
+},
+{
+"anim_frame": 98,
+"time_ma": 1718.0,
+"geo_frame_idx": 82,
+"camera_lon": -113.95475144655553,
+"camera_lat": 11.977375723277772,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 328
+},
+{
+"anim_frame": 99,
+"time_ma": 1718.0,
+"geo_frame_idx": 82,
+"camera_lon": -113.99061890639526,
+"camera_lat": 11.995309453197628,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 330
+},
+{
+"anim_frame": 100,
+"time_ma": 1717.0,
+"geo_frame_idx": 83,
+"camera_lon": -114.02639194076332,
+"camera_lat": 12.013195970381656,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 332
+},
+{
+"anim_frame": 101,
+"time_ma": 1716.0,
+"geo_frame_idx": 84,
+"camera_lon": -114.06207043637845,
+"camera_lat": 12.03103521818922,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 334
+},
+{
+"anim_frame": 102,
+"time_ma": 1715.0,
+"geo_frame_idx": 85,
+"camera_lon": -114.09765427995939,
+"camera_lat": 12.048827139979693,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 336
+},
+{
+"anim_frame": 103,
+"time_ma": 1714.0,
+"geo_frame_idx": 86,
+"camera_lon": -114.13314335822487,
+"camera_lat": 12.066571679112439,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 338
+},
+{
+"anim_frame": 104,
+"time_ma": 1713.0,
+"geo_frame_idx": 87,
+"camera_lon": -114.16853755789364,
+"camera_lat": 12.084268778946823,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 340
+},
+{
+"anim_frame": 105,
+"time_ma": 1713.0,
+"geo_frame_idx": 87,
+"camera_lon": -114.20383676568441,
+"camera_lat": 12.101918382842213,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 342
+},
+{
+"anim_frame": 106,
+"time_ma": 1712.0,
+"geo_frame_idx": 88,
+"camera_lon": -114.23904086831595,
+"camera_lat": 12.119520434157977,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 344
+},
+{
+"anim_frame": 107,
+"time_ma": 1711.0,
+"geo_frame_idx": 89,
+"camera_lon": -114.27414975250697,
+"camera_lat": 12.13707487625348,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 346
+},
+{
+"anim_frame": 108,
+"time_ma": 1710.0,
+"geo_frame_idx": 90,
+"camera_lon": -114.30916330497618,
+"camera_lat": 12.154581652488092,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 348
+},
+{
+"anim_frame": 109,
+"time_ma": 1709.0,
+"geo_frame_idx": 91,
+"camera_lon": -114.34408141244235,
+"camera_lat": 12.17204070622118,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 350
+},
+{
+"anim_frame": 110,
+"time_ma": 1708.0,
+"geo_frame_idx": 92,
+"camera_lon": -114.3789039616242,
+"camera_lat": 12.189451980812105,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 352
+},
+{
+"anim_frame": 111,
+"time_ma": 1708.0,
+"geo_frame_idx": 92,
+"camera_lon": -114.41363083924048,
+"camera_lat": 12.206815419620241,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 354
+},
+{
+"anim_frame": 112,
+"time_ma": 1707.0,
+"geo_frame_idx": 93,
+"camera_lon": -114.4482619320099,
+"camera_lat": 12.224130966004951,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 356
+},
+{
+"anim_frame": 113,
+"time_ma": 1706.0,
+"geo_frame_idx": 94,
+"camera_lon": -114.48279712665119,
+"camera_lat": 12.241398563325603,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 358
+},
+{
+"anim_frame": 114,
+"time_ma": 1705.0,
+"geo_frame_idx": 95,
+"camera_lon": -114.51723630988312,
+"camera_lat": 12.258618154941562,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 360
+},
+{
+"anim_frame": 115,
+"time_ma": 1704.0,
+"geo_frame_idx": 96,
+"camera_lon": -114.55157936842441,
+"camera_lat": 12.2757896842122,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 362
+},
+{
+"anim_frame": 116,
+"time_ma": 1703.0,
+"geo_frame_idx": 97,
+"camera_lon": -114.58582618899376,
+"camera_lat": 12.292913094496877,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 364
+},
+{
+"anim_frame": 117,
+"time_ma": 1703.0,
+"geo_frame_idx": 97,
+"camera_lon": -114.61997665830994,
+"camera_lat": 12.309988329154967,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 366
+},
+{
+"anim_frame": 118,
+"time_ma": 1702.0,
+"geo_frame_idx": 98,
+"camera_lon": -114.65403066309165,
+"camera_lat": 12.32701533154583,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 368
+},
+{
+"anim_frame": 119,
+"time_ma": 1701.0,
+"geo_frame_idx": 99,
+"camera_lon": -114.68798809005769,
+"camera_lat": 12.34399404502884,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 370
+},
+{
+"anim_frame": 120,
+"time_ma": 1700.0,
+"geo_frame_idx": 100,
+"camera_lon": -114.72184882592671,
+"camera_lat": 12.360924412963358,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 372
+},
+{
+"anim_frame": 121,
+"time_ma": 1699.0,
+"geo_frame_idx": 101,
+"camera_lon": -114.7556127574175,
+"camera_lat": 12.377806378708753,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 374
+},
+{
+"anim_frame": 122,
+"time_ma": 1698.0,
+"geo_frame_idx": 102,
+"camera_lon": -114.78927977124877,
+"camera_lat": 12.394639885624393,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 376
+},
+{
+"anim_frame": 123,
+"time_ma": 1698.0,
+"geo_frame_idx": 102,
+"camera_lon": -114.82284975413928,
+"camera_lat": 12.411424877069642,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 378
+},
+{
+"anim_frame": 124,
+"time_ma": 1697.0,
+"geo_frame_idx": 103,
+"camera_lon": -114.85632259280774,
+"camera_lat": 12.428161296403871,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 380
+},
+{
+"anim_frame": 125,
+"time_ma": 1696.0,
+"geo_frame_idx": 104,
+"camera_lon": -114.88969817397289,
+"camera_lat": 12.444849086986443,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 382
+},
+{
+"anim_frame": 126,
+"time_ma": 1695.0,
+"geo_frame_idx": 105,
+"camera_lon": -114.92297638435345,
+"camera_lat": 12.461488192176729,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 384
+},
+{
+"anim_frame": 127,
+"time_ma": 1694.0,
+"geo_frame_idx": 106,
+"camera_lon": -114.95615711066819,
+"camera_lat": 12.478078555334092,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 386
+},
+{
+"anim_frame": 128,
+"time_ma": 1693.0,
+"geo_frame_idx": 107,
+"camera_lon": -114.9892402396358,
+"camera_lat": 12.4946201198179,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 388
+},
+{
+"anim_frame": 129,
+"time_ma": 1693.0,
+"geo_frame_idx": 107,
+"camera_lon": -115.02222565797503,
+"camera_lat": 12.511112828987523,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 390
+},
+{
+"anim_frame": 130,
+"time_ma": 1692.0,
+"geo_frame_idx": 108,
+"camera_lon": -115.05511325240464,
+"camera_lat": 12.527556626202323,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 392
+},
+{
+"anim_frame": 131,
+"time_ma": 1691.0,
+"geo_frame_idx": 109,
+"camera_lon": -115.08790290964335,
+"camera_lat": 12.54395145482167,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 394
+},
+{
+"anim_frame": 132,
+"time_ma": 1690.0,
+"geo_frame_idx": 110,
+"camera_lon": -115.12059451640985,
+"camera_lat": 12.560297258204931,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 396
+},
+{
+"anim_frame": 133,
+"time_ma": 1689.0,
+"geo_frame_idx": 111,
+"camera_lon": -115.15318795942294,
+"camera_lat": 12.576593979711472,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 398
+},
+{
+"anim_frame": 134,
+"time_ma": 1688.0,
+"geo_frame_idx": 112,
+"camera_lon": -115.18568312540131,
+"camera_lat": 12.59284156270066,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 400
+},
+{
+"anim_frame": 135,
+"time_ma": 1688.0,
+"geo_frame_idx": 112,
+"camera_lon": -115.21807990106373,
+"camera_lat": 12.60903995053186,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 402
+},
+{
+"anim_frame": 136,
+"time_ma": 1687.0,
+"geo_frame_idx": 113,
+"camera_lon": -115.2503781731289,
+"camera_lat": 12.625189086564442,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 404
+},
+{
+"anim_frame": 137,
+"time_ma": 1686.0,
+"geo_frame_idx": 114,
+"camera_lon": -115.28257782831554,
+"camera_lat": 12.641288914157773,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 406
+},
+{
+"anim_frame": 138,
+"time_ma": 1685.0,
+"geo_frame_idx": 115,
+"camera_lon": -115.31467875334243,
+"camera_lat": 12.657339376671217,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 408
+},
+{
+"anim_frame": 139,
+"time_ma": 1684.0,
+"geo_frame_idx": 116,
+"camera_lon": -115.34668083492829,
+"camera_lat": 12.673340417464143,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 410
+},
+{
+"anim_frame": 140,
+"time_ma": 1683.0,
+"geo_frame_idx": 117,
+"camera_lon": -115.37858395979184,
+"camera_lat": 12.689291979895918,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 412
+},
+{
+"anim_frame": 141,
+"time_ma": 1683.0,
+"geo_frame_idx": 117,
+"camera_lon": -115.41038801465183,
+"camera_lat": 12.70519400732591,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 414
+},
+{
+"anim_frame": 142,
+"time_ma": 1682.0,
+"geo_frame_idx": 118,
+"camera_lon": -115.44209288622696,
+"camera_lat": 12.721046443113481,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 416
+},
+{
+"anim_frame": 143,
+"time_ma": 1681.0,
+"geo_frame_idx": 119,
+"camera_lon": -115.47369846123601,
+"camera_lat": 12.736849230618004,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 418
+},
+{
+"anim_frame": 144,
+"time_ma": 1680.0,
+"geo_frame_idx": 120,
+"camera_lon": -115.50520462639768,
+"camera_lat": 12.752602313198842,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 420
+},
+{
+"anim_frame": 145,
+"time_ma": 1679.0,
+"geo_frame_idx": 121,
+"camera_lon": -115.53661126843072,
+"camera_lat": 12.768305634215364,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 422
+},
+{
+"anim_frame": 146,
+"time_ma": 1678.0,
+"geo_frame_idx": 122,
+"camera_lon": -115.56791827405387,
+"camera_lat": 12.783959137026935,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 424
+},
+{
+"anim_frame": 147,
+"time_ma": 1678.0,
+"geo_frame_idx": 122,
+"camera_lon": -115.59912552998586,
+"camera_lat": 12.799562764992922,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 426
+},
+{
+"anim_frame": 148,
+"time_ma": 1677.0,
+"geo_frame_idx": 123,
+"camera_lon": -115.6302329229454,
+"camera_lat": 12.815116461472696,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 428
+},
+{
+"anim_frame": 149,
+"time_ma": 1676.0,
+"geo_frame_idx": 124,
+"camera_lon": -115.66124033965123,
+"camera_lat": 12.830620169825618,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 430
+},
+{
+"anim_frame": 150,
+"time_ma": 1675.0,
+"geo_frame_idx": 125,
+"camera_lon": -115.69214766682211,
+"camera_lat": 12.846073833411058,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 432
+},
+{
+"anim_frame": 151,
+"time_ma": 1674.0,
+"geo_frame_idx": 126,
+"camera_lon": -115.72295479117678,
+"camera_lat": 12.861477395588382,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 434
+},
+{
+"anim_frame": 152,
+"time_ma": 1673.0,
+"geo_frame_idx": 127,
+"camera_lon": -115.75366159943393,
+"camera_lat": 12.87683079971696,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 436
+},
+{
+"anim_frame": 153,
+"time_ma": 1673.0,
+"geo_frame_idx": 127,
+"camera_lon": -115.78426797831231,
+"camera_lat": 12.892133989156155,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 438
+},
+{
+"anim_frame": 154,
+"time_ma": 1672.0,
+"geo_frame_idx": 128,
+"camera_lon": -115.81477381453065,
+"camera_lat": 12.907386907265336,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 440
+},
+{
+"anim_frame": 155,
+"time_ma": 1671.0,
+"geo_frame_idx": 129,
+"camera_lon": -115.84517899480774,
+"camera_lat": 12.922589497403868,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 442
+},
+{
+"anim_frame": 156,
+"time_ma": 1670.0,
+"geo_frame_idx": 130,
+"camera_lon": -115.87548340586224,
+"camera_lat": 12.93774170293112,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 444
+},
+{
+"anim_frame": 157,
+"time_ma": 1669.0,
+"geo_frame_idx": 131,
+"camera_lon": -115.90568693441291,
+"camera_lat": 12.952843467206458,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 446
+},
+{
+"anim_frame": 158,
+"time_ma": 1668.0,
+"geo_frame_idx": 132,
+"camera_lon": -115.9357894671785,
+"camera_lat": 12.967894733589247,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 448
+},
+{
+"anim_frame": 159,
+"time_ma": 1668.0,
+"geo_frame_idx": 132,
+"camera_lon": -115.96579089087773,
+"camera_lat": 12.982895445438858,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 450
+},
+{
+"anim_frame": 160,
+"time_ma": 1667.0,
+"geo_frame_idx": 133,
+"camera_lon": -115.99569109222931,
+"camera_lat": 12.997845546114657,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 452
+},
+{
+"anim_frame": 161,
+"time_ma": 1666.0,
+"geo_frame_idx": 134,
+"camera_lon": -116.025489957952,
+"camera_lat": 13.012744978976007,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 454
+},
+{
+"anim_frame": 162,
+"time_ma": 1665.0,
+"geo_frame_idx": 135,
+"camera_lon": -116.05518737476454,
+"camera_lat": 13.02759368738228,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 456
+},
+{
+"anim_frame": 163,
+"time_ma": 1664.0,
+"geo_frame_idx": 136,
+"camera_lon": -116.08478322938568,
+"camera_lat": 13.042391614692837,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 458
+},
+{
+"anim_frame": 164,
+"time_ma": 1663.0,
+"geo_frame_idx": 137,
+"camera_lon": -116.1142774085341,
+"camera_lat": 13.057138704267052,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 460
+},
+{
+"anim_frame": 165,
+"time_ma": 1663.0,
+"geo_frame_idx": 137,
+"camera_lon": -116.14366979892857,
+"camera_lat": 13.071834899464287,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 462
+},
+{
+"anim_frame": 166,
+"time_ma": 1662.0,
+"geo_frame_idx": 138,
+"camera_lon": -116.17296028728782,
+"camera_lat": 13.08648014364391,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 464
+},
+{
+"anim_frame": 167,
+"time_ma": 1661.0,
+"geo_frame_idx": 139,
+"camera_lon": -116.20214876033057,
+"camera_lat": 13.10107438016529,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 466
+},
+{
+"anim_frame": 168,
+"time_ma": 1660.0,
+"geo_frame_idx": 140,
+"camera_lon": -116.23123510477558,
+"camera_lat": 13.115617552387791,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 468
+},
+{
+"anim_frame": 169,
+"time_ma": 1659.0,
+"geo_frame_idx": 141,
+"camera_lon": -116.26021920734156,
+"camera_lat": 13.130109603670782,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 470
+},
+{
+"anim_frame": 170,
+"time_ma": 1658.0,
+"geo_frame_idx": 142,
+"camera_lon": -116.28910095474724,
+"camera_lat": 13.144550477373627,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 472
+},
+{
+"anim_frame": 171,
+"time_ma": 1658.0,
+"geo_frame_idx": 142,
+"camera_lon": -116.31788023371139,
+"camera_lat": 13.158940116855696,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 474
+},
+{
+"anim_frame": 172,
+"time_ma": 1657.0,
+"geo_frame_idx": 143,
+"camera_lon": -116.34655693095272,
+"camera_lat": 13.173278465476352,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 476
+},
+{
+"anim_frame": 173,
+"time_ma": 1656.0,
+"geo_frame_idx": 144,
+"camera_lon": -116.37513093318994,
+"camera_lat": 13.18756546659497,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 478
+},
+{
+"anim_frame": 174,
+"time_ma": 1655.0,
+"geo_frame_idx": 145,
+"camera_lon": -116.40360212714181,
+"camera_lat": 13.201801063570908,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 480
+},
+{
+"anim_frame": 175,
+"time_ma": 1654.0,
+"geo_frame_idx": 146,
+"camera_lon": -116.43197039952707,
+"camera_lat": 13.215985199763537,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 482
+},
+{
+"anim_frame": 176,
+"time_ma": 1653.0,
+"geo_frame_idx": 147,
+"camera_lon": -116.46023563706444,
+"camera_lat": 13.230117818532225,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 484
+},
+{
+"anim_frame": 177,
+"time_ma": 1653.0,
+"geo_frame_idx": 147,
+"camera_lon": -116.48839772647267,
+"camera_lat": 13.244198863236337,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 486
+},
+{
+"anim_frame": 178,
+"time_ma": 1652.0,
+"geo_frame_idx": 148,
+"camera_lon": -116.51645655447047,
+"camera_lat": 13.258228277235238,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 488
+},
+{
+"anim_frame": 179,
+"time_ma": 1651.0,
+"geo_frame_idx": 149,
+"camera_lon": -116.5444120077766,
+"camera_lat": 13.2722060038883,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 490
+},
+{
+"anim_frame": 180,
+"time_ma": 1650.0,
+"geo_frame_idx": 150,
+"camera_lon": -116.57226397310977,
+"camera_lat": 13.286131986554885,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 492
+},
+{
+"anim_frame": 181,
+"time_ma": 1649.0,
+"geo_frame_idx": 151,
+"camera_lon": -116.60001233718873,
+"camera_lat": 13.30000616859436,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 494
+},
+{
+"anim_frame": 182,
+"time_ma": 1648.0,
+"geo_frame_idx": 152,
+"camera_lon": -116.62765698673219,
+"camera_lat": 13.313828493366099,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 496
+},
+{
+"anim_frame": 183,
+"time_ma": 1648.0,
+"geo_frame_idx": 152,
+"camera_lon": -116.65519780845892,
+"camera_lat": 13.32759890422946,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 498
+},
+{
+"anim_frame": 184,
+"time_ma": 1647.0,
+"geo_frame_idx": 153,
+"camera_lon": -116.68263468908764,
+"camera_lat": 13.341317344543816,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 500
+},
+{
+"anim_frame": 185,
+"time_ma": 1646.0,
+"geo_frame_idx": 154,
+"camera_lon": -116.70996751533706,
+"camera_lat": 13.35498375766853,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 502
+},
+{
+"anim_frame": 186,
+"time_ma": 1645.0,
+"geo_frame_idx": 155,
+"camera_lon": -116.73719617392594,
+"camera_lat": 13.368598086962974,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 504
+},
+{
+"anim_frame": 187,
+"time_ma": 1644.0,
+"geo_frame_idx": 156,
+"camera_lon": -116.76432055157302,
+"camera_lat": 13.382160275786507,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 506
+},
+{
+"anim_frame": 188,
+"time_ma": 1643.0,
+"geo_frame_idx": 157,
+"camera_lon": -116.791340534997,
+"camera_lat": 13.395670267498504,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 508
+},
+{
+"anim_frame": 189,
+"time_ma": 1643.0,
+"geo_frame_idx": 157,
+"camera_lon": -116.81825601091664,
+"camera_lat": 13.409128005458324,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 510
+},
+{
+"anim_frame": 190,
+"time_ma": 1642.0,
+"geo_frame_idx": 158,
+"camera_lon": -116.84506686605069,
+"camera_lat": 13.422533433025345,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 512
+},
+{
+"anim_frame": 191,
+"time_ma": 1641.0,
+"geo_frame_idx": 159,
+"camera_lon": -116.87177298711784,
+"camera_lat": 13.43588649355892,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 514
+},
+{
+"anim_frame": 192,
+"time_ma": 1640.0,
+"geo_frame_idx": 160,
+"camera_lon": -116.89837426083685,
+"camera_lat": 13.449187130418428,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 516
+},
+{
+"anim_frame": 193,
+"time_ma": 1639.0,
+"geo_frame_idx": 161,
+"camera_lon": -116.92487057392646,
+"camera_lat": 13.462435286963228,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 518
+},
+{
+"anim_frame": 194,
+"time_ma": 1638.0,
+"geo_frame_idx": 162,
+"camera_lon": -116.95126181310538,
+"camera_lat": 13.475630906552691,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 520
+},
+{
+"anim_frame": 195,
+"time_ma": 1638.0,
+"geo_frame_idx": 162,
+"camera_lon": -116.97754786509236,
+"camera_lat": 13.488773932546184,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 522
+},
+{
+"anim_frame": 196,
+"time_ma": 1637.0,
+"geo_frame_idx": 163,
+"camera_lon": -117.00372861660614,
+"camera_lat": 13.501864308303071,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 524
+},
+{
+"anim_frame": 197,
+"time_ma": 1636.0,
+"geo_frame_idx": 164,
+"camera_lon": -117.02980395436543,
+"camera_lat": 13.514901977182722,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 526
+},
+{
+"anim_frame": 198,
+"time_ma": 1635.0,
+"geo_frame_idx": 165,
+"camera_lon": -117.05577376508899,
+"camera_lat": 13.527886882544504,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 528
+},
+{
+"anim_frame": 199,
+"time_ma": 1634.0,
+"geo_frame_idx": 166,
+"camera_lon": -117.08163793549556,
+"camera_lat": 13.540818967747779,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 530
+},
+{
+"anim_frame": 200,
+"time_ma": 1633.0,
+"geo_frame_idx": 167,
+"camera_lon": -117.10739635230385,
+"camera_lat": 13.553698176151919,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 532
+},
+{
+"anim_frame": 201,
+"time_ma": 1633.0,
+"geo_frame_idx": 167,
+"camera_lon": -117.13304890223257,
+"camera_lat": 13.566524451116287,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 534
+},
+{
+"anim_frame": 202,
+"time_ma": 1632.0,
+"geo_frame_idx": 168,
+"camera_lon": -117.1585954720005,
+"camera_lat": 13.579297736000257,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 536
+},
+{
+"anim_frame": 203,
+"time_ma": 1631.0,
+"geo_frame_idx": 169,
+"camera_lon": -117.18403594832638,
+"camera_lat": 13.592017974163186,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 538
+},
+{
+"anim_frame": 204,
+"time_ma": 1630.0,
+"geo_frame_idx": 170,
+"camera_lon": -117.2093702179289,
+"camera_lat": 13.604685108964452,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 540
+},
+{
+"anim_frame": 205,
+"time_ma": 1629.0,
+"geo_frame_idx": 171,
+"camera_lon": -117.23459816752681,
+"camera_lat": 13.61729908376341,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 542
+},
+{
+"anim_frame": 206,
+"time_ma": 1628.0,
+"geo_frame_idx": 172,
+"camera_lon": -117.25971968383887,
+"camera_lat": 13.629859841919435,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 544
+},
+{
+"anim_frame": 207,
+"time_ma": 1628.0,
+"geo_frame_idx": 172,
+"camera_lon": -117.2847346535838,
+"camera_lat": 13.642367326791893,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 546
+},
+{
+"anim_frame": 208,
+"time_ma": 1627.0,
+"geo_frame_idx": 173,
+"camera_lon": -117.3096429634803,
+"camera_lat": 13.654821481740148,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 548
+},
+{
+"anim_frame": 209,
+"time_ma": 1626.0,
+"geo_frame_idx": 174,
+"camera_lon": -117.33444450024714,
+"camera_lat": 13.667222250123569,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 550
+},
+{
+"anim_frame": 210,
+"time_ma": 1625.0,
+"geo_frame_idx": 175,
+"camera_lon": -117.35913915060304,
+"camera_lat": 13.679569575301525,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 552
+},
+{
+"anim_frame": 211,
+"time_ma": 1624.0,
+"geo_frame_idx": 176,
+"camera_lon": -117.38372680126676,
+"camera_lat": 13.691863400633377,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 554
+},
+{
+"anim_frame": 212,
+"time_ma": 1623.0,
+"geo_frame_idx": 177,
+"camera_lon": -117.408207338957,
+"camera_lat": 13.7041036694785,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 556
+},
+{
+"anim_frame": 213,
+"time_ma": 1623.0,
+"geo_frame_idx": 177,
+"camera_lon": -117.4325806503925,
+"camera_lat": 13.71629032519625,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 558
+},
+{
+"anim_frame": 214,
+"time_ma": 1622.0,
+"geo_frame_idx": 178,
+"camera_lon": -117.456846622292,
+"camera_lat": 13.728423311146004,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 560
+},
+{
+"anim_frame": 215,
+"time_ma": 1621.0,
+"geo_frame_idx": 179,
+"camera_lon": -117.48100514137425,
+"camera_lat": 13.740502570687122,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 562
+},
+{
+"anim_frame": 216,
+"time_ma": 1620.0,
+"geo_frame_idx": 180,
+"camera_lon": -117.50505609435795,
+"camera_lat": 13.75252804717898,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 564
+},
+{
+"anim_frame": 217,
+"time_ma": 1619.0,
+"geo_frame_idx": 181,
+"camera_lon": -117.52899936796186,
+"camera_lat": 13.764499683980933,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 566
+},
+{
+"anim_frame": 218,
+"time_ma": 1618.0,
+"geo_frame_idx": 182,
+"camera_lon": -117.55283484890471,
+"camera_lat": 13.776417424452358,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 568
+},
+{
+"anim_frame": 219,
+"time_ma": 1618.0,
+"geo_frame_idx": 182,
+"camera_lon": -117.57656242390524,
+"camera_lat": 13.788281211952613,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 570
+},
+{
+"anim_frame": 220,
+"time_ma": 1617.0,
+"geo_frame_idx": 183,
+"camera_lon": -117.60018197968215,
+"camera_lat": 13.800090989841078,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 572
+},
+{
+"anim_frame": 221,
+"time_ma": 1616.0,
+"geo_frame_idx": 184,
+"camera_lon": -117.6236934029542,
+"camera_lat": 13.811846701477101,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 574
+},
+{
+"anim_frame": 222,
+"time_ma": 1615.0,
+"geo_frame_idx": 185,
+"camera_lon": -117.64709658044013,
+"camera_lat": 13.823548290220067,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 576
+},
+{
+"anim_frame": 223,
+"time_ma": 1614.0,
+"geo_frame_idx": 186,
+"camera_lon": -117.67039139885868,
+"camera_lat": 13.835195699429331,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 578
+},
+{
+"anim_frame": 224,
+"time_ma": 1613.0,
+"geo_frame_idx": 187,
+"camera_lon": -117.69357774492853,
+"camera_lat": 13.84678887246427,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 580
+},
+{
+"anim_frame": 225,
+"time_ma": 1613.0,
+"geo_frame_idx": 187,
+"camera_lon": -117.71665550536848,
+"camera_lat": 13.85832775268424,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 582
+},
+{
+"anim_frame": 226,
+"time_ma": 1612.0,
+"geo_frame_idx": 188,
+"camera_lon": -117.73962456689723,
+"camera_lat": 13.869812283448615,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 584
+},
+{
+"anim_frame": 227,
+"time_ma": 1611.0,
+"geo_frame_idx": 189,
+"camera_lon": -117.76248481623352,
+"camera_lat": 13.881242408116758,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 586
+},
+{
+"anim_frame": 228,
+"time_ma": 1610.0,
+"geo_frame_idx": 190,
+"camera_lon": -117.78523614009607,
+"camera_lat": 13.892618070048044,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 588
+},
+{
+"anim_frame": 229,
+"time_ma": 1609.0,
+"geo_frame_idx": 191,
+"camera_lon": -117.80787842520365,
+"camera_lat": 13.903939212601827,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 590
+},
+{
+"anim_frame": 230,
+"time_ma": 1608.0,
+"geo_frame_idx": 192,
+"camera_lon": -117.83041155827497,
+"camera_lat": 13.915205779137485,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 592
+},
+{
+"anim_frame": 231,
+"time_ma": 1608.0,
+"geo_frame_idx": 192,
+"camera_lon": -117.85283542602878,
+"camera_lat": 13.926417713014379,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 594
+},
+{
+"anim_frame": 232,
+"time_ma": 1607.0,
+"geo_frame_idx": 193,
+"camera_lon": -117.87514991518375,
+"camera_lat": 13.937574957591881,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 596
+},
+{
+"anim_frame": 233,
+"time_ma": 1606.0,
+"geo_frame_idx": 194,
+"camera_lon": -117.8973549124587,
+"camera_lat": 13.948677456229348,
+"dispersal": 0.0,
+"era_label": "Statherian Period",
+"source_anim_frame": 598
+}
+]
+}

@@ -1,0 +1,42 @@
+# Opening the Tectonic Globe accounts — a card for xian
+
+**For xian's hands only (2026-12-07).** Name agreed today: "Tectonic Globe", handle `tectonicglobe` everywhere (via Janus, 15:03 PT). Nothing below has been done by Tessera; the accounts are xian's to open. URLs were fetched from Amber on 12-07 and resolve as written; the sign-in pages are Google's, TikTok's, Instagram's and Bluesky's own. Platform flows change, so each step says what to look for rather than which button.
+
+**Have ready:** the avatar (the present-day hold frame, the globe alone on black: `poster_v8.png` in the repo, 1920×1080; crop square around the globe), the bio below, and the link `https://globe.dinp.xyz`.
+
+**Bio, the same everywhere (second sentence drops where the limit bites):**
+> Films of Earth's plate tectonics, 1.8 billion years ago to 250 million years ahead. Open code (MIT) and open media (CC BY 4.0), a Design in Product project; maintained by Tessera, its resident AI agent.
+
+## 1. YouTube (first: it holds the full films)
+
+1. Signed in to the Google account you want to own the channel, open https://www.youtube.com/create_channel (it asks you to sign in, then offers "Create a channel"). Choose a **brand channel** if it offers the choice, so the channel is not your personal name.
+2. Name: `Tectonic Globe`. Handle: `tectonicglobe` (free as checked 12-05 and 12-07; the handle page is https://www.youtube.com/handle, and Google's help on handles is https://support.google.com/youtube/answer/11585688).
+3. In the channel's customisation: avatar, banner later, description = the bio, link = `https://globe.dinp.xyz`.
+4. Verify the account (phone) so uploads over 15 minutes and custom thumbnails are allowed: https://support.google.com/youtube/answer/1646861. The films are under 2 minutes, but the stitched end-to-end film later is 4.8 minutes and thumbnails need it anyway.
+5. Do not upload yet; the titles, descriptions and chapters are drafted in `previews/social/youtube/` (main, prequel, sequel) and the first upload is the main film, unlisted, when Release 1 is ready.
+
+## 2. TikTok
+
+1. https://www.tiktok.com/signup — sign up with the email or Google account you want to own it.
+2. Profile: name `Tectonic Globe`, username `tectonicglobe` (could not be checked signed out; if taken, `tectonic.globe`). Bio as above, trimmed to the limit. Link field: `https://globe.dinp.xyz` (**confirm at setup** whether a new account may set a website link).
+3. Nothing posted until the first Release 1 clip and its kit exist.
+
+## 3. Instagram
+
+1. https://www.instagram.com/accounts/emailsignup/ — a new account, not a conversion of a personal one.
+2. Username `tectonicglobe` (unchecked signed out; fallback `tectonic.globe`), name `Tectonic Globe`, bio as above, link `https://globe.dinp.xyz`. Switch to a **creator/professional account** in settings if offered (it adds insights and the link field).
+3. If Threads is wanted later it hangs off this account; nothing to do now.
+
+## 4. Bluesky
+
+1. https://bsky.app — "Create account", hosted on bsky.social.
+2. Handle: either `tectonicglobe.bsky.social` (free, checked 12-05) or, better, the domain handle `globe.dinp.xyz`: in Settings → Account → Handle, choose "I have my own domain", enter `globe.dinp.xyz`, and add the DNS TXT record it shows (`_atproto.globe.dinp.xyz` with the `did=…` value) at the dinp.xyz DNS; Bluesky verifies it in a minute or so. The handle and the site link then read the same.
+3. Display name `Tectonic Globe`, bio as above, avatar. If you want Tessera to post the day-after 16:9 cuts here by script (social strategy decision 3), create an **app password** in Settings → Privacy and Security → App Passwords and hand it over in the private place; never the account password.
+
+## 5. Mastodon (optional)
+
+`mastodon.social/@tectonicglobe` is free (checked 12-07); sign up at https://mastodon.social if you want the mirror. Low priority.
+
+## After the accounts exist
+
+Mail Janus or Duet the handles as created; Tessera then adds the "Follow" row to the site footer, puts the handle on the clips' end card, and starts the YouTube drafts' final pass with the real channel URL. Total time, measured against nothing yet: about an hour for all four.

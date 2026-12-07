@@ -1,0 +1,4158 @@
+{
+"metadata": {
+"clip": "04",
+"title": "Gondwana sat on the pole",
+"release": 1,
+"source_path": "camera_path_spin_v8.json",
+"source_anim_frames": [
+1159,
+1439
+],
+"speed": 1.0,
+"aim_true": [
+-80.0,
+136.3
+],
+"frames_dir": "~/globe-render/frames",
+"frame_prefix": "globe_frame_",
+"fps": 24,
+"time_range": "551 Ma to 476 Ma",
+"pacing": "shipped path at 1.0x",
+"anim_frames": 281,
+"duration_sec": 11.71,
+"portrait": [
+1080,
+1920
+]
+},
+"eras": [
+{
+"time_ma": 1000,
+"label": "Rodinia assembling"
+},
+{
+"time_ma": 900,
+"label": "Rodinia assembled"
+},
+{
+"time_ma": 750,
+"label": "Rodinia breaking up"
+},
+{
+"time_ma": 550,
+"label": "Gondwana assembling"
+},
+{
+"time_ma": 480,
+"label": "Gondwana assembled"
+},
+{
+"time_ma": 380,
+"label": "Laurussia forming"
+},
+{
+"time_ma": 350,
+"label": "Pangaea assembling"
+},
+{
+"time_ma": 300,
+"label": "Pangaea coalescing"
+},
+{
+"time_ma": 250,
+"label": "Pangaea assembled"
+},
+{
+"time_ma": 200,
+"label": "Pangaea breaking up"
+},
+{
+"time_ma": 150,
+"label": "Atlantic Ocean opening"
+},
+{
+"time_ma": 100,
+"label": "India racing north"
+},
+{
+"time_ma": 66,
+"label": "K-Pg extinction"
+},
+{
+"time_ma": 50,
+"label": "Modern world forming"
+},
+{
+"time_ma": 0,
+"label": "Present day"
+}
+],
+"frames": [
+{
+"anim_frame": 0,
+"time_ma": 551.0,
+"geo_frame_idx": 449,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.38270627051981887,
+"era_label": "Rodinia breaking up",
+"source_anim_frame": 1159,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 1,
+"time_ma": 550.0,
+"geo_frame_idx": 450,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3805133621187368,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1160,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 2,
+"time_ma": 550.0,
+"geo_frame_idx": 450,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3805133621187368,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1161,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 3,
+"time_ma": 549.0,
+"geo_frame_idx": 451,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.37832009749753653,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1162,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 4,
+"time_ma": 549.0,
+"geo_frame_idx": 451,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.37832009749753653,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1163,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 5,
+"time_ma": 548.0,
+"geo_frame_idx": 452,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3761278580247602,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1164,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 6,
+"time_ma": 548.0,
+"geo_frame_idx": 452,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3761278580247602,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1165,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 7,
+"time_ma": 547.0,
+"geo_frame_idx": 453,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3739379291165336,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1166,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 8,
+"time_ma": 547.0,
+"geo_frame_idx": 453,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3739379291165336,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1167,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 9,
+"time_ma": 546.0,
+"geo_frame_idx": 454,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3717516443767993,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1168,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 10,
+"time_ma": 546.0,
+"geo_frame_idx": 454,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3717516443767993,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1169,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 11,
+"time_ma": 545.0,
+"geo_frame_idx": 455,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.36957020036090926,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1170,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 12,
+"time_ma": 545.0,
+"geo_frame_idx": 455,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.36957020036090926,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1171,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 13,
+"time_ma": 544.0,
+"geo_frame_idx": 456,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.36739483842010123,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1172,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 14,
+"time_ma": 544.0,
+"geo_frame_idx": 456,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.36739483842010123,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1173,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 15,
+"time_ma": 543.0,
+"geo_frame_idx": 457,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.36522678082880705,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1174,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 16,
+"time_ma": 543.0,
+"geo_frame_idx": 457,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.36522678082880705,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1175,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 17,
+"time_ma": 542.0,
+"geo_frame_idx": 458,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.36306725743935014,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1176,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 18,
+"time_ma": 542.0,
+"geo_frame_idx": 458,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.36306725743935014,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1177,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 19,
+"time_ma": 541.0,
+"geo_frame_idx": 459,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.36091744496230505,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1178,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 20,
+"time_ma": 541.0,
+"geo_frame_idx": 459,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.36091744496230505,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1179,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 21,
+"time_ma": 540.0,
+"geo_frame_idx": 460,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3587785274606577,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1180,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 22,
+"time_ma": 540.0,
+"geo_frame_idx": 460,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3587785274606577,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1181,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 23,
+"time_ma": 539.0,
+"geo_frame_idx": 461,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3566516268389118,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1182,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 24,
+"time_ma": 539.0,
+"geo_frame_idx": 461,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3566516268389118,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1183,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 25,
+"time_ma": 538.0,
+"geo_frame_idx": 462,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.35453790052709927,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1184,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 26,
+"time_ma": 538.0,
+"geo_frame_idx": 462,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.35453790052709927,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1185,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 27,
+"time_ma": 537.0,
+"geo_frame_idx": 463,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3524384577774308,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1186,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 28,
+"time_ma": 537.0,
+"geo_frame_idx": 463,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3524384577774308,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1187,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 29,
+"time_ma": 536.0,
+"geo_frame_idx": 464,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3503543868040771,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1188,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 30,
+"time_ma": 536.0,
+"geo_frame_idx": 464,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3503543868040771,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1189,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 31,
+"time_ma": 535.0,
+"geo_frame_idx": 465,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3482867636110768,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1190,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 32,
+"time_ma": 535.0,
+"geo_frame_idx": 465,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3482867636110768,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1191,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 33,
+"time_ma": 534.0,
+"geo_frame_idx": 466,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3462366217779585,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1192,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 34,
+"time_ma": 534.0,
+"geo_frame_idx": 466,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3462366217779585,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1193,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 35,
+"time_ma": 533.0,
+"geo_frame_idx": 467,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.34420497303203346,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1194,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 36,
+"time_ma": 533.0,
+"geo_frame_idx": 467,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.34420497303203346,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1195,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 37,
+"time_ma": 532.0,
+"geo_frame_idx": 468,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3421927983731519,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1196,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 38,
+"time_ma": 532.0,
+"geo_frame_idx": 468,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3421927983731519,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1197,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 39,
+"time_ma": 531.0,
+"geo_frame_idx": 469,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.34020105586305127,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1198,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 40,
+"time_ma": 531.0,
+"geo_frame_idx": 469,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.34020105586305127,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1199,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 41,
+"time_ma": 530.0,
+"geo_frame_idx": 470,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3382306958539706,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1200,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 42,
+"time_ma": 530.0,
+"geo_frame_idx": 470,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3382306958539706,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1201,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 43,
+"time_ma": 529.0,
+"geo_frame_idx": 471,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.33628249862123427,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1202,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 44,
+"time_ma": 529.0,
+"geo_frame_idx": 471,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.33628249862123427,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1203,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 45,
+"time_ma": 528.0,
+"geo_frame_idx": 472,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.33435742121752127,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1204,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 46,
+"time_ma": 528.0,
+"geo_frame_idx": 472,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.33435742121752127,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1205,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 47,
+"time_ma": 527.0,
+"geo_frame_idx": 473,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3324563239548151,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1206,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 48,
+"time_ma": 527.0,
+"geo_frame_idx": 473,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3324563239548151,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1207,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 49,
+"time_ma": 526.0,
+"geo_frame_idx": 474,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.33058000954832983,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1208,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 50,
+"time_ma": 526.0,
+"geo_frame_idx": 474,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.33058000954832983,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1209,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 51,
+"time_ma": 525.0,
+"geo_frame_idx": 475,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.328729250511896,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1210,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 52,
+"time_ma": 525.0,
+"geo_frame_idx": 475,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.328729250511896,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1211,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 53,
+"time_ma": 524.0,
+"geo_frame_idx": 476,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.32690477550941804,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1212,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 54,
+"time_ma": 524.0,
+"geo_frame_idx": 476,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.32690477550941804,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1213,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 55,
+"time_ma": 523.0,
+"geo_frame_idx": 477,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.32510731986309777,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1214,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 56,
+"time_ma": 523.0,
+"geo_frame_idx": 477,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.32510731986309777,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1215,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 57,
+"time_ma": 522.0,
+"geo_frame_idx": 478,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.32333754639949086,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1216,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 58,
+"time_ma": 522.0,
+"geo_frame_idx": 478,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.32333754639949086,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1217,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 59,
+"time_ma": 521.0,
+"geo_frame_idx": 479,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3215960974476639,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1218,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 60,
+"time_ma": 521.0,
+"geo_frame_idx": 479,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3215960974476639,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1219,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 61,
+"time_ma": 520.0,
+"geo_frame_idx": 480,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.319883592624354,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1220,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 62,
+"time_ma": 520.0,
+"geo_frame_idx": 480,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.319883592624354,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1221,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 63,
+"time_ma": 519.0,
+"geo_frame_idx": 481,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3182005885356343,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1222,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 64,
+"time_ma": 519.0,
+"geo_frame_idx": 481,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3182005885356343,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1223,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 65,
+"time_ma": 518.0,
+"geo_frame_idx": 482,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3165476347885233,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1224,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 66,
+"time_ma": 518.0,
+"geo_frame_idx": 482,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3165476347885233,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1225,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 67,
+"time_ma": 517.0,
+"geo_frame_idx": 483,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.31492521872699175,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1226,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 68,
+"time_ma": 517.0,
+"geo_frame_idx": 483,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.31492521872699175,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1227,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 69,
+"time_ma": 516.0,
+"geo_frame_idx": 484,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3133338198532824,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1228,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 70,
+"time_ma": 516.0,
+"geo_frame_idx": 484,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3133338198532824,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1229,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 71,
+"time_ma": 515.0,
+"geo_frame_idx": 485,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3117738621506876,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1230,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 72,
+"time_ma": 515.0,
+"geo_frame_idx": 485,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3117738621506876,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1231,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 73,
+"time_ma": 514.0,
+"geo_frame_idx": 486,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3102457651788829,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1232,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 74,
+"time_ma": 514.0,
+"geo_frame_idx": 486,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3102457651788829,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1233,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 75,
+"time_ma": 513.0,
+"geo_frame_idx": 487,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.30874988531227393,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1234,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 76,
+"time_ma": 513.0,
+"geo_frame_idx": 487,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.30874988531227393,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1235,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 77,
+"time_ma": 512.0,
+"geo_frame_idx": 488,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3072865598978504,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1236,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 78,
+"time_ma": 512.0,
+"geo_frame_idx": 488,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3072865598978504,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1237,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 79,
+"time_ma": 511.0,
+"geo_frame_idx": 489,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.30585607890715016,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1238,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 80,
+"time_ma": 511.0,
+"geo_frame_idx": 489,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.30585607890715016,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1239,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 81,
+"time_ma": 510.0,
+"geo_frame_idx": 490,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3044586966608697,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1240,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 82,
+"time_ma": 510.0,
+"geo_frame_idx": 490,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3044586966608697,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1241,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 83,
+"time_ma": 509.0,
+"geo_frame_idx": 491,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.30309459983080744,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1242,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 84,
+"time_ma": 509.0,
+"geo_frame_idx": 491,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.30309459983080744,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1243,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 85,
+"time_ma": 508.0,
+"geo_frame_idx": 492,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3017640038279152,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1244,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 86,
+"time_ma": 508.0,
+"geo_frame_idx": 492,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.3017640038279152,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1245,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 87,
+"time_ma": 507.0,
+"geo_frame_idx": 493,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.30046705835151455,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1246,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 88,
+"time_ma": 507.0,
+"geo_frame_idx": 493,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.30046705835151455,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1247,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 89,
+"time_ma": 506.0,
+"geo_frame_idx": 494,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.29920387894453465,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1248,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 90,
+"time_ma": 506.0,
+"geo_frame_idx": 494,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.29920387894453465,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1249,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 91,
+"time_ma": 505.0,
+"geo_frame_idx": 495,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2979745446290616,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1250,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 92,
+"time_ma": 505.0,
+"geo_frame_idx": 495,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2979745446290616,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1251,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 93,
+"time_ma": 504.0,
+"geo_frame_idx": 496,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.29677910385018696,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1252,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 94,
+"time_ma": 504.0,
+"geo_frame_idx": 496,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.29677910385018696,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1253,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 95,
+"time_ma": 503.0,
+"geo_frame_idx": 497,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2956175701688314,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1254,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 96,
+"time_ma": 503.0,
+"geo_frame_idx": 497,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2956175701688314,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1255,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 97,
+"time_ma": 502.0,
+"geo_frame_idx": 498,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2944901788843032,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1256,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 98,
+"time_ma": 502.0,
+"geo_frame_idx": 498,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2944901788843032,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1257,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 99,
+"time_ma": 501.0,
+"geo_frame_idx": 499,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2933966025713371,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1258,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 100,
+"time_ma": 501.0,
+"geo_frame_idx": 499,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2933966025713371,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1259,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 101,
+"time_ma": 500.0,
+"geo_frame_idx": 500,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.29233675671187687,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1260,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 102,
+"time_ma": 500.0,
+"geo_frame_idx": 500,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.29233675671187687,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1261,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 103,
+"time_ma": 499.0,
+"geo_frame_idx": 501,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.29131051862460716,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1262,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 104,
+"time_ma": 499.0,
+"geo_frame_idx": 501,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.29131051862460716,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1263,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 105,
+"time_ma": 498.0,
+"geo_frame_idx": 502,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.290317741076874,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1264,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 106,
+"time_ma": 498.0,
+"geo_frame_idx": 502,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.290317741076874,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1265,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 107,
+"time_ma": 497.0,
+"geo_frame_idx": 503,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.28935824247751035,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1266,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 108,
+"time_ma": 497.0,
+"geo_frame_idx": 503,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.28935824247751035,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1267,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 109,
+"time_ma": 496.0,
+"geo_frame_idx": 504,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.28843181849827454,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1268,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 110,
+"time_ma": 496.0,
+"geo_frame_idx": 504,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.28843181849827454,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1269,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 111,
+"time_ma": 495.0,
+"geo_frame_idx": 505,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.28753823440036996,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1270,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 112,
+"time_ma": 495.0,
+"geo_frame_idx": 505,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.28753823440036996,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1271,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 113,
+"time_ma": 494.0,
+"geo_frame_idx": 506,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2866771940534743,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1272,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 114,
+"time_ma": 494.0,
+"geo_frame_idx": 506,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2866771940534743,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1273,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 115,
+"time_ma": 493.0,
+"geo_frame_idx": 507,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2858483955739169,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1274,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 116,
+"time_ma": 493.0,
+"geo_frame_idx": 507,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2858483955739169,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1275,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 117,
+"time_ma": 492.0,
+"geo_frame_idx": 508,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2850515108753072,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1276,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 118,
+"time_ma": 492.0,
+"geo_frame_idx": 508,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2850515108753072,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1277,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 119,
+"time_ma": 491.0,
+"geo_frame_idx": 509,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.28428618653274645,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1278,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 120,
+"time_ma": 491.0,
+"geo_frame_idx": 509,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.28428618653274645,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1279,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 121,
+"time_ma": 490.0,
+"geo_frame_idx": 510,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.28355211982620987,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1280,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 122,
+"time_ma": 490.0,
+"geo_frame_idx": 510,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.28355211982620987,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1281,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 123,
+"time_ma": 489.0,
+"geo_frame_idx": 511,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2828488301615916,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1282,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 124,
+"time_ma": 489.0,
+"geo_frame_idx": 511,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2828488301615916,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1283,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 125,
+"time_ma": 488.0,
+"geo_frame_idx": 512,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2821758795809353,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1284,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 126,
+"time_ma": 488.0,
+"geo_frame_idx": 512,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2821758795809353,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1285,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 127,
+"time_ma": 487.0,
+"geo_frame_idx": 513,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.28153282338912383,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1286,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 128,
+"time_ma": 487.0,
+"geo_frame_idx": 513,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.28153282338912383,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1287,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 129,
+"time_ma": 486.0,
+"geo_frame_idx": 514,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.28091917246646675,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1288,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 130,
+"time_ma": 486.0,
+"geo_frame_idx": 514,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.28091917246646675,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1289,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 131,
+"time_ma": 485.0,
+"geo_frame_idx": 515,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.28033441314278057,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1290,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 132,
+"time_ma": 485.0,
+"geo_frame_idx": 515,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.28033441314278057,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1291,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 133,
+"time_ma": 484.0,
+"geo_frame_idx": 516,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27977805714349374,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1292,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 134,
+"time_ma": 484.0,
+"geo_frame_idx": 516,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27977805714349374,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1293,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 135,
+"time_ma": 483.0,
+"geo_frame_idx": 517,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27924956092424386,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1294,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 136,
+"time_ma": 483.0,
+"geo_frame_idx": 517,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27924956092424386,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1295,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 137,
+"time_ma": 482.0,
+"geo_frame_idx": 518,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2787483533447222,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1296,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 138,
+"time_ma": 482.0,
+"geo_frame_idx": 518,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2787483533447222,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1297,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 139,
+"time_ma": 481.0,
+"geo_frame_idx": 519,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2782738416890373,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1298,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 140,
+"time_ma": 481.0,
+"geo_frame_idx": 519,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2782738416890373,
+"era_label": "Gondwana assembling",
+"source_anim_frame": 1299,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 141,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1300,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 142,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1301,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 143,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1302,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 144,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1303,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 145,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1304,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 146,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1305,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 147,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1306,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 148,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1307,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 149,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1308,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 150,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1309,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 151,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1310,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 152,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1311,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 153,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1312,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 154,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1313,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 155,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1314,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 156,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1315,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 157,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1316,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 158,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1317,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 159,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1318,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 160,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1319,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 161,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1320,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 162,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1321,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 163,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1322,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 164,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1323,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 165,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1324,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 166,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1325,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 167,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1326,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 168,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1327,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 169,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1328,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 170,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1329,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 171,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1330,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 172,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1331,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 173,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1332,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 174,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1333,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 175,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1334,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 176,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1335,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 177,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1336,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 178,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1337,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 179,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1338,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 180,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1339,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 181,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1340,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 182,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1341,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 183,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1342,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 184,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1343,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 185,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1344,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 186,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1345,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 187,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1346,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 188,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1347,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 189,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1348,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 190,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1349,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 191,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1350,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 192,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1351,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 193,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1352,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 194,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1353,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 195,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1354,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 196,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1355,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 197,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1356,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 198,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1357,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 199,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1358,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 200,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1359,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 201,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1360,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 202,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1361,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 203,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1362,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 204,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1363,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 205,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1364,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 206,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1365,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 207,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1366,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 208,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1367,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 209,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1368,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 210,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1369,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 211,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1370,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 212,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1371,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 213,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1372,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 214,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1373,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 215,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1374,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 216,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1375,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 217,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1376,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 218,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1377,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 219,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1378,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 220,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1379,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 221,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1380,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 222,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1381,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 223,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1382,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 224,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1383,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 225,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1384,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 226,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1385,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 227,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1386,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 228,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1387,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 229,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1388,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 230,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1389,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 231,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1390,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 232,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1391,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 233,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1392,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 234,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1393,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 235,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1394,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 236,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1395,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 237,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1396,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 238,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1397,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 239,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1398,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 240,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1399,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 241,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1400,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 242,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1401,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 243,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1402,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 244,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1403,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 245,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1404,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 246,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1405,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 247,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1406,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 248,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1407,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 249,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1408,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 250,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1409,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 251,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1410,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 252,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1411,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 253,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1412,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 254,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1413,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 255,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1414,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 256,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1415,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 257,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1416,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 258,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1417,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 259,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1418,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 260,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1419,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 261,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1420,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 262,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1421,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 263,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1422,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 264,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1423,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 265,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1424,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 266,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1425,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 267,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1426,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 268,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1427,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 269,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1428,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 270,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1429,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 271,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1430,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 272,
+"time_ma": 480.0,
+"geo_frame_idx": 520,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27782543955016337,
+"era_label": "Gondwana assembled",
+"spin_reveal": true,
+"source_anim_frame": 1431,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 273,
+"time_ma": 479.0,
+"geo_frame_idx": 521,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2774025086861621,
+"era_label": "Gondwana assembled",
+"source_anim_frame": 1432,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 274,
+"time_ma": 479.0,
+"geo_frame_idx": 521,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2774025086861621,
+"era_label": "Gondwana assembled",
+"source_anim_frame": 1433,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 275,
+"time_ma": 478.0,
+"geo_frame_idx": 522,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27700443022376514,
+"era_label": "Gondwana assembled",
+"source_anim_frame": 1434,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 276,
+"time_ma": 478.0,
+"geo_frame_idx": 522,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27700443022376514,
+"era_label": "Gondwana assembled",
+"source_anim_frame": 1435,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 277,
+"time_ma": 477.0,
+"geo_frame_idx": 523,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27663052369070223,
+"era_label": "Gondwana assembled",
+"source_anim_frame": 1436,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 278,
+"time_ma": 477.0,
+"geo_frame_idx": 523,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.27663052369070223,
+"era_label": "Gondwana assembled",
+"source_anim_frame": 1437,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 279,
+"time_ma": 476.0,
+"geo_frame_idx": 524,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2762801413097204,
+"era_label": "Gondwana assembled",
+"source_anim_frame": 1438,
+"aim_true": [
+-80.0,
+136.3
+]
+},
+{
+"anim_frame": 280,
+"time_ma": 476.0,
+"geo_frame_idx": 524,
+"camera_lon": 6.997437272007232,
+"camera_lat": 107.3382438118615,
+"dispersal": 0.2762801413097204,
+"era_label": "Gondwana assembled",
+"source_anim_frame": 1439,
+"aim_true": [
+-80.0,
+136.3
+]
+}
+]
+}

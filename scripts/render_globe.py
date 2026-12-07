@@ -67,9 +67,13 @@ CROSSFADE_HALF = 1  # frames from each side of transition = 2-frame crossfade wi
 # Renderer: set to True for fast drafts, False for final quality
 USE_EEVEE = False
 
-# Output resolution
-RES_X = 1920
-RES_Y = 1080
+# Output resolution. Landscape by default (every shipped film); the vertical
+# clips (plan v2, 2026-12-07) pass RES_X=1080 RES_Y=1920. Blender's default
+# sensor fit puts the 35 mm field of view on the LONG side, so a portrait
+# render keeps the globe at the same pixel size as landscape and frees a band
+# above and below it (plan § 2, measured on the clip 4 proof stills).
+RES_X = int(os.environ.get("RES_X", "1920"))
+RES_Y = int(os.environ.get("RES_Y", "1080"))
 FPS = 24
 
 # Cycles settings (ignored if USE_EEVEE)

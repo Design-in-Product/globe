@@ -1,0 +1,1409 @@
+{
+"metadata": {
+"clip": "03",
+"title": "Every supercontinent hides an ocean",
+"release": 1,
+"source_path": "camera_path_spin_v8.json",
+"source_anim_frames": [
+228,
+347
+],
+"speed": 1.0,
+"aim_true": null,
+"frames_dir": "~/globe-render/frames",
+"frame_prefix": "globe_frame_",
+"fps": 24,
+"time_range": "900 Ma to 900 Ma",
+"pacing": "shipped path at 1.0x",
+"anim_frames": 120,
+"duration_sec": 5.0,
+"portrait": [
+1080,
+1920
+]
+},
+"eras": [
+{
+"time_ma": 1000,
+"label": "Rodinia assembling"
+},
+{
+"time_ma": 900,
+"label": "Rodinia assembled"
+},
+{
+"time_ma": 750,
+"label": "Rodinia breaking up"
+},
+{
+"time_ma": 550,
+"label": "Gondwana assembling"
+},
+{
+"time_ma": 480,
+"label": "Gondwana assembled"
+},
+{
+"time_ma": 380,
+"label": "Laurussia forming"
+},
+{
+"time_ma": 350,
+"label": "Pangaea assembling"
+},
+{
+"time_ma": 300,
+"label": "Pangaea coalescing"
+},
+{
+"time_ma": 250,
+"label": "Pangaea assembled"
+},
+{
+"time_ma": 200,
+"label": "Pangaea breaking up"
+},
+{
+"time_ma": 150,
+"label": "Atlantic Ocean opening"
+},
+{
+"time_ma": 100,
+"label": "India racing north"
+},
+{
+"time_ma": 66,
+"label": "K-Pg extinction"
+},
+{
+"time_ma": 50,
+"label": "Modern world forming"
+},
+{
+"time_ma": 0,
+"label": "Present day"
+}
+],
+"frames": [
+{
+"anim_frame": 0,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 109.5645544047307,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 228
+},
+{
+"anim_frame": 1,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 109.57549060849641,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 229
+},
+{
+"anim_frame": 2,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 109.60473638572694,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 230
+},
+{
+"anim_frame": 3,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 109.66082155376762,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 231
+},
+{
+"anim_frame": 4,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 109.75185601772165,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 232
+},
+{
+"anim_frame": 5,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 109.88553648904605,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 233
+},
+{
+"anim_frame": 6,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 110.06915320414731,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 234
+},
+{
+"anim_frame": 7,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 110.30959664297745,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 235
+},
+{
+"anim_frame": 8,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 110.61336424762999,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 236
+},
+{
+"anim_frame": 9,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 110.98656714093539,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 237
+},
+{
+"anim_frame": 10,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 111.4349368450575,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 238
+},
+{
+"anim_frame": 11,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 111.96383200008893,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 239
+},
+{
+"anim_frame": 12,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 112.5782450826473,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 240
+},
+{
+"anim_frame": 13,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 113.28280912447093,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 241
+},
+{
+"anim_frame": 14,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 114.08180443101463,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 242
+},
+{
+"anim_frame": 15,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 114.97916530004579,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 243
+},
+{
+"anim_frame": 16,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 115.9784867402401,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 244
+},
+{
+"anim_frame": 17,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 117.08303118977756,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 245
+},
+{
+"anim_frame": 18,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 118.2957352349382,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 246
+},
+{
+"anim_frame": 19,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 119.61921632869797,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 247
+},
+{
+"anim_frame": 20,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 121.0557795093248,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 248
+},
+{
+"anim_frame": 21,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 122.60742411897422,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 249
+},
+{
+"anim_frame": 22,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 124.27585052228545,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 250
+},
+{
+"anim_frame": 23,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 126.0624668249771,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 251
+},
+{
+"anim_frame": 24,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 127.96839559244313,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 252
+},
+{
+"anim_frame": 25,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 129.99448056834882,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 253
+},
+{
+"anim_frame": 26,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 132.14129339322642,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 254
+},
+{
+"anim_frame": 27,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 134.40914032307126,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 255
+},
+{
+"anim_frame": 28,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 136.7980689479374,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 256
+},
+{
+"anim_frame": 29,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 139.30787491053366,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 257
+},
+{
+"anim_frame": 30,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 141.9381086248194,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 258
+},
+{
+"anim_frame": 31,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 144.68808199460062,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 259
+},
+{
+"anim_frame": 32,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 147.55687513212547,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 260
+},
+{
+"anim_frame": 33,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 150.5433430766804,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 261
+},
+{
+"anim_frame": 34,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 153.6461225131859,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 262
+},
+{
+"anim_frame": 35,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 156.86363849079248,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 263
+},
+{
+"anim_frame": 36,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 160.19411114147647,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 264
+},
+{
+"anim_frame": 37,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 163.63556239863578,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 265
+},
+{
+"anim_frame": 38,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 167.18582271568613,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 266
+},
+{
+"anim_frame": 39,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 170.84253778465654,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 267
+},
+{
+"anim_frame": 40,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 174.60317525478547,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 268
+},
+{
+"anim_frame": 41,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 178.46503145111637,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 269
+},
+{
+"anim_frame": 42,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -177.5747619069059,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 270
+},
+{
+"anim_frame": 43,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -173.51923098683983,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 271
+},
+{
+"anim_frame": 44,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -169.37155312465086,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 272
+},
+{
+"anim_frame": 45,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -165.13505010611595,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 273
+},
+{
+"anim_frame": 46,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -160.81318144822723,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 274
+},
+{
+"anim_frame": 47,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -156.4095376805965,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 275
+},
+{
+"anim_frame": 48,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -151.92783362685918,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 276
+},
+{
+"anim_frame": 49,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -147.3719016860788,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 277
+},
+{
+"anim_frame": 50,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -142.74568511415032,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 278
+},
+{
+"anim_frame": 51,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -138.05323130520503,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 279
+},
+{
+"anim_frame": 52,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -133.29868507301433,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 280
+},
+{
+"anim_frame": 53,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -128.4862819323941,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 281
+},
+{
+"anim_frame": 54,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -123.62034138060835,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 282
+},
+{
+"anim_frame": 55,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -118.70526017877381,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 283
+},
+{
+"anim_frame": 56,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -113.74550563326386,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 284
+},
+{
+"anim_frame": 57,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -108.74560887711277,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 285
+},
+{
+"anim_frame": 58,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -103.71015815141959,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 286
+},
+{
+"anim_frame": 59,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -98.64379208675257,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 287
+},
+{
+"anim_frame": 60,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -93.55119298455298,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 288
+},
+{
+"anim_frame": 61,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -88.43708009853958,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 289
+},
+{
+"anim_frame": 62,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -83.3062029161124,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 290
+},
+{
+"anim_frame": 63,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -78.16333443975725,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 291
+},
+{
+"anim_frame": 64,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -73.01326446844928,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 292
+},
+{
+"anim_frame": 65,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -67.86079287905784,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 293
+},
+{
+"anim_frame": 66,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -62.71072290774987,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 294
+},
+{
+"anim_frame": 67,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -57.56785443139472,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 295
+},
+{
+"anim_frame": 68,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -52.436977248967594,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 296
+},
+{
+"anim_frame": 69,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -47.322864362954135,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 297
+},
+{
+"anim_frame": 70,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -42.23026526075455,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 298
+},
+{
+"anim_frame": 71,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -37.16389919608753,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 299
+},
+{
+"anim_frame": 72,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -32.12844847039429,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 300
+},
+{
+"anim_frame": 73,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -27.128551714243144,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 301
+},
+{
+"anim_frame": 74,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -22.168797168733363,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 302
+},
+{
+"anim_frame": 75,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -17.25371596689888,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 303
+},
+{
+"anim_frame": 76,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -12.387775415113083,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 304
+},
+{
+"anim_frame": 77,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -7.575372274492679,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 305
+},
+{
+"anim_frame": 78,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": -2.8208260423020874,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 306
+},
+{
+"anim_frame": 79,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 1.871627766643087,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 307
+},
+{
+"anim_frame": 80,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 6.497844338571667,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 308
+},
+{
+"anim_frame": 81,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 11.053776279352064,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 309
+},
+{
+"anim_frame": 82,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 15.535480333089367,
+"camera_lat": -23.39097904345958,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 310
+},
+{
+"anim_frame": 83,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 19.939124100719937,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 311
+},
+{
+"anim_frame": 84,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 24.260992758608836,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 312
+},
+{
+"anim_frame": 85,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 28.49749577714374,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 313
+},
+{
+"anim_frame": 86,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 32.645173639332825,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 314
+},
+{
+"anim_frame": 87,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 36.70070455939867,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 315
+},
+{
+"anim_frame": 88,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 40.66091120137639,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 316
+},
+{
+"anim_frame": 89,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 44.52276739770741,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 317
+},
+{
+"anim_frame": 90,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 48.28340486783645,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 318
+},
+{
+"anim_frame": 91,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 51.940119936806695,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 319
+},
+{
+"anim_frame": 92,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 55.4903802538571,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 320
+},
+{
+"anim_frame": 93,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 58.93183151101641,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 321
+},
+{
+"anim_frame": 94,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 62.2623041617004,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 322
+},
+{
+"anim_frame": 95,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 65.47982013930698,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 323
+},
+{
+"anim_frame": 96,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 68.58259957581254,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 324
+},
+{
+"anim_frame": 97,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 71.56906752036753,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 325
+},
+{
+"anim_frame": 98,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 74.43786065789232,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 326
+},
+{
+"anim_frame": 99,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 77.18783402767372,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 327
+},
+{
+"anim_frame": 100,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 79.81806774195923,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 328
+},
+{
+"anim_frame": 101,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 82.3278737045556,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 329
+},
+{
+"anim_frame": 102,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 84.7168023294214,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 330
+},
+{
+"anim_frame": 103,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 86.98464925926646,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 331
+},
+{
+"anim_frame": 104,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 89.131462084144,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 332
+},
+{
+"anim_frame": 105,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 91.15754706004964,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 333
+},
+{
+"anim_frame": 106,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 93.06347582751573,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 334
+},
+{
+"anim_frame": 107,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 94.85009213020749,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 335
+},
+{
+"anim_frame": 108,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 96.51851853351877,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 336
+},
+{
+"anim_frame": 109,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 98.07016314316809,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 337
+},
+{
+"anim_frame": 110,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 99.50672632379474,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 338
+},
+{
+"anim_frame": 111,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 100.83020741755467,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 339
+},
+{
+"anim_frame": 112,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 102.04291146271544,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 340
+},
+{
+"anim_frame": 113,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 103.14745591225278,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 341
+},
+{
+"anim_frame": 114,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 104.14677735244732,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 342
+},
+{
+"anim_frame": 115,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 105.04413822147785,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 343
+},
+{
+"anim_frame": 116,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 105.84313352802201,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 344
+},
+{
+"anim_frame": 117,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 106.54769756984547,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 345
+},
+{
+"anim_frame": 118,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 107.16211065240418,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 346
+},
+{
+"anim_frame": 119,
+"time_ma": 900.0,
+"geo_frame_idx": 100,
+"camera_lon": 107.69100580743566,
+"camera_lat": -23.321754617740257,
+"dispersal": 0.2573067179064746,
+"era_label": "Rodinia assembled",
+"spin_reveal": true,
+"source_anim_frame": 347
+}
+]
+}

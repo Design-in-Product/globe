@@ -1,0 +1,4253 @@
+{
+"metadata": {
+"clip": "09",
+"title": "Pangaea Ultima",
+"release": 3,
+"source_path": "sequel_camera_path.json",
+"source_anim_frames": [
+758,
+1177
+],
+"speed": 1.0,
+"aim_true": null,
+"frames_dir": "~/globe-render/sequel_frames",
+"frame_prefix": "sequel_frame_",
+"fps": 24,
+"time_range": "-200 Ma to -250 Ma",
+"pacing": "shipped path at 1.0x",
+"anim_frames": 420,
+"duration_sec": 17.5,
+"portrait": [
+1080,
+1920
+]
+},
+"eras": [
+{
+"time_ma": 0,
+"label": "Present day"
+},
+{
+"time_ma": -200,
+"label": "four futures, superposed"
+},
+{
+"time_ma": -250,
+"label": "Pangaea Ultima"
+},
+{
+"time_ma": -200,
+"label": "Novopangea"
+},
+{
+"time_ma": -250,
+"label": "Aurica"
+},
+{
+"time_ma": -200,
+"label": "Amasia"
+}
+],
+"frames": [
+{
+"anim_frame": 0,
+"time_ma": -200.0,
+"geo_frame_idx": 200,
+"camera_lon": -34.59830728210096,
+"camera_lat": 21.00583832492557,
+"dispersal": 0.0,
+"era_label": "four futures, superposed",
+"source_anim_frame": 758
+},
+{
+"anim_frame": 1,
+"time_ma": -250.0,
+"geo_frame_idx": 201,
+"camera_lon": -34.53323096072188,
+"camera_lat": 20.820270218858578,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 759
+},
+{
+"anim_frame": 2,
+"time_ma": -250.0,
+"geo_frame_idx": 201,
+"camera_lon": -34.451278265232645,
+"camera_lat": 20.586578360334133,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 760
+},
+{
+"anim_frame": 3,
+"time_ma": -250.0,
+"geo_frame_idx": 201,
+"camera_lon": -34.35321630354744,
+"camera_lat": 20.306950192645758,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 761
+},
+{
+"anim_frame": 4,
+"time_ma": -250.0,
+"geo_frame_idx": 201,
+"camera_lon": -34.23981218358031,
+"camera_lat": 19.98357315908697,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 762
+},
+{
+"anim_frame": 5,
+"time_ma": -250.0,
+"geo_frame_idx": 201,
+"camera_lon": -34.11183301324536,
+"camera_lat": 19.61863470295129,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 763
+},
+{
+"anim_frame": 6,
+"time_ma": -250.0,
+"geo_frame_idx": 201,
+"camera_lon": -33.97004590045671,
+"camera_lat": 19.214322267532243,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 764
+},
+{
+"anim_frame": 7,
+"time_ma": -250.0,
+"geo_frame_idx": 202,
+"camera_lon": -33.81521795312841,
+"camera_lat": 18.77282329612334,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 765
+},
+{
+"anim_frame": 8,
+"time_ma": -250.0,
+"geo_frame_idx": 202,
+"camera_lon": -33.64811627917459,
+"camera_lat": 18.29632523201812,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 766
+},
+{
+"anim_frame": 9,
+"time_ma": -250.0,
+"geo_frame_idx": 202,
+"camera_lon": -33.46950798650937,
+"camera_lat": 17.78701551851008,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 767
+},
+{
+"anim_frame": 10,
+"time_ma": -250.0,
+"geo_frame_idx": 202,
+"camera_lon": -33.280160183046775,
+"camera_lat": 17.247081598892763,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 768
+},
+{
+"anim_frame": 11,
+"time_ma": -250.0,
+"geo_frame_idx": 202,
+"camera_lon": -33.08083997670093,
+"camera_lat": 16.67871091645967,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 769
+},
+{
+"anim_frame": 12,
+"time_ma": -250.0,
+"geo_frame_idx": 202,
+"camera_lon": -32.87231447538596,
+"camera_lat": 16.084090914504333,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 770
+},
+{
+"anim_frame": 13,
+"time_ma": -250.0,
+"geo_frame_idx": 203,
+"camera_lon": -32.65535078701592,
+"camera_lat": 15.465409036320272,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 771
+},
+{
+"anim_frame": 14,
+"time_ma": -250.0,
+"geo_frame_idx": 203,
+"camera_lon": -32.430716019504956,
+"camera_lat": 14.824852725201005,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 772
+},
+{
+"anim_frame": 15,
+"time_ma": -250.0,
+"geo_frame_idx": 203,
+"camera_lon": -32.19917728076712,
+"camera_lat": 14.164609424440052,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 773
+},
+{
+"anim_frame": 16,
+"time_ma": -250.0,
+"geo_frame_idx": 203,
+"camera_lon": -31.961501678716502,
+"camera_lat": 13.486866577330936,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 774
+},
+{
+"anim_frame": 17,
+"time_ma": -250.0,
+"geo_frame_idx": 203,
+"camera_lon": -31.71845632126721,
+"camera_lat": 12.793811627167173,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 775
+},
+{
+"anim_frame": 18,
+"time_ma": -250.0,
+"geo_frame_idx": 203,
+"camera_lon": -31.470808316333375,
+"camera_lat": 12.08763201724229,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 776
+},
+{
+"anim_frame": 19,
+"time_ma": -250.0,
+"geo_frame_idx": 204,
+"camera_lon": -31.219324771829037,
+"camera_lat": 11.370515190849803,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 777
+},
+{
+"anim_frame": 20,
+"time_ma": -250.0,
+"geo_frame_idx": 204,
+"camera_lon": -30.964772795668324,
+"camera_lat": 10.644648591283236,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 778
+},
+{
+"anim_frame": 21,
+"time_ma": -250.0,
+"geo_frame_idx": 204,
+"camera_lon": -30.70791949576534,
+"camera_lat": 9.912219661836104,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 779
+},
+{
+"anim_frame": 22,
+"time_ma": -250.0,
+"geo_frame_idx": 204,
+"camera_lon": -30.449531980034124,
+"camera_lat": 9.175415845801933,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 780
+},
+{
+"anim_frame": 23,
+"time_ma": -250.0,
+"geo_frame_idx": 204,
+"camera_lon": -30.190377356388865,
+"camera_lat": 8.436424586474239,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 781
+},
+{
+"anim_frame": 24,
+"time_ma": -250.0,
+"geo_frame_idx": 204,
+"camera_lon": -29.931222732743578,
+"camera_lat": 7.6974333271465465,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 782
+},
+{
+"anim_frame": 25,
+"time_ma": -250.0,
+"geo_frame_idx": 205,
+"camera_lon": -29.67283521701239,
+"camera_lat": 6.960629511112375,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 783
+},
+{
+"anim_frame": 26,
+"time_ma": -250.0,
+"geo_frame_idx": 205,
+"camera_lon": -29.415981917109377,
+"camera_lat": 6.228200581665247,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 784
+},
+{
+"anim_frame": 27,
+"time_ma": -250.0,
+"geo_frame_idx": 205,
+"camera_lon": -29.161429940948665,
+"camera_lat": 5.502333982098676,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 785
+},
+{
+"anim_frame": 28,
+"time_ma": -250.0,
+"geo_frame_idx": 205,
+"camera_lon": -28.909946396444326,
+"camera_lat": 4.785217155706189,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 786
+},
+{
+"anim_frame": 29,
+"time_ma": -250.0,
+"geo_frame_idx": 205,
+"camera_lon": -28.66229839151049,
+"camera_lat": 4.079037545781304,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 787
+},
+{
+"anim_frame": 30,
+"time_ma": -250.0,
+"geo_frame_idx": 205,
+"camera_lon": -28.419253034061228,
+"camera_lat": 3.385982595617543,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 788
+},
+{
+"anim_frame": 31,
+"time_ma": -250.0,
+"geo_frame_idx": 206,
+"camera_lon": -28.181577432010613,
+"camera_lat": 2.7082397485084293,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 789
+},
+{
+"anim_frame": 32,
+"time_ma": -250.0,
+"geo_frame_idx": 206,
+"camera_lon": -27.950038693272745,
+"camera_lat": 2.0479964477474724,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 790
+},
+{
+"anim_frame": 33,
+"time_ma": -250.0,
+"geo_frame_idx": 206,
+"camera_lon": -27.725403925761782,
+"camera_lat": 1.4074401366282032,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 791
+},
+{
+"anim_frame": 34,
+"time_ma": -250.0,
+"geo_frame_idx": 206,
+"camera_lon": -27.50844023739174,
+"camera_lat": 0.7887582584441439,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 792
+},
+{
+"anim_frame": 35,
+"time_ma": -250.0,
+"geo_frame_idx": 206,
+"camera_lon": -27.299914736076772,
+"camera_lat": 0.19413825648880945,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 793
+},
+{
+"anim_frame": 36,
+"time_ma": -250.0,
+"geo_frame_idx": 206,
+"camera_lon": -27.100594529730927,
+"camera_lat": -0.3742324259442853,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 794
+},
+{
+"anim_frame": 37,
+"time_ma": -250.0,
+"geo_frame_idx": 207,
+"camera_lon": -26.91124672626836,
+"camera_lat": -0.9141663455616076,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 795
+},
+{
+"anim_frame": 38,
+"time_ma": -250.0,
+"geo_frame_idx": 207,
+"camera_lon": -26.732638433603086,
+"camera_lat": -1.423476059069639,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 796
+},
+{
+"anim_frame": 39,
+"time_ma": -250.0,
+"geo_frame_idx": 207,
+"camera_lon": -26.56553675964929,
+"camera_lat": -1.8999741231748644,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 797
+},
+{
+"anim_frame": 40,
+"time_ma": -250.0,
+"geo_frame_idx": 207,
+"camera_lon": -26.41070881232099,
+"camera_lat": -2.3414730945837654,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 798
+},
+{
+"anim_frame": 41,
+"time_ma": -250.0,
+"geo_frame_idx": 207,
+"camera_lon": -26.268921699532314,
+"camera_lat": -2.7457855300028164,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 799
+},
+{
+"anim_frame": 42,
+"time_ma": -250.0,
+"geo_frame_idx": 207,
+"camera_lon": -26.14094252919739,
+"camera_lat": -3.1107239861384883,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 800
+},
+{
+"anim_frame": 43,
+"time_ma": -250.0,
+"geo_frame_idx": 208,
+"camera_lon": -26.02753840923026,
+"camera_lat": -3.434101019697273,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 801
+},
+{
+"anim_frame": 44,
+"time_ma": -250.0,
+"geo_frame_idx": 208,
+"camera_lon": -25.929476447545028,
+"camera_lat": -3.7137291873856597,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 802
+},
+{
+"anim_frame": 45,
+"time_ma": -250.0,
+"geo_frame_idx": 208,
+"camera_lon": -25.84752375205585,
+"camera_lat": -3.9474210459100973,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 803
+},
+{
+"anim_frame": 46,
+"time_ma": -250.0,
+"geo_frame_idx": 208,
+"camera_lon": -25.78244743067671,
+"camera_lat": -4.1329891519771,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 804
+},
+{
+"anim_frame": 47,
+"time_ma": -250.0,
+"geo_frame_idx": 208,
+"camera_lon": -25.73501459132183,
+"camera_lat": -4.268246062293116,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 805
+},
+{
+"anim_frame": 48,
+"time_ma": -250.0,
+"geo_frame_idx": 208,
+"camera_lon": -25.705992341905215,
+"camera_lat": -4.351004333564639,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 806
+},
+{
+"anim_frame": 49,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 807
+},
+{
+"anim_frame": 50,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 808
+},
+{
+"anim_frame": 51,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 809
+},
+{
+"anim_frame": 52,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 810
+},
+{
+"anim_frame": 53,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 811
+},
+{
+"anim_frame": 54,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 812
+},
+{
+"anim_frame": 55,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 813
+},
+{
+"anim_frame": 56,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 814
+},
+{
+"anim_frame": 57,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 815
+},
+{
+"anim_frame": 58,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 816
+},
+{
+"anim_frame": 59,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 817
+},
+{
+"anim_frame": 60,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 818
+},
+{
+"anim_frame": 61,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 819
+},
+{
+"anim_frame": 62,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 820
+},
+{
+"anim_frame": 63,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 821
+},
+{
+"anim_frame": 64,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 822
+},
+{
+"anim_frame": 65,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 823
+},
+{
+"anim_frame": 66,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 824
+},
+{
+"anim_frame": 67,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 825
+},
+{
+"anim_frame": 68,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 826
+},
+{
+"anim_frame": 69,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 827
+},
+{
+"anim_frame": 70,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 828
+},
+{
+"anim_frame": 71,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 829
+},
+{
+"anim_frame": 72,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 830
+},
+{
+"anim_frame": 73,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 831
+},
+{
+"anim_frame": 74,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 832
+},
+{
+"anim_frame": 75,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 833
+},
+{
+"anim_frame": 76,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 834
+},
+{
+"anim_frame": 77,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 835
+},
+{
+"anim_frame": 78,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 836
+},
+{
+"anim_frame": 79,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 837
+},
+{
+"anim_frame": 80,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 838
+},
+{
+"anim_frame": 81,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 839
+},
+{
+"anim_frame": 82,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 840
+},
+{
+"anim_frame": 83,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 841
+},
+{
+"anim_frame": 84,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 842
+},
+{
+"anim_frame": 85,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 843
+},
+{
+"anim_frame": 86,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 844
+},
+{
+"anim_frame": 87,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 845
+},
+{
+"anim_frame": 88,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 846
+},
+{
+"anim_frame": 89,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 847
+},
+{
+"anim_frame": 90,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 848
+},
+{
+"anim_frame": 91,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 849
+},
+{
+"anim_frame": 92,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 850
+},
+{
+"anim_frame": 93,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 851
+},
+{
+"anim_frame": 94,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 852
+},
+{
+"anim_frame": 95,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 853
+},
+{
+"anim_frame": 96,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 854
+},
+{
+"anim_frame": 97,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 855
+},
+{
+"anim_frame": 98,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 856
+},
+{
+"anim_frame": 99,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 857
+},
+{
+"anim_frame": 100,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 858
+},
+{
+"anim_frame": 101,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 859
+},
+{
+"anim_frame": 102,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 860
+},
+{
+"anim_frame": 103,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 861
+},
+{
+"anim_frame": 104,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 862
+},
+{
+"anim_frame": 105,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 863
+},
+{
+"anim_frame": 106,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 864
+},
+{
+"anim_frame": 107,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 865
+},
+{
+"anim_frame": 108,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 866
+},
+{
+"anim_frame": 109,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 867
+},
+{
+"anim_frame": 110,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 868
+},
+{
+"anim_frame": 111,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 869
+},
+{
+"anim_frame": 112,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 870
+},
+{
+"anim_frame": 113,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 871
+},
+{
+"anim_frame": 114,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 872
+},
+{
+"anim_frame": 115,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 873
+},
+{
+"anim_frame": 116,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 874
+},
+{
+"anim_frame": 117,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 875
+},
+{
+"anim_frame": 118,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 876
+},
+{
+"anim_frame": 119,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 877
+},
+{
+"anim_frame": 120,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 878
+},
+{
+"anim_frame": 121,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 879
+},
+{
+"anim_frame": 122,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 880
+},
+{
+"anim_frame": 123,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 881
+},
+{
+"anim_frame": 124,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 882
+},
+{
+"anim_frame": 125,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 883
+},
+{
+"anim_frame": 126,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 884
+},
+{
+"anim_frame": 127,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 885
+},
+{
+"anim_frame": 128,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 886
+},
+{
+"anim_frame": 129,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 887
+},
+{
+"anim_frame": 130,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 888
+},
+{
+"anim_frame": 131,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 889
+},
+{
+"anim_frame": 132,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.696147790340973,
+"camera_lat": -4.379076522498155,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 890
+},
+{
+"anim_frame": 133,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.71849867208391,
+"camera_lat": -4.382375734248333,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 891
+},
+{
+"anim_frame": 134,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.78472736631872,
+"camera_lat": -4.39208749841435,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 892
+},
+{
+"anim_frame": 135,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -25.893597946554564,
+"camera_lat": -4.4079330083694295,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 893
+},
+{
+"anim_frame": 136,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -26.043874486300524,
+"camera_lat": -4.429633457486797,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 894
+},
+{
+"anim_frame": 137,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -26.234321059065678,
+"camera_lat": -4.456910039139676,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 895
+},
+{
+"anim_frame": 138,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -26.463701738359134,
+"camera_lat": -4.4894839467012915,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 896
+},
+{
+"anim_frame": 139,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -26.73078059769,
+"camera_lat": -4.527076373544867,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 897
+},
+{
+"anim_frame": 140,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -27.034321710567383,
+"camera_lat": -4.569408513043628,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 898
+},
+{
+"anim_frame": 141,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -27.373089150500363,
+"camera_lat": -4.616201558570799,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 899
+},
+{
+"anim_frame": 142,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -27.745846990998047,
+"camera_lat": -4.667176703499604,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 900
+},
+{
+"anim_frame": 143,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -28.151359305569542,
+"camera_lat": -4.722055141203267,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 901
+},
+{
+"anim_frame": 144,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -28.58839016772393,
+"camera_lat": -4.780558065055012,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 902
+},
+{
+"anim_frame": 145,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -29.055703650970315,
+"camera_lat": -4.842406668428065,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 903
+},
+{
+"anim_frame": 146,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -29.552063828817808,
+"camera_lat": -4.90732214469565,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 904
+},
+{
+"anim_frame": 147,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -30.076234774775514,
+"camera_lat": -4.97502568723099,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 905
+},
+{
+"anim_frame": 148,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -30.626980562352486,
+"camera_lat": -5.0452384894073115,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 906
+},
+{
+"anim_frame": 149,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -31.203065265057887,
+"camera_lat": -5.117681744597837,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 907
+},
+{
+"anim_frame": 150,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -31.80325295640077,
+"camera_lat": -5.192076646175791,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 908
+},
+{
+"anim_frame": 151,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -32.42630770989027,
+"camera_lat": -5.2681443875144,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 909
+},
+{
+"anim_frame": 152,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -33.07099359903546,
+"camera_lat": -5.345606161986885,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 910
+},
+{
+"anim_frame": 153,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -33.73607469734543,
+"camera_lat": -5.424183162966474,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 911
+},
+{
+"anim_frame": 154,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -34.42031507832931,
+"camera_lat": -5.50359658382639,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 912
+},
+{
+"anim_frame": 155,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -35.12247881549618,
+"camera_lat": -5.583567617939857,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 913
+},
+{
+"anim_frame": 156,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -35.84132998235515,
+"camera_lat": -5.663817458680098,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 914
+},
+{
+"anim_frame": 157,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -36.575632652415294,
+"camera_lat": -5.74406729942034,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 915
+},
+{
+"anim_frame": 158,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -37.32415089918575,
+"camera_lat": -5.8240383335338075,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 916
+},
+{
+"anim_frame": 159,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -38.085648796175605,
+"camera_lat": -5.903451754393723,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 917
+},
+{
+"anim_frame": 160,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -38.85889041689393,
+"camera_lat": -5.982028755373312,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 918
+},
+{
+"anim_frame": 161,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -39.64263983484986,
+"camera_lat": -6.059490529845798,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 919
+},
+{
+"anim_frame": 162,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -40.43566112355248,
+"camera_lat": -6.135558271184405,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 920
+},
+{
+"anim_frame": 163,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -41.23671835651089,
+"camera_lat": -6.20995317276236,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 921
+},
+{
+"anim_frame": 164,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -42.04457560723418,
+"camera_lat": -6.282396427952886,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 922
+},
+{
+"anim_frame": 165,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -42.85799694923145,
+"camera_lat": -6.352609230129207,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 923
+},
+{
+"anim_frame": 166,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -43.67574645601184,
+"camera_lat": -6.4203127726645475,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 924
+},
+{
+"anim_frame": 167,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -44.496588201084364,
+"camera_lat": -6.485228248932132,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 925
+},
+{
+"anim_frame": 168,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -45.319286257958225,
+"camera_lat": -6.547076852305185,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 926
+},
+{
+"anim_frame": 169,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -46.14260470014244,
+"camera_lat": -6.60557977615693,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 927
+},
+{
+"anim_frame": 170,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -46.96530760114615,
+"camera_lat": -6.6604582138605934,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 928
+},
+{
+"anim_frame": 171,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -47.78615903447846,
+"camera_lat": -6.711433358789398,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 929
+},
+{
+"anim_frame": 172,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -48.60392307364842,
+"camera_lat": -6.758226404316568,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 930
+},
+{
+"anim_frame": 173,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -49.41736379216519,
+"camera_lat": -6.800558543815329,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 931
+},
+{
+"anim_frame": 174,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -50.22524526353783,
+"camera_lat": -6.838150970658906,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 932
+},
+{
+"anim_frame": 175,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -51.02633156127544,
+"camera_lat": -6.870724878220521,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 933
+},
+{
+"anim_frame": 176,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -51.81938675888716,
+"camera_lat": -6.8980014598734005,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 934
+},
+{
+"anim_frame": 177,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -52.603174929882016,
+"camera_lat": -6.919701908990767,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 935
+},
+{
+"anim_frame": 178,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -53.376460147769166,
+"camera_lat": -6.9355474189458475,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 936
+},
+{
+"anim_frame": 179,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -54.13800648605772,
+"camera_lat": -6.9452591831118635,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 937
+},
+{
+"anim_frame": 180,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -54.88657801825673,
+"camera_lat": -6.948558394862042,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 938
+},
+{
+"anim_frame": 181,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -55.645605510902385,
+"camera_lat": -6.860965368404906,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 939
+},
+{
+"anim_frame": 182,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -56.438236642275584,
+"camera_lat": -6.603121107425449,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 940
+},
+{
+"anim_frame": 183,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -57.26281085350253,
+"camera_lat": -6.182427839511598,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 941
+},
+{
+"anim_frame": 184,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -58.1176675857094,
+"camera_lat": -5.606287792251279,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 942
+},
+{
+"anim_frame": 185,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -59.0011462800224,
+"camera_lat": -4.88210319323242,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 943
+},
+{
+"anim_frame": 186,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -59.911586377567716,
+"camera_lat": -4.01727627004295,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 944
+},
+{
+"anim_frame": 187,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -60.84732731947153,
+"camera_lat": -3.0192092502707926,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 945
+},
+{
+"anim_frame": 188,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -61.806708546860065,
+"camera_lat": -1.895304361503876,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 946
+},
+{
+"anim_frame": 189,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -62.78806950085951,
+"camera_lat": -0.6529638313301278,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 947
+},
+{
+"anim_frame": 190,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -63.78974962259602,
+"camera_lat": 0.7004101126625257,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 948
+},
+{
+"anim_frame": 191,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -64.81008835319585,
+"camera_lat": 2.1574152428861573,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 949
+},
+{
+"anim_frame": 192,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -65.84742513378515,
+"camera_lat": 3.71064933175284,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 950
+},
+{
+"anim_frame": 193,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -66.90009940549012,
+"camera_lat": 5.3527101516746445,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 951
+},
+{
+"anim_frame": 194,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -67.96645060943698,
+"camera_lat": 7.076195475063649,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 952
+},
+{
+"anim_frame": 195,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -69.04481818675188,
+"camera_lat": 8.873703074331921,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 953
+},
+{
+"anim_frame": 196,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -70.13354157856106,
+"camera_lat": 10.737830721891537,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 954
+},
+{
+"anim_frame": 197,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -71.23096022599066,
+"camera_lat": 12.66117619015457,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 955
+},
+{
+"anim_frame": 198,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -72.33541357016693,
+"camera_lat": 14.636337251533094,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 956
+},
+{
+"anim_frame": 199,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -73.44524105221603,
+"camera_lat": 16.655911678439182,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 957
+},
+{
+"anim_frame": 200,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -74.55878211326419,
+"camera_lat": 18.712497243284897,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 958
+},
+{
+"anim_frame": 201,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -75.67437619443754,
+"camera_lat": 20.798691718482324,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 959
+},
+{
+"anim_frame": 202,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -76.79036273686232,
+"camera_lat": 22.90709287644353,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 960
+},
+{
+"anim_frame": 203,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -77.90508118166471,
+"camera_lat": 25.030298489580588,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 961
+},
+{
+"anim_frame": 204,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -79.01687096997094,
+"camera_lat": 27.160906330305583,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 962
+},
+{
+"anim_frame": 205,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -80.12407154290715,
+"camera_lat": 29.291514171030563,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 963
+},
+{
+"anim_frame": 206,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -81.22502234159953,
+"camera_lat": 31.414719784167627,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 964
+},
+{
+"anim_frame": 207,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -82.31806280717433,
+"camera_lat": 33.52312094212884,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 965
+},
+{
+"anim_frame": 208,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -83.40153238075771,
+"camera_lat": 35.609315417326265,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 966
+},
+{
+"anim_frame": 209,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -84.47377050347588,
+"camera_lat": 37.66590098217197,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 967
+},
+{
+"anim_frame": 210,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -85.53311661645499,
+"camera_lat": 39.68547540907805,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 968
+},
+{
+"anim_frame": 211,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -86.57791016082129,
+"camera_lat": 41.66063647045657,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 969
+},
+{
+"anim_frame": 212,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -87.60649057770095,
+"camera_lat": 43.58398193871961,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 970
+},
+{
+"anim_frame": 213,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -88.61719730822014,
+"camera_lat": 45.44810958627923,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 971
+},
+{
+"anim_frame": 214,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -89.60836979350509,
+"camera_lat": 47.245617185547495,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 972
+},
+{
+"anim_frame": 215,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -90.57834747468199,
+"camera_lat": 48.9691025089365,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 973
+},
+{
+"anim_frame": 216,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -91.52546979287702,
+"camera_lat": 50.61116332885831,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 974
+},
+{
+"anim_frame": 217,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -92.44807618921637,
+"camera_lat": 52.164397417724985,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 975
+},
+{
+"anim_frame": 218,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -93.34450610482622,
+"camera_lat": 53.621402547948634,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 976
+},
+{
+"anim_frame": 219,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -94.21309898083283,
+"camera_lat": 54.9747764919413,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 977
+},
+{
+"anim_frame": 220,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -95.05219425836233,
+"camera_lat": 56.21711702211505,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 978
+},
+{
+"anim_frame": 221,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -95.86013137854094,
+"camera_lat": 57.34102191088195,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 979
+},
+{
+"anim_frame": 222,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -96.63524978249484,
+"camera_lat": 58.339088930654114,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 980
+},
+{
+"anim_frame": 223,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -97.37588891135024,
+"camera_lat": 59.2039158538436,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 981
+},
+{
+"anim_frame": 224,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -98.08038820623332,
+"camera_lat": 59.92810045286245,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 982
+},
+{
+"anim_frame": 225,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -98.74708710827028,
+"camera_lat": 60.50424050012276,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 983
+},
+{
+"anim_frame": 226,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -99.37432505858729,
+"camera_lat": 60.92493376803661,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 984
+},
+{
+"anim_frame": 227,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -99.9604414983106,
+"camera_lat": 61.18277802901608,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 985
+},
+{
+"anim_frame": 228,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -100.50377586856635,
+"camera_lat": 61.2703710554732,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 986
+},
+{
+"anim_frame": 229,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -101.01662730540363,
+"camera_lat": 61.20598059094369,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 987
+},
+{
+"anim_frame": 230,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -101.5128411521613,
+"camera_lat": 61.01634685777272,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 988
+},
+{
+"anim_frame": 231,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -101.99307616090016,
+"camera_lat": 60.70677634658666,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 989
+},
+{
+"anim_frame": 232,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -102.45799108368111,
+"camera_lat": 60.28257554801185,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 990
+},
+{
+"anim_frame": 233,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -102.90824467256493,
+"camera_lat": 59.749050952674644,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 991
+},
+{
+"anim_frame": 234,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -103.34449567961254,
+"camera_lat": 59.11150905120139,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 992
+},
+{
+"anim_frame": 235,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -103.76740285688473,
+"camera_lat": 58.37525633421845,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 993
+},
+{
+"anim_frame": 236,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -104.17762495644239,
+"camera_lat": 57.54559929235218,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 994
+},
+{
+"anim_frame": 237,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -104.57582073034634,
+"camera_lat": 56.627844416228925,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 995
+},
+{
+"anim_frame": 238,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -104.96264893065741,
+"camera_lat": 55.62729819647504,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 996
+},
+{
+"anim_frame": 239,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -105.33876830943647,
+"camera_lat": 54.549267123716874,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 997
+},
+{
+"anim_frame": 240,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -105.7048376187444,
+"camera_lat": 53.39905768858079,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 998
+},
+{
+"anim_frame": 241,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -106.06151561064199,
+"camera_lat": 52.18197638169313,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 999
+},
+{
+"anim_frame": 242,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -106.40946103719013,
+"camera_lat": 50.90332969368026,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1000
+},
+{
+"anim_frame": 243,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -106.74933265044962,
+"camera_lat": 49.568424115168526,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1001
+},
+{
+"anim_frame": 244,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -107.08178920248132,
+"camera_lat": 48.18256613678427,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1002
+},
+{
+"anim_frame": 245,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -107.40748944534613,
+"camera_lat": 46.75106224915386,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1003
+},
+{
+"anim_frame": 246,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -107.72709213110483,
+"camera_lat": 45.279218942903654,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1004
+},
+{
+"anim_frame": 247,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -108.04125601181829,
+"camera_lat": 43.772342708659984,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1005
+},
+{
+"anim_frame": 248,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -108.35063983954736,
+"camera_lat": 42.23574003704921,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1006
+},
+{
+"anim_frame": 249,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -108.65590236635289,
+"camera_lat": 40.674717418697696,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1007
+},
+{
+"anim_frame": 250,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -108.95770234429574,
+"camera_lat": 39.09458134423179,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1008
+},
+{
+"anim_frame": 251,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -109.2566985254367,
+"camera_lat": 37.50063830427784,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1009
+},
+{
+"anim_frame": 252,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -109.55354966183668,
+"camera_lat": 35.89819478946221,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1010
+},
+{
+"anim_frame": 253,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -109.84891450555652,
+"camera_lat": 34.29255729041123,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1011
+},
+{
+"anim_frame": 254,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -110.143451808657,
+"camera_lat": 32.68903229775128,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1012
+},
+{
+"anim_frame": 255,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -110.43782032319906,
+"camera_lat": 31.092926302108694,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1013
+},
+{
+"anim_frame": 256,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -110.7326788012435,
+"camera_lat": 29.509545794109837,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1014
+},
+{
+"anim_frame": 257,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -111.02868599485114,
+"camera_lat": 27.944197264381053,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1015
+},
+{
+"anim_frame": 258,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -111.32650065608289,
+"camera_lat": 26.402187203548706,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1016
+},
+{
+"anim_frame": 259,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -111.62678153699953,
+"camera_lat": 24.888822102239132,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1017
+},
+{
+"anim_frame": 260,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -111.93018738966195,
+"camera_lat": 23.4094084510787,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1018
+},
+{
+"anim_frame": 261,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -112.237376966131,
+"camera_lat": 21.96925274069375,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1019
+},
+{
+"anim_frame": 262,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -112.54900901846749,
+"camera_lat": 20.57366146171065,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1020
+},
+{
+"anim_frame": 263,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -112.8657422987323,
+"camera_lat": 19.22794110475575,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1021
+},
+{
+"anim_frame": 264,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -113.18823555898628,
+"camera_lat": 17.937398160455395,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1022
+},
+{
+"anim_frame": 265,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -113.51714755129024,
+"camera_lat": 16.707339119435936,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1023
+},
+{
+"anim_frame": 266,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -113.85313702770506,
+"camera_lat": 15.543070472323727,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1024
+},
+{
+"anim_frame": 267,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -114.19686274029156,
+"camera_lat": 14.449898709745128,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1025
+},
+{
+"anim_frame": 268,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -114.54898344111064,
+"camera_lat": 13.433130322326491,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1026
+},
+{
+"anim_frame": 269,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -114.91015788222307,
+"camera_lat": 12.498071800694156,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1027
+},
+{
+"anim_frame": 270,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -115.28104481568975,
+"camera_lat": 11.650029635474503,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1028
+},
+{
+"anim_frame": 271,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -115.66230299357153,
+"camera_lat": 10.89431031729385,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1029
+},
+{
+"anim_frame": 272,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -116.0545911679292,
+"camera_lat": 10.236220336778587,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1030
+},
+{
+"anim_frame": 273,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -116.45856809082368,
+"camera_lat": 9.681066184555021,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1031
+},
+{
+"anim_frame": 274,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -116.87489251431576,
+"camera_lat": 9.234154351249572,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1032
+},
+{
+"anim_frame": 275,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -117.30422319046633,
+"camera_lat": 8.90079132748852,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1033
+},
+{
+"anim_frame": 276,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -117.7472188713362,
+"camera_lat": 8.686283603898287,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1034
+},
+{
+"anim_frame": 277,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -118.20342011942293,
+"camera_lat": 8.53476847471667,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1035
+},
+{
+"anim_frame": 278,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -118.67167457705301,
+"camera_lat": 8.386818401340609,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1036
+},
+{
+"anim_frame": 279,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -119.15160161603077,
+"camera_lat": 8.24239262513508,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1037
+},
+{
+"anim_frame": 280,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -119.64282060816055,
+"camera_lat": 8.101450387465048,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1038
+},
+{
+"anim_frame": 281,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -120.14495092524662,
+"camera_lat": 7.963950929695484,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1039
+},
+{
+"anim_frame": 282,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -120.65761193909331,
+"camera_lat": 7.8298534931913535,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1040
+},
+{
+"anim_frame": 283,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -121.18042302150498,
+"camera_lat": 7.699117319317627,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1041
+},
+{
+"anim_frame": 284,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -121.71300354428588,
+"camera_lat": 7.571701649439273,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1042
+},
+{
+"anim_frame": 285,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -122.25497287924038,
+"camera_lat": 7.447565724921261,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1043
+},
+{
+"anim_frame": 286,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -122.8059503981728,
+"camera_lat": 7.326668787128557,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1044
+},
+{
+"anim_frame": 287,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -123.3655554728874,
+"camera_lat": 7.208970077426131,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1045
+},
+{
+"anim_frame": 288,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -123.93340747518853,
+"camera_lat": 7.094428837178952,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1046
+},
+{
+"anim_frame": 289,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -124.50912577688051,
+"camera_lat": 6.983004307751989,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1047
+},
+{
+"anim_frame": 290,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -125.09232974976767,
+"camera_lat": 6.87465573051021,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1048
+},
+{
+"anim_frame": 291,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -125.6826387656543,
+"camera_lat": 6.769342346818584,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1049
+},
+{
+"anim_frame": 292,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -126.27967219634473,
+"camera_lat": 6.667023398042078,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1050
+},
+{
+"anim_frame": 293,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -126.8830494136433,
+"camera_lat": 6.5676581255456625,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1051
+},
+{
+"anim_frame": 294,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -127.49238978935428,
+"camera_lat": 6.471205770694307,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1052
+},
+{
+"anim_frame": 295,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -128.10731269528202,
+"camera_lat": 6.377625574852976,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1053
+},
+{
+"anim_frame": 296,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -128.72743750323082,
+"camera_lat": 6.286876779386643,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1054
+},
+{
+"anim_frame": 297,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -129.352383585005,
+"camera_lat": 6.198918625660272,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1055
+},
+{
+"anim_frame": 298,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -129.98177031240888,
+"camera_lat": 6.113710355038835,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1056
+},
+{
+"anim_frame": 299,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -130.61521705724678,
+"camera_lat": 6.0312112088873,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1057
+},
+{
+"anim_frame": 300,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -131.252343191323,
+"camera_lat": 5.951380428570634,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1058
+},
+{
+"anim_frame": 301,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -131.8927680864419,
+"camera_lat": 5.874177255453809,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1059
+},
+{
+"anim_frame": 302,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -132.53611111440776,
+"camera_lat": 5.799560930901791,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1060
+},
+{
+"anim_frame": 303,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -133.18199164702486,
+"camera_lat": 5.727490696279546,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1061
+},
+{
+"anim_frame": 304,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -133.8300290560976,
+"camera_lat": 5.657925792952049,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1062
+},
+{
+"anim_frame": 305,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -134.4798427134303,
+"camera_lat": 5.590825462284264,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1063
+},
+{
+"anim_frame": 306,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -135.1310519908272,
+"camera_lat": 5.526148945641161,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1064
+},
+{
+"anim_frame": 307,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -135.78327626009263,
+"camera_lat": 5.463855484387707,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1065
+},
+{
+"anim_frame": 308,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -136.43613489303095,
+"camera_lat": 5.403904319888874,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1066
+},
+{
+"anim_frame": 309,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -137.08924726144647,
+"camera_lat": 5.3462546935096285,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1067
+},
+{
+"anim_frame": 310,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -137.74223273714347,
+"camera_lat": 5.290865846614939,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1068
+},
+{
+"anim_frame": 311,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -138.3947106919263,
+"camera_lat": 5.237697020569774,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1069
+},
+{
+"anim_frame": 312,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -139.04630049759928,
+"camera_lat": 5.1867074567391045,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1070
+},
+{
+"anim_frame": 313,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -139.69662152596666,
+"camera_lat": 5.137856396487894,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1071
+},
+{
+"anim_frame": 314,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -140.34529314883287,
+"camera_lat": 5.091103081181117,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1072
+},
+{
+"anim_frame": 315,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -140.9919347380021,
+"camera_lat": 5.046406752183739,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1073
+},
+{
+"anim_frame": 316,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -141.63616566527884,
+"camera_lat": 5.003726650860728,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1074
+},
+{
+"anim_frame": 317,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -142.2776053024672,
+"camera_lat": 4.963022018577054,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1075
+},
+{
+"anim_frame": 318,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -142.91587302137165,
+"camera_lat": 4.924252096697686,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1076
+},
+{
+"anim_frame": 319,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -143.55058819379647,
+"camera_lat": 4.887376126587591,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1077
+},
+{
+"anim_frame": 320,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -144.1813701915459,
+"camera_lat": 4.8523533496117395,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1078
+},
+{
+"anim_frame": 321,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -144.8078383864244,
+"camera_lat": 4.819143007135098,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1079
+},
+{
+"anim_frame": 322,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -145.42961215023612,
+"camera_lat": 4.7877043405226365,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1080
+},
+{
+"anim_frame": 323,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -146.04631085478556,
+"camera_lat": 4.757996591139324,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1081
+},
+{
+"anim_frame": 324,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -146.65755387187687,
+"camera_lat": 4.729979000350127,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1082
+},
+{
+"anim_frame": 325,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -147.26619048164002,
+"camera_lat": 4.702910642949662,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1083
+},
+{
+"anim_frame": 326,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -147.8753136011792,
+"camera_lat": 4.676087087182056,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1084
+},
+{
+"anim_frame": 327,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -148.4849080577601,
+"camera_lat": 4.649522314586558,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1085
+},
+{
+"anim_frame": 328,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -149.09495867864854,
+"camera_lat": 4.62323030670241,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1086
+},
+{
+"anim_frame": 329,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -149.70545029111025,
+"camera_lat": 4.597225045068856,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1087
+},
+{
+"anim_frame": 330,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -150.31636772241103,
+"camera_lat": 4.5715205112251445,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1088
+},
+{
+"anim_frame": 331,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -150.92769579981658,
+"camera_lat": 4.546130686710518,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1089
+},
+{
+"anim_frame": 332,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -151.53941935059268,
+"camera_lat": 4.5210695530642235,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1090
+},
+{
+"anim_frame": 333,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -152.15152320200508,
+"camera_lat": 4.496351091825505,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1091
+},
+{
+"anim_frame": 334,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -152.76399218131954,
+"camera_lat": 4.471989284533606,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1092
+},
+{
+"anim_frame": 335,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -153.3768111158018,
+"camera_lat": 4.447998112727776,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1093
+},
+{
+"anim_frame": 336,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -153.9899648327176,
+"camera_lat": 4.424391557947254,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1094
+},
+{
+"anim_frame": 337,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -154.60343815933274,
+"camera_lat": 4.401183601731288,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1095
+},
+{
+"anim_frame": 338,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -155.21721592291297,
+"camera_lat": 4.378388225619125,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1096
+},
+{
+"anim_frame": 339,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -155.83128295072402,
+"camera_lat": 4.356019411150006,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1097
+},
+{
+"anim_frame": 340,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -156.44562407003167,
+"camera_lat": 4.334091139863179,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1098
+},
+{
+"anim_frame": 341,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -157.0602241081017,
+"camera_lat": 4.312617393297889,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1099
+},
+{
+"anim_frame": 342,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -157.6750678921998,
+"camera_lat": 4.291612152993379,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1100
+},
+{
+"anim_frame": 343,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -158.2901402495918,
+"camera_lat": 4.271089400488894,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1101
+},
+{
+"anim_frame": 344,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -158.90542600754335,
+"camera_lat": 4.251063117323683,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1102
+},
+{
+"anim_frame": 345,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -159.52090999332032,
+"camera_lat": 4.231547285036984,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1103
+},
+{
+"anim_frame": 346,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -160.1365770341884,
+"camera_lat": 4.21255588516805,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1104
+},
+{
+"anim_frame": 347,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -160.7524119574134,
+"camera_lat": 4.194102899256119,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1105
+},
+{
+"anim_frame": 348,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -161.36839959026102,
+"camera_lat": 4.176202308840441,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1106
+},
+{
+"anim_frame": 349,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -161.98452475999704,
+"camera_lat": 4.158868095460259,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1107
+},
+{
+"anim_frame": 350,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -162.60077229388722,
+"camera_lat": 4.142114240654817,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1108
+},
+{
+"anim_frame": 351,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -163.21712701919728,
+"camera_lat": 4.125954725963362,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1109
+},
+{
+"anim_frame": 352,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -163.83357376319304,
+"camera_lat": 4.1104035329251385,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1110
+},
+{
+"anim_frame": 353,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -164.45009735314022,
+"camera_lat": 4.095474643079391,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1111
+},
+{
+"anim_frame": 354,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -165.06668261630458,
+"camera_lat": 4.081182037965365,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1112
+},
+{
+"anim_frame": 355,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -165.68331437995184,
+"camera_lat": 4.067539699122304,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1113
+},
+{
+"anim_frame": 356,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -166.2999774713478,
+"camera_lat": 4.054561608089455,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1114
+},
+{
+"anim_frame": 357,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -166.9166567177582,
+"camera_lat": 4.042261746406063,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1115
+},
+{
+"anim_frame": 358,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -167.53333694644883,
+"camera_lat": 4.0306540956113714,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1116
+},
+{
+"anim_frame": 359,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -168.15000298468541,
+"camera_lat": 4.019752637244626,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1117
+},
+{
+"anim_frame": 360,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -168.7666396597337,
+"camera_lat": 4.009571352845072,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1118
+},
+{
+"anim_frame": 361,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -169.38323179885947,
+"camera_lat": 4.000124223951954,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1119
+},
+{
+"anim_frame": 362,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -169.99976422932843,
+"camera_lat": 3.9914252321045187,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1120
+},
+{
+"anim_frame": 363,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -170.61622177840644,
+"camera_lat": 3.983488358842008,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1121
+},
+{
+"anim_frame": 364,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -171.23258927335914,
+"camera_lat": 3.9763275857036695,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1122
+},
+{
+"anim_frame": 365,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -171.84885154145238,
+"camera_lat": 3.9699568942287478,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1123
+},
+{
+"anim_frame": 366,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -172.46499340995183,
+"camera_lat": 3.9643902659564865,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1124
+},
+{
+"anim_frame": 367,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -173.08099970612327,
+"camera_lat": 3.9596416824261325,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1125
+},
+{
+"anim_frame": 368,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -173.6968552572325,
+"camera_lat": 3.9557251251769294,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1126
+},
+{
+"anim_frame": 369,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -174.31254489054527,
+"camera_lat": 3.9526545757481224,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1127
+},
+{
+"anim_frame": 370,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -174.92805343332728,
+"camera_lat": 3.950444015678957,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1128
+},
+{
+"anim_frame": 371,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -175.5433657128443,
+"camera_lat": 3.949107426508678,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1129
+},
+{
+"anim_frame": 372,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -176.15846655636216,
+"camera_lat": 3.948658789776531,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1130
+},
+{
+"anim_frame": 373,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -176.78602592073915,
+"camera_lat": 3.9488602153810826,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1131
+},
+{
+"anim_frame": 374,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -177.43765483894887,
+"camera_lat": 3.949463249951264,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1132
+},
+{
+"anim_frame": 375,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -178.11174975242977,
+"camera_lat": 3.950466030121861,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1133
+},
+{
+"anim_frame": 376,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -178.80670710262035,
+"camera_lat": 3.951866692527661,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1134
+},
+{
+"anim_frame": 377,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": -179.52092333095908,
+"camera_lat": 3.953663373803452,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1135
+},
+{
+"anim_frame": 378,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 179.7472051211156,
+"camera_lat": 3.9558542105840195,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1136
+},
+{
+"anim_frame": 379,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 178.999281812165,
+"camera_lat": 3.9584373395041523,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1137
+},
+{
+"anim_frame": 380,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 178.23691030075088,
+"camera_lat": 3.9614108971986366,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1138
+},
+{
+"anim_frame": 381,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 177.46169414543465,
+"camera_lat": 3.96477302030226,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1139
+},
+{
+"anim_frame": 382,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 176.67523690477776,
+"camera_lat": 3.9685218454498092,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1140
+},
+{
+"anim_frame": 383,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 175.87914213734183,
+"camera_lat": 3.9726555092760716,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1141
+},
+{
+"anim_frame": 384,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 175.07501340168824,
+"camera_lat": 3.9771721484158347,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1142
+},
+{
+"anim_frame": 385,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 174.2644542563787,
+"camera_lat": 3.9820698995038852,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1143
+},
+{
+"anim_frame": 386,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 173.44906825997458,
+"camera_lat": 3.9873468991750096,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1144
+},
+{
+"anim_frame": 387,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 172.6304589710374,
+"camera_lat": 3.9930012840639963,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1145
+},
+{
+"anim_frame": 388,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 171.81022994812872,
+"camera_lat": 3.9990311908056317,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1146
+},
+{
+"anim_frame": 389,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 170.98998474981,
+"camera_lat": 4.0054347560347034,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1147
+},
+{
+"anim_frame": 390,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 170.17132693464276,
+"camera_lat": 4.012210116385998,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1148
+},
+{
+"anim_frame": 391,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 169.3558600611886,
+"camera_lat": 4.019355408494303,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1149
+},
+{
+"anim_frame": 392,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 168.54518768800887,
+"camera_lat": 4.026868768994406,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1150
+},
+{
+"anim_frame": 393,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 167.7409133736652,
+"camera_lat": 4.034748334521093,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1151
+},
+{
+"anim_frame": 394,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 166.94464067671913,
+"camera_lat": 4.042992241709151,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1152
+},
+{
+"anim_frame": 395,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 166.15797315573207,
+"camera_lat": 4.0515986271933695,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1153
+},
+{
+"anim_frame": 396,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 165.38251436926566,
+"camera_lat": 4.060565627608534,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1154
+},
+{
+"anim_frame": 397,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 164.61986787588125,
+"camera_lat": 4.06989137958943,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1155
+},
+{
+"anim_frame": 398,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 163.8716372341405,
+"camera_lat": 4.079574019770847,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1156
+},
+{
+"anim_frame": 399,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 163.13942600260486,
+"camera_lat": 4.089611684787572,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1157
+},
+{
+"anim_frame": 400,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 162.42483773983577,
+"camera_lat": 4.100002511274392,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1158
+},
+{
+"anim_frame": 401,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 161.72947600439488,
+"camera_lat": 4.110744635866093,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1159
+},
+{
+"anim_frame": 402,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 161.05494435484366,
+"camera_lat": 4.121836195197462,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1160
+},
+{
+"anim_frame": 403,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 160.40284634974353,
+"camera_lat": 4.133275325903288,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1161
+},
+{
+"anim_frame": 404,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 159.77478554765617,
+"camera_lat": 4.145060164618357,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1162
+},
+{
+"anim_frame": 405,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 159.1723655071429,
+"camera_lat": 4.157188847977456,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1163
+},
+{
+"anim_frame": 406,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 158.5971897867654,
+"camera_lat": 4.1696595126153735,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1164
+},
+{
+"anim_frame": 407,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 158.05086194508505,
+"camera_lat": 4.182470295166895,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1165
+},
+{
+"anim_frame": 408,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 157.53498554066346,
+"camera_lat": 4.195619332266808,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1166
+},
+{
+"anim_frame": 409,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 157.05116413206213,
+"camera_lat": 4.2091047605498995,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1167
+},
+{
+"anim_frame": 410,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 156.60100127784244,
+"camera_lat": 4.222924716650958,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1168
+},
+{
+"anim_frame": 411,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 156.18610053656613,
+"camera_lat": 4.237077337204769,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1169
+},
+{
+"anim_frame": 412,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 155.80806546679457,
+"camera_lat": 4.251560758846121,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1170
+},
+{
+"anim_frame": 413,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 155.46849962708927,
+"camera_lat": 4.266373118209799,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1171
+},
+{
+"anim_frame": 414,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 155.16900657601178,
+"camera_lat": 4.281512551930593,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1172
+},
+{
+"anim_frame": 415,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 154.9111898721236,
+"camera_lat": 4.2969771966432875,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1173
+},
+{
+"anim_frame": 416,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 154.69665307398623,
+"camera_lat": 4.312765188982672,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1174
+},
+{
+"anim_frame": 417,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 154.52699974016127,
+"camera_lat": 4.328874665583531,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1175
+},
+{
+"anim_frame": 418,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 154.40383342921007,
+"camera_lat": 4.345303763080654,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1176
+},
+{
+"anim_frame": 419,
+"time_ma": -250.0,
+"geo_frame_idx": 209,
+"camera_lon": 154.32875769969422,
+"camera_lat": 4.362050618108828,
+"dispersal": 0.0,
+"era_label": "Pangaea Ultima",
+"source_anim_frame": 1177
+}
+]
+}

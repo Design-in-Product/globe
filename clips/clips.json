@@ -1,0 +1,287 @@
+[
+ {
+  "clip": "03",
+  "title": "Every supercontinent hides an ocean",
+  "release": 1,
+  "source_path": "camera_path_spin_v8.json",
+  "source_anim_frames": [
+   228,
+   347
+  ],
+  "speed": 1.0,
+  "aim_true": null,
+  "frames_dir": "~/globe-render/frames",
+  "frame_prefix": "globe_frame_",
+  "fps": 24,
+  "time_range": "900 Ma to 900 Ma",
+  "pacing": "shipped path at 1.0x",
+  "anim_frames": 120,
+  "duration_sec": 5.0,
+  "portrait": [
+   1080,
+   1920
+  ]
+ },
+ {
+  "clip": "04",
+  "title": "Gondwana sat on the pole",
+  "release": 1,
+  "source_path": "camera_path_spin_v8.json",
+  "source_anim_frames": [
+   1159,
+   1439
+  ],
+  "speed": 1.0,
+  "aim_true": [
+   -80.0,
+   136.3
+  ],
+  "frames_dir": "~/globe-render/frames",
+  "frame_prefix": "globe_frame_",
+  "fps": 24,
+  "time_range": "551 Ma to 476 Ma",
+  "pacing": "shipped path at 1.0x",
+  "anim_frames": 281,
+  "duration_sec": 11.71,
+  "portrait": [
+   1080,
+   1920
+  ]
+ },
+ {
+  "clip": "05",
+  "title": "Pangaea assembles",
+  "release": 1,
+  "source_path": "camera_path_spin_v8.json",
+  "source_anim_frames": [
+   1709,
+   2262
+  ],
+  "speed": 1.0,
+  "aim_true": null,
+  "frames_dir": "~/globe-render/frames",
+  "frame_prefix": "globe_frame_",
+  "fps": 24,
+  "time_range": "350 Ma to 201 Ma",
+  "pacing": "shipped path at 1.0x",
+  "anim_frames": 554,
+  "duration_sec": 23.08,
+  "portrait": [
+   1080,
+   1920
+  ]
+ },
+ {
+  "clip": "06",
+  "title": "The Atlantic opens",
+  "release": 1,
+  "source_path": "camera_path_spin_v8.json",
+  "source_anim_frames": [
+   2263,
+   2461
+  ],
+  "speed": 0.6,
+  "aim_true": [
+   10.0,
+   -30.0
+  ],
+  "frames_dir": "~/globe-render/frames",
+  "frame_prefix": "globe_frame_",
+  "fps": 24,
+  "time_range": "200 Ma to 101 Ma",
+  "pacing": "shipped path at 0.6x",
+  "anim_frames": 332,
+  "duration_sec": 13.83,
+  "portrait": [
+   1080,
+   1920
+  ]
+ },
+ {
+  "clip": "07",
+  "title": "India's run north, to today",
+  "release": 1,
+  "source_path": "camera_path_spin_v8.json",
+  "source_anim_frames": [
+   2462,
+   2555
+  ],
+  "speed": 0.4,
+  "aim_true": [
+   0.0,
+   75.0
+  ],
+  "frames_dir": "~/globe-render/frames",
+  "frame_prefix": "globe_frame_",
+  "fps": 24,
+  "time_range": "101 Ma to 51 Ma",
+  "pacing": "shipped path at 0.4x",
+  "anim_frames": 235,
+  "duration_sec": 9.79,
+  "portrait": [
+   1080,
+   1920
+  ]
+ },
+ {
+  "clip": "07b",
+  "title": "India's run north, to today (present-day hold tail)",
+  "release": 1,
+  "source_path": "camera_path_spin_v8.json",
+  "source_anim_frames": [
+   2606,
+   2687
+  ],
+  "speed": 1.0,
+  "aim_true": null,
+  "frames_dir": "~/globe-render/frames",
+  "frame_prefix": "globe_frame_",
+  "fps": 24,
+  "time_range": "0 Ma to 0 Ma",
+  "pacing": "shipped path at 1.0x",
+  "anim_frames": 82,
+  "duration_sec": 3.42,
+  "portrait": [
+   1080,
+   1920
+  ]
+ },
+ {
+  "clip": "01",
+  "title": "One slow turn, 1.8 billion years ago",
+  "release": 2,
+  "source_path": "prequel_camera_path_v3.json",
+  "source_anim_frames": [
+   0,
+   131
+  ],
+  "speed": 1.0,
+  "aim_true": null,
+  "frames_dir": "~/globe-render/prequel_frames",
+  "frame_prefix": "prequel_frame_",
+  "fps": 24,
+  "time_range": "1800 Ma to 1800 Ma",
+  "pacing": "shipped path at 1.0x",
+  "anim_frames": 132,
+  "duration_sec": 5.5,
+  "portrait": [
+   1080,
+   1920
+  ]
+ },
+ {
+  "clip": "01b",
+  "title": "One slow turn (drift at 2x)",
+  "release": 2,
+  "source_path": "prequel_camera_path_v3.json",
+  "source_anim_frames": [
+   132,
+   599
+  ],
+  "speed": 2.0,
+  "aim_true": null,
+  "frames_dir": "~/globe-render/prequel_frames",
+  "frame_prefix": "prequel_frame_",
+  "fps": 24,
+  "time_range": "1800 Ma to 1606 Ma",
+  "pacing": "shipped path at 2.0x",
+  "anim_frames": 234,
+  "duration_sec": 9.75,
+  "portrait": [
+   1080,
+   1920
+  ]
+ },
+ {
+  "clip": "02",
+  "title": "The blur is nine Earths",
+  "release": 2,
+  "source_path": "prequel_camera_path_v3.json",
+  "source_anim_frames": [
+   1380,
+   2185
+  ],
+  "speed": 1.0,
+  "aim_true": null,
+  "frames_dir": "~/globe-render/prequel_frames",
+  "frame_prefix": "prequel_frame_",
+  "fps": 24,
+  "time_range": "1335 Ma to 1000 Ma",
+  "pacing": "shipped path at 1.0x",
+  "anim_frames": 806,
+  "duration_sec": 33.58,
+  "portrait": [
+   1080,
+   1920
+  ]
+ },
+ {
+  "clip": "08a",
+  "title": "Today, then four futures (present-day hold)",
+  "release": 3,
+  "source_path": "camera_path_spin_v8.json",
+  "source_anim_frames": [
+   2606,
+   2737
+  ],
+  "speed": 1.0,
+  "aim_true": null,
+  "frames_dir": "~/globe-render/frames",
+  "frame_prefix": "globe_frame_",
+  "fps": 24,
+  "time_range": "0 Ma to 0 Ma",
+  "pacing": "shipped path at 1.0x",
+  "anim_frames": 132,
+  "duration_sec": 5.5,
+  "portrait": [
+   1080,
+   1920
+  ]
+ },
+ {
+  "clip": "08b",
+  "title": "Today, then four futures (superposition)",
+  "release": 3,
+  "source_path": "sequel_camera_path.json",
+  "source_anim_frames": [
+   0,
+   359
+  ],
+  "speed": 1.0,
+  "aim_true": null,
+  "frames_dir": "~/globe-render/sequel_frames",
+  "frame_prefix": "sequel_frame_",
+  "fps": 24,
+  "time_range": "0 Ma to -90 Ma",
+  "pacing": "shipped path at 1.0x",
+  "anim_frames": 360,
+  "duration_sec": 15.0,
+  "portrait": [
+   1080,
+   1920
+  ]
+ },
+ {
+  "clip": "09",
+  "title": "Pangaea Ultima",
+  "release": 3,
+  "source_path": "sequel_camera_path.json",
+  "source_anim_frames": [
+   758,
+   1177
+  ],
+  "speed": 1.0,
+  "aim_true": null,
+  "frames_dir": "~/globe-render/sequel_frames",
+  "frame_prefix": "sequel_frame_",
+  "fps": 24,
+  "time_range": "-200 Ma to -250 Ma",
+  "pacing": "shipped path at 1.0x",
+  "anim_frames": 420,
+  "duration_sec": 17.5,
+  "portrait": [
+   1080,
+   1920
+  ]
+ }
+]

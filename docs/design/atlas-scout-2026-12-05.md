@@ -23,7 +23,7 @@ Unchanged from 12-04 and re-confirmed: live v9.6.3, Leaflet 1.9.4 from cdnjs as 
 | layer | keyframes | span | features | notes |
 |---|---|---|---|---|
 | political (`KEYFRAMES`) | 52 | 500 BCE to 2024 | 2,421 (705 distinct names, ~163,000 vertices) | every feature has a name, colour, description and ring(s); none has a tier |
-| transitions (`ENTITY_TRANSITIONS`) | 51 intervals of 51 | | 686 entity-to-entity mappings | the rest of the ~2,400 appearances cross-fade (roadmap known issue 1) |
+| transitions (`ENTITY_TRANSITIONS`) | 51 intervals of 51 | | 686 entity-to-entity mappings | the rest of the ~2,400 appearances cross-fade (roadmap known issue 1). **Corrected 12-07** (`atlas-unbiased-read-2026-12-07.md` § B): in the live build *every* transition is an opacity cross-fade; `transitionToKeyframe` forces `useCrossFade = true` for all items, so the mappings change bookkeeping, not what is drawn |
 | religion | 29 | 500 BCE to 1453 | 441 | single-ring, dashed outline |
 | trade routes | 30 | 500 BCE to 1453 | 508 | |
 | language | 29 | 500 BCE to 1453 | 887 | |
@@ -70,7 +70,7 @@ Janus's 10-21 note recorded your frame: one model, a dataset mapped over time; t
 | time axis | `time_ma` (millions of years, 1800 to -250) | `year` (CE, negative for BCE, -500 to 2024) |
 | moment record | `{time_ma, label, file, source}`: a pre-rendered image per keyframe | `{year, label, context, features[]}`: vector polygons per keyframe |
 | layers | `layers` map in the future manifest (`future:pun` …) | five arrays, each its own keyframe list |
-| between keyframes | ghost-slide between images | vertex morphing, cross-fade fallback |
+| between keyframes | ghost-slide between images | opacity cross-fade of two stills (the vertex-morph engine is computed and discarded; corrected 12-07) |
 | linkable moment | no | no |
 
 The first real join is not shared code. It is a shared **moment** convention (one time field with a unit, one label, one layer list, one URL hash shape) that both manifests can carry, so that a future "pick a moment, pick a place" surface could read either. The second is that the atlas's 2,500 years are the last frame of the globe's 1.8 billion: a hand-off at 0 Ma from the flat projection to the Leaflet map is a thing the two could do without merging repos. I would not merge the repos or the pages.
