@@ -230,6 +230,20 @@ marker=$(grep -c "scrubber_assets/" "$live_body" 2>/dev/null || true); rm -f "$l
 if [ "$code" != 200 ]; then echo "  live /explore/: $code (NOT OK)"
 elif [ "${marker:-0}" -eq 0 ]; then echo "  live /explore/: 200 but the body has no scrubber_assets/ reference — some other page is answering (NOT OK)"
 else echo "  live /explore/: 200, atlas page ($marker scrubber_assets refs)"; fi
+# /llms.txt (xian's yes via Janus, 2026-12-07 08:42 PT; for-LLMs plan approved 12-05):
+# the served file must be THIS tree's llms.txt byte for byte, not merely a 200 —
+# a 200 for every path is what a soft-404 edge does, so a path that does not
+# exist is read beside it as the control.
+llms_body=$(mktemp "${TMPDIR:-/tmp}/fire_llms.XXXXXX")
+lcode=$(http_code https://globe.dinp.xyz/llms.txt "$llms_body")
+lsum_live=$(shasum -a 256 < "$llms_body" | cut -c1-12); rm -f "$llms_body"
+lsum_tree=$(shasum -a 256 < llms.txt 2>/dev/null | cut -c1-12)
+lctl=$(http_code https://globe.dinp.xyz/llms-control-missing.txt /dev/null)
+if [ "$lctl" = 200 ]; then echo "  live /llms.txt: control path that does not exist answered 200 — the edge soft-404s, this read is blind (NOT OK)"
+elif [ ! -f llms.txt ]; then echo "  live /llms.txt: no llms.txt in the tree — moved or deleted without this check following (NOT OK)"
+elif [ "$lcode" != 200 ]; then echo "  live /llms.txt: $lcode (NOT OK)"
+elif [ "$lsum_live" != "$lsum_tree" ]; then echo "  live /llms.txt: 200 but sha $lsum_live differs from the tree's $lsum_tree — a deploy in flight, or a stale edge (NOT OK)"
+else echo "  live /llms.txt: 200, sha $lsum_live = tree (control: missing path reads $lctl)"; fi
 python3 scripts/wait_pages.py --timeout 5 2>&1 | sed "s/^/  /"; pw=${PIPESTATUS[0]}
 [ "$pw" -ge 2 ] && echo "  pages: did not run (exit $pw) — not a pass"
 # Pages exclusion took effect (11-12): the first plain-file entry of
