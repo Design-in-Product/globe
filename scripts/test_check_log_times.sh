@@ -1,10 +1,33 @@
 #!/usr/bin/env bash
-# Tests for scripts/check_log_times.sh (brief 11-19). Every case is relative to
-# the clock at run time, so the suite passes at any hour. Run: bash scripts/test_check_log_times.sh
+# Tests for scripts/check_log_times.sh (brief 11-19). Run: bash scripts/test_check_log_times.sh
+#
+# Brief 12-08 (Piper Morgan, Arch standing rule): a test that counts by period
+# anchors at a fixed instant away from any boundary, never at an offset from the
+# real clock. Until 2026-12-08 every case here was "two hours ahead/behind now",
+# and measured through a clock shim the suite failed at 23:30 and 23:59:50 PT
+# (37/38: "two hours ahead" rolled into tomorrow, so the file-date branch, not the
+# future-heading branch, refused — and the cripple that disarms the future
+# branch read as "still refuses") while passing at 00:00:20 and 00:30. The clock
+# is now pinned: a `date` shim on PATH answers every reading of "now" — the
+# gate's and this file's — with noon PT on 2026-06-15 (a Monday, mid-June: no
+# midnight, no DST change within hours), and `date -j -f` (parsing a given time)
+# passes through untouched. Every case below is a literal.
 set -uo pipefail
 cd "$(dirname "$0")/.."
 G=scripts/check_log_times.sh
 export TZ=America/Los_Angeles
+SHIMDIR=$(mktemp -d "${TMPDIR:-/tmp}/check_log_times_clock.XXXXXX")
+cat > "$SHIMDIR/date" <<'SHIM'
+#!/bin/bash
+for a in "$@"; do [ "$a" = "-j" ] && exec /bin/date "$@"; done
+adj=(); fmt=()
+for a in "$@"; do case "$a" in -v*) adj+=("$a");; +*) fmt+=("$a");; -u) ;; *) echo "clock shim: unexpected arg $a" >&2; exit 2;; esac; done
+exec /bin/date -j "${adj[@]}" -f '%Y-%m-%d %H:%M:%S' '2026-06-15 12:00:00' "${fmt[@]}"
+SHIM
+chmod +x "$SHIMDIR/date"; export PATH="$SHIMDIR:$PATH"
+# the pin must hold, or nothing below measures anything (exit 2, not a pass)
+[ "$(date '+%F %H:%M')" = "2026-06-15 12:00" ] || { echo "check_log_times tests: clock shim failed to pin (reads $(date '+%F %H:%M')) — exit 2"; rm -rf "$SHIMDIR"; exit 2; }
+[ "$(date -v+2H '+%F %H:%M')" = "2026-06-15 14:00" ] || { echo "check_log_times tests: clock shim ignores -v adjustments — exit 2"; rm -rf "$SHIMDIR"; exit 2; }
 pass=0; fail=0
 MSG_EST='written as an estimate'
 MSG_X='written with an x'
@@ -21,13 +44,12 @@ expect_msg() {  # expect_msg <substring> <date> <name> <<< input : must refuse (
   err=$(bash "$G" "$d" 2>&1 >/dev/null); got=$?
   if [ "$got" = 1 ] && printf '%s' "$err" | grep -qF -- "$want"; then pass=$((pass+1)); else fail=$((fail+1)); echo "FAIL: $name (want refusal with '$want', got exit $got: ${err:0:140})"; fi
 }
-today=$(date +%F); nowhm=$(date +%H:%M)
-yesterday=$(date -v-1d +%F 2>/dev/null || date -d yesterday +%F)
-tomorrow=$(date -v+1d +%F 2>/dev/null || date -d tomorrow +%F)
-# a moment two hours ahead, as (date, HH:MM) — crosses midnight correctly
-ahead=$(date -v+2H '+%F %H:%M' 2>/dev/null || date -d '+2 hours' '+%F %H:%M'); ahead_d=${ahead% *}; ahead_hm=${ahead#* }
-# a moment two hours behind
-behind=$(date -v-2H '+%F %H:%M' 2>/dev/null || date -d '-2 hours' '+%F %H:%M'); behind_d=${behind% *}; behind_hm=${behind#* }
+# fixed instants around the pinned clock (noon PT, 2026-06-15)
+today=2026-06-15; nowhm=12:00
+yesterday=2026-06-14
+tomorrow=2026-06-16
+ahead_d=2026-06-15;  ahead_hm=14:00    # two hours ahead, same day by construction
+behind_d=2026-06-15; behind_hm=10:00   # two hours behind
 
 # --- passes: times read from the clock, in the past or now ---
 expect 0 "$behind_d" "heading two hours ago passes" <<< "## $behind_hm PT — cycle fire
@@ -105,6 +127,10 @@ cripple "heading-estimate branch disarmed" 's/grep -qiE .(~|≈|about|approx)./g
 cripple "future branch disarmed"   's/-gt \$((now + 60))/-gt 9999999999/' "$ahead_d" "## $ahead_hm PT — fire"
 cripple "heading-position branch disarmed" 's/^HAS_T=.*/HAS_T="NEVERMATCHES"/' "$yesterday" '## Session start (05:51)'
 cripple "file-date branch disarmed" 's/"\$d" > "\$today"/"x" > "y"/' "$tomorrow" '## Work log'
-rm -f "$SCRATCH"
+# the boundary that broke the clock-relative suite, now a literal: a heading two
+# hours ahead that lands in tomorrow's file is refused for the file date
+expect_msg "$MSG_FILE" "$tomorrow" "a heading at 01:30 in tomorrow's file refused (the midnight roll-over, pinned)" <<< '## 01:30 PT — fire
+Drain: done.'
+rm -f "$SCRATCH"; rm -rf "$SHIMDIR"
 echo "check_log_times tests: $pass passed, $fail failed"
 [ "$fail" = 0 ]

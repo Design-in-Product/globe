@@ -100,6 +100,26 @@ expect_msg "$MSG_NODRAIN" "a mid-line mention of the token is not the Drain line
 the Drain: convention is enforced by pre-commit.'
 expect 0 "a body line that opens with the token satisfies the gate — bytes, not intent (brief 11-23)" <<< '## 10:22 PT — fire
 Drain: lines are enforced by the hook (a note about the convention, not a drain line).'
+# Brief 12-08 (Klatch unit-589vocab): the vocabulary runs over the whole Drain
+# PARAGRAPH. 85 of 219 corpus Drain lines wrap onto a second physical line; the
+# first-line-only gate refused six real paragraphs whose blocker sat on the
+# continuation and could not see a deferral written there. Shapes copied from
+# logs/2026-10-08 and 2026-10-13.
+expect 0 "wrapped Drain, blocker on the continuation (real 10-13 shape)" <<< '## 16:22 fire
+Drain: health check; mail re-read, nothing new; nothing unblocked beyond
+the running render (blocker: wall clock).'
+expect_msg "$MSG_DEFER" "wrapped Drain, deferral on the continuation without a blocker" <<< '## 16:22 fire
+Drain: health check; mail re-read, nothing new. The v8 ship is
+deferred to the next fire.'
+expect 0 "a deferral in prose after a blank line is not the Drain paragraph" <<< '## 16:22 fire
+Drain: done; nothing deferred.
+
+The ship itself is deferred until the cut is watched — noted for the handoff, not a drain deferral.'
+expect_msg "$MSG_NODRAIN" "a wrapped Drain paragraph closes at the next heading" <<< '## 10:22 fire
+Drain: done; the ship waits on xian
+watching the cut.
+## 16:22 fire
+Sync: fine.'
 # Cripple pass: delete one guard at a time in a scratch copy and prove the
 # cases above go green against the crippled guard — i.e. they were testing THAT
 # guard, not a backstop. If a crippled copy still refuses, the test is not binding.
@@ -115,6 +135,9 @@ cripple "no check_block at end"    '/^check_block$/d'                           
 Sync: fine.'
 cripple "deferral branch disarmed" '/defers work without naming a blocker/,/bad=1/s/bad=1/:/' '## 16:22 fire
 Drain: postponed the ship.'
+cripple "continuation join disarmed (brief 12-08)" '/continuation of a wrapped Drain line/s/dpara="\$dpara \$line"/:/' '## 16:22 fire
+Drain: health check; mail re-read, nothing new. The v8 ship is
+deferred to the next fire.'
 rm -f "$SCRATCH"
 echo "check_drain tests: $pass passed, $fail failed"
 [ "$fail" = 0 ]
