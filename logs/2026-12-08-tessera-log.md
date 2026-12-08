@@ -11,3 +11,9 @@ Sync: ff to fe9a802 (Janus's brief commit). Mail: nothing addressed to Tessera i
 Handoff: header bumped to 2026-12-08; drain-guard rows say 75 cases and whole-paragraph read; log-time row says 39 cases on a pinned clock. The pointer check run before the edit reported the two stale counts (70, 38) as gaps, as it should; pre-commit re-runs it with the new figures.
 
 Drain: both brief rules measured and applied (gate fix, suite fix, tests, handoff); this entry; push, deploy proof and retry-step read follow in this fire. Deferred with blockers: the Release 1 overnight pass (blocker: xian's look at the clip 4 proof stills); clip 2's re-aim (blocker: Release 2's turn); the 10-13 historical Drain line (blocker: fix-forward rule — history is not rewritten).
+
+## 10:42 PST — fire closed
+
+098fd7b pushed and deployed (run 48132393411, retry step `skipped` — first try; census unchanged at 22 fired, 22 recovered). Mail re-checked at 10:37 and 10:41 PT: nothing addressed to Tessera in globe, designinproduct or mediajunkie — two consecutive clean checks. Working tree clean.
+
+Drain: fire closed; this entry. Deferred with blockers: the Release 1 overnight pass (blocker: xian's look at the clip 4 proof stills); clip 2's re-aim (blocker: Release 2's turn).
