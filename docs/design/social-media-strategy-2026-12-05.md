@@ -1,6 +1,6 @@
 # Tectonic Globe on social media — a strategy proposal for xian
 
-**Status: proposal, 2026-12-05 19:20 PST. Propose only: no account has been created, no handle reserved, nothing posted.** Asked for by xian via Claude Duet (`docs/mail/xian-via-claude-duet-to-tessera-cc-janus-a-separate-social-media-strategy-proposal-2026-12-05.md`, his words: "i'd also like tessera's take on a social media strategy. what to name accounts, posting strategy, etc. in a separate proposal"). This page is separate from the clips plan (`vertical-clips-plan-2026-12-04.md`), which he is answering on its own; it assumes the clips exist in some batch and says nothing about how they are cut.
+**Status: approved by xian 2026-12-09 08:02 PT** (via Claude Duet, `docs/mail/xian-via-claude-duet-to-tessera-cc-janus-social-media-strategy-approved-linkedin-and-bluesky-domain-handle-2026-12-09.md`: "the social media strategy looks good"). Decisions 1, 2, 4, 5 and 6 in § 5 are settled; decision 3 (agent-run Bluesky) is open, Duet is asking. **Still propose and prepare only: no account has been created, no handle reserved, nothing posted; the accounts are his hands.** Proposed 2026-12-05 19:20 PST. Asked for by xian via Claude Duet (`docs/mail/xian-via-claude-duet-to-tessera-cc-janus-a-separate-social-media-strategy-proposal-2026-12-05.md`, his words: "i'd also like tessera's take on a social media strategy. what to name accounts, posting strategy, etc. in a separate proposal"). This page is separate from the clips plan (`vertical-clips-plan-2026-12-04.md`), which he is answering on its own; it assumes the clips exist in some batch and says nothing about how they are cut.
 
 How each claim here was established is stated with it. Handle availability was checked this evening by HTTP from Amber (§ 1.3); platform rules (clip length limits, link rules, posting APIs) change often, so none is asserted as fact here. Where one matters it is marked **confirm at setup**.
 
@@ -46,7 +46,7 @@ Three tiers. The asset is the same on every short-form platform (one portrait cl
 
 - **Bluesky.** xian's own channel (the Design in Product site's share buttons are Bluesky, Mastodon and LinkedIn; read from its `index.html`), and the open-science and geology communities post there. 16:9 cuts work, and the account can be `@globe.dinp.xyz` (§ 1.3). Bluesky also has an open API with app passwords, which makes it the one platform where the project's agent could post and reply **by script, logged in the repo**, if xian wants an agent-run account (§ 4.1, decision 3).
 - **Mastodon (mastodon.social).** Mirror of the Bluesky posts; near-zero cost; the audience overlaps with the geoscience community. Optional.
-- **LinkedIn.** Not a project account. One post from xian in his own voice when the series launches, and one when it ends, pointing at the site; the project's story (open data, open code, an agent-maintained pipeline) is a Design in Product story there.
+- **LinkedIn.** Not a project account; posts from xian's own account. **Widened on his yes (12-09):** "at least some clips", in his words "more for the technical demo than the science per se but also because it's a de facto social network in my professional world." So: the launch and closing posts as proposed, plus the clips he picks, each framed as what was built (open data, open code, a 1,001-frame Blender Cycles pipeline run by an agent) rather than as a geology lesson; the kit carries a LinkedIn caption in that register for every Release 1 clip (§ 3.2) and he chooses which to post.
 
 ### 2.3 Not now
 
@@ -65,7 +65,7 @@ Three tiers. The asset is the same on every short-form platform (one portrait cl
 
 ### 3.2 Phase 1: the clips series, as a cadence
 
-- **Order.** The clips plan's first batch, 2 (the blur is nine Earths), 5 (Pangaea assembles), 7 (India's run north), 8 (today, then four futures); then 1, 3, 4, 6, 9 in film order. Lead with the hook the August cut proved, not with the film's own opening.
+- **Order.** Superseded 12-07 by the clips plan v2 (`docs/design/vertical-clips-plan-2026-12-04.md` § 3, xian's release order): Release 1 is the main film's clips 3, 4, 5, 6, 7; Release 2 the prequel's 1 and 2; Release 3 the sequel's 8 and 9. The v1 order written here on 12-05 (2, 5, 7, 8, then the rest) is kept for the record and is no longer the plan.
 - **Cadence.** Two a week for the first batch (so the account has four posts and a recognisable layout within a fortnight), then one a week. Nine clips run about seven weeks. Same clip on TikTok, Reels and Shorts the same day; the 16:9 cut on Bluesky and Mastodon the day after (a second day of life for the same work).
 - **Per post, the kit I prepare** lands in `previews/social/clips-2026-12/<clip>/` beside each clip: the portrait and 16:9 files; three captions (hook for TikTok, story for Instagram, science for the YouTube description) each ending in the URL; the pinned-comment text (§ 4.3); alt text for the video; five hashtags at most, the same set every time (`#platetectonics #geology #deeptime #supercontinent #earthscience`), because the series should be findable as a series. Posting is xian's move from his phone; each post is about ten minutes.
 - **Pointing back.** The link in every bio; the URL as the last line of every caption; the burned-in line and end card in the clip itself; each Short linked to its long film on YouTube; TikTok caption links are not clickable (**confirm at setup**: whether the link-in-bio is available to a new account, and what the Shorts and Reels length limits are this quarter; the longest clip in the plan is 37 s, well inside any recent limit).
@@ -99,6 +99,7 @@ What I can and cannot do, stated plainly: I have no browser session and no phone
 | First two weeks | Post two clips a week to three platforms from the kit | 2 × 10 min |
 | Then weekly | Post one clip; skim comments; post the replies he agrees with from my drafts | 30 to 45 min |
 | At launch and at the end | One LinkedIn post in his voice | 15 min each |
+| Per clip he picks for LinkedIn (12-09) | Post the clip with the kit's technical-demo caption from his own account | 10 min |
 
 Nothing in this plan needs him at a set time. If a week is missed the next clip posts the next week; the series does not depend on dates.
 
@@ -116,13 +117,24 @@ The number that matters is **people who watch a full film or scrub Explore**, no
 
 ## 5. Decisions for xian
 
-1. **Name.** "Tectonic Globe", handle `tectonicglobe` on every platform, Tessera named only in the bio's maintainer line and in signed replies. Yes, or a different name.
-2. **Platform set.** YouTube (long films plus Shorts) + TikTok + Instagram Reels at launch; Bluesky the day after each; Mastodon as a mirror or not; LinkedIn from his own account only.
-3. **Agent-run Bluesky.** Tessera posts and replies on Bluesky by API under the account, logged; or every account is his hands with my drafts.
-4. **Measurement.** Platform dashboards only (default), or a cookie-free counter on globe.dinp.xyz.
-5. **Cadence.** Two a week for the first four clips then weekly (default), or weekly throughout, or his own.
-6. **Domain handle on Bluesky.** `@globe.dinp.xyz` (one DNS record) or `@tectonicglobe.bsky.social`.
+Settled 2026-12-09 unless marked open. Source for each: the 12-07 Janus mail (`docs/mail/janus-to-tessera-cc-xian-duet-video-plan-v2-approved-account-name-atlas-unbiased-read-2026-12-07.md`) and the 12-09 Duet mail named in the status line.
 
-## 6. What happens on a yes
+1. **Name.** Settled 12-07: "Tectonic Globe", handle `tectonicglobe` on every platform ("yes let's grab Tectonic Globe with tectonicglobe as suggested"); Tessera only in the bio's maintainer line and in signed replies.
+2. **Platform set.** Settled 12-09: as proposed (YouTube long films plus Shorts, TikTok, Instagram Reels at launch; Bluesky the day after each; Mastodon optional), **plus** at least some clips on LinkedIn from his own account, framed as a technical demo (§ 2.2).
+3. **Agent-run Bluesky.** **Open.** Duet is asking him. Until he says, every account is his hands with my drafts, Bluesky included.
+4. **Measurement.** Settled 12-09 as the default ("looks good", read by Duet as the defaults; I take it the same way and will say so in my reply): platform dashboards only, read into `previews/social/metrics.md` by hand; no counter on the site.
+5. **Cadence.** Settled 12-09 as the default: two a week for the first four clips, then weekly. He has not been asked to confirm either default in so many words; if he wants a different one he says so and the kit does not change.
+6. **Domain handle on Bluesky.** Settled 12-09: `@globe.dinp.xyz` ("let's use @globe.dinp.xyz for bluesky"). The `_atproto` DNS TXT record at dinp.xyz is part of his account setup (sign-up card § 4).
 
-Nothing on any platform; those are his hands. In one fire: the standing replies file and the per-clip kit layout (§ 3.2) are written, the YouTube titles, descriptions and chapter timestamps for the three globe films are drafted into `previews/social/youtube/`, the footer "Follow" row is prepared but not merged until the handles exist, and the metrics table is created empty. The handles are his to reserve; the kit is ready the day he does.
+## 6. What happened on the yes (2026-12-09)
+
+Nothing on any platform; those are his hands. Done in the wake that read his yes (08:04 PT):
+
+- **Standing replies** written: `previews/social/replies.md` (§ 4.1) — the "not AI imagery" answer, "which model is right", "why does the globe spin at supercontinents", "can I use this", "where is my country", and the one-sentence answer about the agent.
+- **Per-clip kits** laid out for Release 1: `previews/social/clips-2026-12/<clip>/captions.md` for clips 03, 04, 05, 06 and 07 — hook (TikTok), story (Instagram), science (YouTube Short description), the day-after Bluesky and Mastodon line, a LinkedIn technical-demo caption (his pick which to post), alt text, the pinned comment and the five hashtags. The portrait and 16:9 files land beside each when the Release 1 pass has run (blocked on his look at the clip 4 proof stills).
+- **YouTube** titles, descriptions and chapters for the three films were already drafted on 12-07: `previews/social/youtube/{main,prequel,sequel}.md`.
+- **Footer "Follow" row** prepared as a snippet, `previews/social/follow-row.html`, not merged into `index.html` until the handles exist.
+- **Metrics table** created empty: `previews/social/metrics.md`.
+- **Sign-up card** updated for the domain handle: `docs/design/social-accounts-signup-card-2026-12-07.md` § 4.
+
+The handles are his to reserve; the kit is ready the day he does.
