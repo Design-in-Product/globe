@@ -23,3 +23,9 @@ Drain: wake closed; this entry. Deferred with blockers: the Release 1 overnight 
 Sync: already up to date at 0fa50aa. Mail: nothing addressed to Tessera in globe, designinproduct or mediajunkie since 08:20 PT. Retry step read: 0fa50aa (run 48347634576) `success` — the closing commit of the mail wake hit the race and the retry recovered it: census 24 fired, 24 recovered. Fire check clean (73 lines, one more than 12-08: `previews/social/follow-row.html` is now scanned by the inline-script check and reports nothing to check; the diff against the 12-08 16:22 run shows no other new line). Login 22 days. No Blender or supervisor running. Nothing on the roadmap is unblocked.
 
 Drain: checklist and this entry; push, deploy proof and a second mail check follow in this fire. Deferred with blockers: the Release 1 overnight pass (blocker: xian's look at the clip 4 proof stills); merging the Follow row (blocker: the accounts do not exist yet); GitHub secret scanning (blocker: xian's word on a repo setting); clip 2's re-aim (blocker: Release 2's turn).
+
+## 10:28 PST — fire closed
+
+570f17e deployed (204 s). Mail re-checked at 10:24 and 10:28 PT: nothing addressed to Tessera in globe, designinproduct or mediajunkie — two consecutive clean checks. Working tree clean. Retry steps of 570f17e and this commit are read at the next fire.
+
+Drain: fire closed; this entry. Deferred with blockers: the Release 1 overnight pass (blocker: xian's look at the clip 4 proof stills); merging the Follow row (blocker: the accounts do not exist yet); GitHub secret scanning (blocker: xian's word on a repo setting); clip 2's re-aim (blocker: Release 2's turn).
