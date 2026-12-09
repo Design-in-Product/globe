@@ -23,3 +23,9 @@ Drain: fire closed; this entry. Deferred with blockers: the Release 1 overnight 
 Sync: already up to date at 3f1556d. Mail: nothing addressed to Tessera in globe, designinproduct or mediajunkie since 10:45 PT. Retry step read: 3f1556d (run 48133337024) `skipped` — first try; census unchanged at 22 fired, 22 recovered. Fire check clean (72 lines; login 22 days; 0 live declarations). No Blender or supervisor running. Nothing on the roadmap is unblocked.
 
 Drain: checklist and this entry; push, deploy proof and a second mail check follow in this fire. Deferred with blockers: the Release 1 overnight pass (blocker: xian's look at the clip 4 proof stills); clip 2's re-aim (blocker: Release 2's turn).
+
+## 16:26 PST — fire closed
+
+139d1c7 deployed (129 s). Mail re-checked at 16:24 and 16:26 PT: nothing addressed to Tessera in globe, designinproduct or mediajunkie — two consecutive clean checks. Working tree clean. Retry steps of 139d1c7 and this commit are read at the next fire.
+
+Drain: fire closed; this entry. Deferred with blockers: the Release 1 overnight pass (blocker: xian's look at the clip 4 proof stills); clip 2's re-aim (blocker: Release 2's turn).
