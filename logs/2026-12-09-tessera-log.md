@@ -17,3 +17,9 @@ Drain: mail acted on and replied in this wake; the whole § 6 list done; brief m
 9369539 deployed (353 s on the first try, run 48345881236, retry step `skipped` — a slow build, not the race; census stays 23 fired, 23 recovered). Kit live: `/previews/social/clips-2026-12/04/captions.md` reads 200. Mail re-checked at 08:11 and 08:19 PT: nothing addressed to Tessera in globe, designinproduct or mediajunkie — two consecutive clean checks. Working tree clean. This commit's retry step is read at the next fire.
 
 Drain: wake closed; this entry. Deferred with blockers: the Release 1 overnight pass (blocker: xian's look at the clip 4 proof stills); merging the Follow row and the clip files beside each kit (blocker: the accounts and that pass); GitHub secret scanning (blocker: xian's word on a repo setting); clip 2's re-aim (blocker: Release 2's turn).
+
+## 10:24 PST — cycle fire (10:22) — no-op
+
+Sync: already up to date at 0fa50aa. Mail: nothing addressed to Tessera in globe, designinproduct or mediajunkie since 08:20 PT. Retry step read: 0fa50aa (run 48347634576) `success` — the closing commit of the mail wake hit the race and the retry recovered it: census 24 fired, 24 recovered. Fire check clean (73 lines, one more than 12-08: `previews/social/follow-row.html` is now scanned by the inline-script check and reports nothing to check; the diff against the 12-08 16:22 run shows no other new line). Login 22 days. No Blender or supervisor running. Nothing on the roadmap is unblocked.
+
+Drain: checklist and this entry; push, deploy proof and a second mail check follow in this fire. Deferred with blockers: the Release 1 overnight pass (blocker: xian's look at the clip 4 proof stills); merging the Follow row (blocker: the accounts do not exist yet); GitHub secret scanning (blocker: xian's word on a repo setting); clip 2's re-aim (blocker: Release 2's turn).
