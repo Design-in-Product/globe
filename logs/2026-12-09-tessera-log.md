@@ -73,3 +73,9 @@ xian, chatting directly (not via Duet): he is getting ready to set up the social
 xian has the avatar and asked which will work best ("I am open"); he continues with the sign-ups next. Recommended the present-day Earth: an avatar is read at feed size, where a familiar shape is the whole signal. Cut it from the shipped main film's frame 2700 (the present-day hold; frame = anim_frame, measured earlier today), same 1080 crop and 1024 resize: `previews/social/avatar-today-1024.png` (South America, Africa, the Mid-Atlantic Ridge; 603 KB; looked at it). Both files are in `previews/social/`; his choice.
 
 **Drain:** both avatars committed and deploying; no new unblocked work (Release 1 pass still running: clip 04 203/281; earlier deferrals and blockers unchanged).
+
+## 17:51 PT — direct chat, continued: YouTube channel exists; avatar chosen (present-day); he is on to TikTok
+
+xian created the YouTube channel (screenshots: `Tectonic Globe`, `@tectonicglobe`, bio and link showing, present-day avatar after he updated it). He said the bare `youtube.com/tectonicglobe` does not render and the canonical does; verified from here: `https://www.youtube.com/@tectonicglobe` 200, `https://www.youtube.com/channel/UCHLgMCQjVzzbnHldT_ck-Vg` 200, the bare path 404 (not a YouTube URL form; the `@` handle is). Card § 1 carries a "Done 12-09" line with both URLs and the have-ready line now names the chosen avatar; the Follow-row snippet marks the YouTube link verified. He is on to TikTok; Pard has a question for him too.
+
+**Drain:** recorded and pushed; the Follow row stays unmerged (blocker: the other accounts are being opened right now; merge when his sitting ends, with every link verified). Release 1 pass: clip 04 267/281, no crash. Other deferrals unchanged.

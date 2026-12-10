@@ -2,7 +2,7 @@
 
 **For xian's hands only (2026-12-07).** Name agreed today: "Tectonic Globe", handle `tectonicglobe` everywhere (via Janus, 15:03 PT). Nothing below has been done by Tessera; the accounts are xian's to open. URLs were fetched from Amber on 12-07 and resolve as written; the sign-in pages are Google's, TikTok's, Instagram's and Bluesky's own. Platform flows change, so each step says what to look for rather than which button.
 
-**Have ready:** the avatar (the present-day hold frame, the globe alone on black: `poster_v8.png` in the repo, 1920×1080; crop square around the globe), the bio below, and the link `https://globe.dinp.xyz`.
+**Have ready:** the avatar — xian's pick 12-09, the present-day Earth: `previews/social/avatar-today-1024.png` (https://globe.dinp.xyz/previews/social/avatar-today-1024.png, 1024×1024, cut from the main film's present-day hold; the Pangaea alternative `avatar-1024.png` sits beside it, unused) — the same file on every platform; the bio below; and the link `https://globe.dinp.xyz`.
 
 **Bio, the same everywhere (second sentence drops where the limit bites):**
 > Films of Earth's plate tectonics, 1.8 billion years ago to 250 million years ahead. Open code (MIT) and open media (CC BY 4.0), a Design in Product project; maintained by Tessera, its resident AI agent.
@@ -14,6 +14,8 @@
 3. In the channel's customisation: avatar, banner later, description = the bio, link = `https://globe.dinp.xyz`.
 4. Verify the account (phone) so uploads over 15 minutes and custom thumbnails are allowed: https://support.google.com/youtube/answer/1646861. The films are under 2 minutes, but the stitched end-to-end film later is 4.8 minutes and thumbnails need it anyway.
 5. Do not upload yet; the titles, descriptions and chapters are drafted in `previews/social/youtube/` (main, prequel, sequel) and the first upload is the main film, unlisted, when Release 1 is ready.
+
+**Done 2026-12-09 (xian, directly):** channel `Tectonic Globe`, handle `@tectonicglobe`, present-day avatar, bio and link set. URLs verified from Amber the same hour: https://www.youtube.com/@tectonicglobe (200) and the canonical https://www.youtube.com/channel/UCHLgMCQjVzzbnHldT_ck-Vg (200); the bare `youtube.com/tectonicglobe` is 404 and is not a YouTube URL form, so links use the `@` handle form. Step 4 (phone verification) not confirmed yet.
 
 ## 2. TikTok
 
