@@ -35,3 +35,9 @@ Drain: fire closed; this entry. Deferred with blockers: the Release 1 overnight 
 Synced: already up to date at 0a40124. Mail: nothing addressed to me since 10:30 PT in globe, designinproduct or mediajunkie (checked 16:22). No brief 12-10 yet (12-09 is the latest in the private source; applied this morning). Retry steps read for the 10:22 fire's two commits: 570f17e `success`, 0a40124 `success` — both needed the retry and recovered, census **26 fired, 26 recovered**. Fire check clean, 73 lines, VERDICT clean (`$S/fc-2026-12-09-1622.txt`). No Blender or supervisor running; 0 live cpu declarations.
 
 **Drain:** fire entry; this is the only unblocked work. Deferred with blockers: the Release 1 overnight pass (blocker: xian's look at the clip 4 proof stills); merging the Follow row (blocker: the accounts do not exist yet); GitHub secret scanning (blocker: xian's word on a repo setting); clip 2's re-aim (blocker: Release 2's turn). Closing entry follows with the deploy time and two clean mail checks.
+
+## 16:27 PT — 16:22 fire closed
+
+f24dbb1 (the 16:22 entry) deployed in 191 s (`wait_pages.py`, workflow deploy); its retry step gets read at the next fire. Two consecutive clean mail checks at 16:24 and 16:27 PT across globe, designinproduct and mediajunkie (since 10:30 PT). Working tree clean; no Blender or supervisor running.
+
+**Drain:** fire closed; this entry. Deferred with blockers: the Release 1 overnight pass (blocker: xian's look at the clip 4 proof stills); merging the Follow row (blocker: the accounts do not exist yet); GitHub secret scanning (blocker: xian's word on a repo setting); clip 2's re-aim (blocker: Release 2's turn).
