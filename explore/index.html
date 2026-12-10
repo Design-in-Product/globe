@@ -63,7 +63,7 @@
     <input id="slider" type="range" min="0" max="2050" value="1800" step="1" aria-label="Time: 1800 Ma in the past to 250 Myr in the future">
     <div id="ticks"></div>
   </div>
-  <div id="hint">Drag to spin &middot; scroll to zoom &middot; &larr; &rarr; step 10&nbsp;Myr &middot; shift&#8202;+&#8202;&larr;&rarr; jump era to era &middot; home = 1800&nbsp;Ma, end = the far future</div>
+  <div id="hint">Drag to spin &middot; scroll to zoom &middot; &larr; &rarr; step 10&nbsp;Myr &middot; shift&#8202;+&#8202;&larr;&rarr; jump era to era &middot; home = 1800&nbsp;Ma, end = the far future &middot; the address bar follows you: copy it to share a moment</div>
 </div>
 
 <script type="importmap">
@@ -241,6 +241,26 @@ function setTime(t) {
   t = Math.max(layerMin(layer), Math.min(MAX_T, t));
   slider.value = String(MAX_T - t);
   applyTime(t);
+  writeHash(t);
+}
+
+// ---- linkable moment (xian, 2026-12-10: "yes to linkable moments. Globe should get them too") ----
+// One hash shape for both pages, so a moment on either is one URL: a time with
+// its unit, and the layer. Here #t=900Ma (past) or #t=+90Myr (future), and
+// &layer=future:pun. The atlas will write #t=1071CE / #t=500BCE and
+// &layers=religion,trade. replaceState, so the address bar follows the slider
+// without flooding the back button; a hash edited by hand still applies.
+function readHash() {
+  const p = new URLSearchParams(location.hash.replace(/^#/, ""));
+  const out = { t: null, layer: null };
+  const m = /^([+-]?\d+(?:\.\d+)?)\s*(Ma|Myr)$/i.exec((p.get("t") || "").trim());   // "+" arrives as a space
+  if (m) { const v = Number(m[1]); out.t = m[2].toLowerCase() === "myr" ? -Math.abs(v) : v; }
+  if (p.get("layer")) out.layer = p.get("layer");
+  return out;
+}
+function writeHash(t) {
+  const ts = t >= 0 ? `${Math.round(t)}Ma` : `+${Math.round(-t)}Myr`;
+  history.replaceState(null, "", `#t=${ts}&layer=${layer}`);
 }
 function neighbourEra(t, dir) {         // dir -1 = older, +1 = newer
   const times = active().map(k => k.time_ma);          // descending
@@ -263,8 +283,16 @@ addEventListener("keydown", (e) => {
   setTime(next);
 });
 
+const h0 = readHash();
+if (h0.layer && LAYER_NAMES[h0.layer]) layer = h0.layer;
 buildPicker();
 setLayer(layer);
+if (h0.t !== null) setTime(h0.t);
+addEventListener("hashchange", () => {
+  const h = readHash();
+  if (h.layer && LAYER_NAMES[h.layer] && h.layer !== layer) setLayer(h.layer);
+  if (h.t !== null && Math.round(h.t) !== Math.round(sliderTime())) setTime(h.t);
+});
 
 addEventListener("resize", () => {
   camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
