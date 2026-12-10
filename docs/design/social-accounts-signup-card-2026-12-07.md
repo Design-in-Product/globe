@@ -23,7 +23,7 @@
 2. Profile: name `Tectonic Globe`, username `tectonicglobe` (could not be checked signed out; if taken, `tectonic.globe`). Bio as above, trimmed to the limit. Link field: `https://globe.dinp.xyz` (**confirm at setup** whether a new account may set a website link).
 3. Nothing posted until the first Release 1 clip and its kit exist.
 
-**Under way 2026-12-09 (xian, directly, after YouTube).** Record the username and profile URL here when it exists.
+**Done 2026-12-10 (xian, directly):** https://www.tiktok.com/@tectonicglobe — answered 200 from Amber the same morning.
 
 ## 3. Instagram
 
@@ -31,11 +31,15 @@
 2. Username `tectonicglobe` (unchecked signed out; fallback `tectonic.globe`), name `Tectonic Globe`, bio as above, link `https://globe.dinp.xyz`. Switch to a **creator/professional account** in settings if offered (it adds insights and the link field).
 3. If Threads is wanted later it hangs off this account; nothing to do now.
 
+**Done 2026-12-10 (xian, directly):** https://www.instagram.com/tectonicglobe/ — answered 200 from Amber the same morning.
+
 ## 4. Bluesky
 
 1. https://bsky.app — "Create account", hosted on bsky.social.
 2. Handle: **the domain handle `globe.dinp.xyz`** (your choice, 12-09: "let's use @globe.dinp.xyz for bluesky"). Sign up with any temporary `*.bsky.social` handle, then in Settings → Account → Handle choose "I have my own domain", enter `globe.dinp.xyz`, and add the DNS TXT record it shows (`_atproto.globe.dinp.xyz` with the `did=…` value) at the dinp.xyz DNS; Bluesky verifies it in a minute or so. The handle and the site link then read the same. (`tectonicglobe.bsky.social` was free on 12-05 and is the fallback only.)
 3. Display name `Tectonic Globe`, bio as above, avatar. Decision 3 settled 12-09: this account is shared — you open the threads, Tessera answers comments (signed `— Tessera`, each reply approved by you first; queue in `previews/social/bluesky-queue.md`). For that, create an **app password** in Settings → Privacy and Security → App Passwords and hand it over in the private place; never the account password. Until it is handed over, nothing is posted by Tessera.
+
+**Done 2026-12-10 (xian, directly):** https://bsky.app/profile/globe.dinp.xyz — the handle resolves to the account's DID on the public API. Not by the DNS record in step 2: `dinp.xyz` is delegated to Cloudflare, so Hover's panel is not live for it (his Hover form also spun without saving). Verified instead by Bluesky's "No DNS Panel" route: Tessera published `.well-known/atproto-did` (the bare DID) in this repo, served at https://globe.dinp.xyz/.well-known/atproto-did, and he clicked "Verify Text File". The app password (step 3) is still to hand over.
 
 ## 4b. LinkedIn (no account to create)
 
@@ -45,6 +49,8 @@ Nothing to set up: the clips you pick for LinkedIn go out from your own account 
 
 `mastodon.social/@tectonicglobe` is free (checked 12-07); sign up at https://mastodon.social if you want the mirror. Low priority.
 
+**Done 2026-12-10 (xian, directly):** https://mastodon.social/@tectonicglobe — answered 200 and webfinger resolves `tectonicglobe@mastodon.social`. The day-after 16:9 post goes there beside Bluesky, as the kits' posting notes already say.
+
 ## After the accounts exist
 
-Mail Janus or Duet the handles as created; Tessera then adds the "Follow" row to the site footer, puts the handle on the clips' end card, and starts the YouTube drafts' final pass with the real channel URL. Total time, measured against nothing yet: about an hour for all four.
+**Status 2026-12-10:** all five exist (xian reported them in chat); the Follow row is in the site footer (`index.html`, five links); the end-card handle line and the YouTube drafts' final pass are the next items (handoff). Was: Mail Janus or Duet the handles as created; Tessera then adds the "Follow" row to the site footer, puts the handle on the clips' end card, and starts the YouTube drafts' final pass with the real channel URL. Total time, measured against nothing yet: about an hour for all four.
