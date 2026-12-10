@@ -115,3 +115,9 @@ e7efa0a (the palette fix) deployed in 140s. Reply to Pard delivered to mediajunk
 Clip 04's 281 frames completed in the relaunched pass (watcher). The same five frames as 12-07 (anim 0, 70, 140, 210, 280) stamped again with `assemble_clip.py stills` from copies in the scratchpad and written over the five JPEGs in `previews/social/clips-2026-12/proof-clip04/` (same names, 161–175 KB each). Looked at `clip_frame_0140_481Ma.jpg`: navy ocean, brass land, pink subduction teeth, the shipped films' palette; layout unchanged (clock and era label in the top band, pointer line in the bottom band). Render: clip 05 5/554 at 20:20, no crash.
 
 **Drain:** stills re-cut, committed, deploying; nothing else unblocked (Release 1 files when the pass completes, ~22:15; the rest as before).
+
+## 21:14 PT — pass check at the watcher's timeout: clip 05 at 449/554, pace 7.2 s/frame, declaration extended to 00:14
+
+The release watcher armed at 17:13 timed out at 4 h without an end state (the relaunch reset the clock, not a failure). Pass alive: driver, supervisor and Blender, 0 crashes; clip 05 at 449/554 at 21:14, 54 min for 449 frames = 7.2 s/frame tonight, slower than the 6.4 measured at 17:00. 754 frames left → about 22:45, plus assembly, which would cross the 16:59 row's 22:59. Synced, then `declare_render.sh 3 …` on its own line (exit 0 read directly, the 16:59 lesson): row to 2026-12-10T00:14 on origin/main, commit 1612d75. Watcher re-armed for 3 h.
+
+**Drain:** declaration extended, watcher re-armed; nothing else unblocked (Release 1 files when the pass completes; the rest as before).
