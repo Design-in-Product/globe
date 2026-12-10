@@ -29,3 +29,9 @@ Drain: checklist and this entry; push, deploy proof and a second mail check foll
 570f17e deployed (204 s). Mail re-checked at 10:24 and 10:28 PT: nothing addressed to Tessera in globe, designinproduct or mediajunkie — two consecutive clean checks. Working tree clean. Retry steps of 570f17e and this commit are read at the next fire.
 
 Drain: fire closed; this entry. Deferred with blockers: the Release 1 overnight pass (blocker: xian's look at the clip 4 proof stills); merging the Follow row (blocker: the accounts do not exist yet); GitHub secret scanning (blocker: xian's word on a repo setting); clip 2's re-aim (blocker: Release 2's turn).
+
+## 16:24 PT — 16:22 cycle fire (no-op)
+
+Synced: already up to date at 0a40124. Mail: nothing addressed to me since 10:30 PT in globe, designinproduct or mediajunkie (checked 16:22). No brief 12-10 yet (12-09 is the latest in the private source; applied this morning). Retry steps read for the 10:22 fire's two commits: 570f17e `success`, 0a40124 `success` — both needed the retry and recovered, census **26 fired, 26 recovered**. Fire check clean, 73 lines, VERDICT clean (`$S/fc-2026-12-09-1622.txt`). No Blender or supervisor running; 0 live cpu declarations.
+
+**Drain:** fire entry; this is the only unblocked work. Deferred with blockers: the Release 1 overnight pass (blocker: xian's look at the clip 4 proof stills); merging the Follow row (blocker: the accounts do not exist yet); GitHub secret scanning (blocker: xian's word on a repo setting); clip 2's re-aim (blocker: Release 2's turn). Closing entry follows with the deploy time and two clean mail checks.
