@@ -67,3 +67,9 @@ fee9362 deployed in 120 s (`wait_pages.py`); retry steps: 05bcda7 `skipped`, fee
 xian, chatting directly (not via Duet): he is getting ready to set up the social accounts and asked where `poster_v8.png` is (repo root, live at https://globe.dinp.xyz/poster_v8.png, 1920×1080). Made the square avatar the card asks for: `previews/social/avatar-1024.png`, the poster cropped 1080×1080 around the globe (centre of the frame, 60 px breathing room) and resized to 1024, no stamps in it, 916 KB; looked at it. He also said, in his words: "the approval queue plan for bluesky looks good." — decision 3's mechanism (`previews/social/bluesky-queue.md`) is approved as written. Render at 17:29: clip 04 110/281.
 
 **Drain:** avatar made and committed; queue approval recorded; nothing else unblocked beyond the earlier deferrals (Release 1 files when the pass completes near 19:50 PT; Follow row and app password when the accounts exist; clip 2 and Releases 2–3 behind Release 1).
+
+## 17:43 PT — direct chat, continued: a present-day avatar beside the Pangaea one; xian continues with the sign-ups
+
+xian has the avatar and asked which will work best ("I am open"); he continues with the sign-ups next. Recommended the present-day Earth: an avatar is read at feed size, where a familiar shape is the whole signal. Cut it from the shipped main film's frame 2700 (the present-day hold; frame = anim_frame, measured earlier today), same 1080 crop and 1024 resize: `previews/social/avatar-today-1024.png` (South America, Africa, the Mid-Atlantic Ridge; 603 KB; looked at it). Both files are in `previews/social/`; his choice.
+
+**Drain:** both avatars committed and deploying; no new unblocked work (Release 1 pass still running: clip 04 203/281; earlier deferrals and blockers unchanged).
