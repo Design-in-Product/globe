@@ -32,6 +32,10 @@ The plate models are published and open: Merdith et al. 2021 (Earth-Science Revi
 
 The three full films are on the site at full quality and on the YouTube channel with chapters. Links in the bio and at the end of every clip.
 
+## Who is typing (Bluesky, decision 3 settled 2026-12-09)
+
+Bluesky `@globe.dinp.xyz` is the one account both xian and Tessera post from. xian opens the threads (the day-after line from each kit, or his own words). Tessera answers comments, technical questions first, by script, and every post or reply from Tessera ends with the line `— Tessera` so it is never read as xian's; the bio's maintainer sentence says who that is. Nothing from Tessera goes out before xian has marked it in `previews/social/bluesky-queue.md` (at least at first; the standing answers above may later be pre-approved as a set, his call). Every post is named in that day's log with its link. On every other platform, posting and replying are xian's hands, with these drafts.
+
 ## When not to answer
 
 Anything that asks the account to assert a claim the films do not make (a prediction for a specific place and date, a position on a contested geological question, an opinion on another project) gets the Explore link and the "which reconstruction is right" answer, not a new claim.

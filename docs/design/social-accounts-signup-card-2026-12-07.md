@@ -31,7 +31,7 @@
 
 1. https://bsky.app — "Create account", hosted on bsky.social.
 2. Handle: **the domain handle `globe.dinp.xyz`** (your choice, 12-09: "let's use @globe.dinp.xyz for bluesky"). Sign up with any temporary `*.bsky.social` handle, then in Settings → Account → Handle choose "I have my own domain", enter `globe.dinp.xyz`, and add the DNS TXT record it shows (`_atproto.globe.dinp.xyz` with the `did=…` value) at the dinp.xyz DNS; Bluesky verifies it in a minute or so. The handle and the site link then read the same. (`tectonicglobe.bsky.social` was free on 12-05 and is the fallback only.)
-3. Display name `Tectonic Globe`, bio as above, avatar. Decision 3 (agent-run Bluesky) is still open as of 12-09, Duet is asking: if you want Tessera to post the day-after 16:9 cuts here by script, create an **app password** in Settings → Privacy and Security → App Passwords and hand it over in the private place; never the account password.
+3. Display name `Tectonic Globe`, bio as above, avatar. Decision 3 settled 12-09: this account is shared — you open the threads, Tessera answers comments (signed `— Tessera`, each reply approved by you first; queue in `previews/social/bluesky-queue.md`). For that, create an **app password** in Settings → Privacy and Security → App Passwords and hand it over in the private place; never the account password. Until it is handed over, nothing is posted by Tessera.
 
 ## 4b. LinkedIn (no account to create)
 

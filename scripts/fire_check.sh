@@ -391,6 +391,14 @@ pl=$(printf 'planted\t2000-01-01T00:00\n' | awk -F"\t" -v now="$(TZ=America/Los_
 [ "${pl:-0}" = 1 ] && pctl="control: planted expired row counted, 1" || pctl="control: planted expired row counted ${pl:-0}, expected 1 — the reader is blind (NOT OK)"
 echo "  live cpu declarations: $live   expired rows still in file: $expired$( [ "$expired" -gt 0 ] && echo "  <-- remove (Pard 10-28: noise that hides a real stale case)")   ($pctl)"
 fi
+# Repo secret scanning + push protection (brief 12-09; xian "Enable both" 12-09
+# 16:52 PT, flipped 17:00 PT and read back from the settings API). A setting is
+# only as on as its last read: read both statuses each fire, name an unreadable
+# API as UNMEASURABLE (brief 12-03: outage must not read as "disabled" or "ok").
+sec=$(perl -e 'alarm 25; exec @ARGV' gh api repos/Design-in-Product/globe --jq '.security_and_analysis | "\(.secret_scanning.status) \(.secret_scanning_push_protection.status)"' 2>/dev/null || true)
+if [ -z "$sec" ]; then echo "  secret scanning: settings API unreadable — UNMEASURABLE (NOT OK)"
+elif [ "$sec" = "enabled enabled" ]; then echo "  secret scanning: enabled   push protection: enabled   (read from the settings API)"
+else echo "  secret scanning / push protection read '$sec', expected 'enabled enabled' — turned off since 12-09 (NOT OK)"; fi
 # Disk (brief 10-28, Piper Morgan CIO re-run: a duty kept as a log habit lapses
 # within days). On 10-21 I wrote "will log when df actually moves" after local
 # Time Machine snapshots pinned the 14 GB the frame-set delete freed; df moved
