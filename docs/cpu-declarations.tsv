@@ -6,3 +6,4 @@
 # expired row is itself reported by name. "If you cannot name when it ends, it
 # does not belong here." Write a row at LAUNCH TIME with scripts/declare_render.sh —
 # never ahead of a pass that has not started. No live row = nothing is running.
+Blender	2026-12-09T22:59	tessera	Release 1 vertical clips (plan v2 § 7): clips 03-07 + 07b, 1604 portrait Cycles frames at ~7 s/frame measured 12-07 (~3.2 h), supervised, then assembly; xian OK'd the clip 4 proof stills 16:49 PT
