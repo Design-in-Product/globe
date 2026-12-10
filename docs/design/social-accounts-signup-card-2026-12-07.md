@@ -11,7 +11,7 @@
 
 1. Signed in to the Google account you want to own the channel, open https://www.youtube.com/create_channel (it asks you to sign in, then offers "Create a channel"). Choose a **brand channel** if it offers the choice, so the channel is not your personal name.
 2. Name: `Tectonic Globe`. Handle: `tectonicglobe` (free as checked 12-05 and 12-07; the handle page is https://www.youtube.com/handle, and Google's help on handles is https://support.google.com/youtube/answer/11585688).
-3. In the channel's customisation: avatar, banner later, description = the bio, link = `https://globe.dinp.xyz`.
+3. In the channel's customisation: avatar, banner (`previews/social/banner-youtube-2560x1440.png`, https://globe.dinp.xyz/previews/social/banner-youtube-2560x1440.png — the three films' globes on the films' background, inside YouTube's 1546×423 safe area so every device shows all three), description = the bio, link = `https://globe.dinp.xyz`.
 4. Verify the account (phone) so uploads over 15 minutes and custom thumbnails are allowed: https://support.google.com/youtube/answer/1646861. The films are under 2 minutes, but the stitched end-to-end film later is 4.8 minutes and thumbnails need it anyway.
 5. Do not upload yet; the titles, descriptions and chapters are drafted in `previews/social/youtube/` (main, prequel, sequel) and the first upload is the main film, unlisted, when Release 1 is ready.
 
@@ -22,6 +22,8 @@
 1. https://www.tiktok.com/signup — sign up with the email or Google account you want to own it.
 2. Profile: name `Tectonic Globe`, username `tectonicglobe` (could not be checked signed out; if taken, `tectonic.globe`). Bio as above, trimmed to the limit. Link field: `https://globe.dinp.xyz` (**confirm at setup** whether a new account may set a website link).
 3. Nothing posted until the first Release 1 clip and its kit exist.
+
+**Under way 2026-12-09 (xian, directly, after YouTube).** Record the username and profile URL here when it exists.
 
 ## 3. Instagram
 
