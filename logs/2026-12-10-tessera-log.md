@@ -89,3 +89,9 @@ Same shape in my own morning's code: the atlas `scripts/fire_check.sh` keeps a p
 Measured after his console: 0 `clip_assembly_*` folders in $TMPDIR; the three scratch folders (stage-085200, atlas-stage-1796923995, atlas-fc) gone; disk 45 GB free (Pard measured 43 GB this morning). Pard's memo is now closed on every side: script fixed (e38c391, deployed 129 s), atlas fire check leak fixed (b1f7e03), the delete done by xian's hand. xian is checking in with Janus, then returns to the social-posting work and the atlas conversation.
 
 Drain: clean. Nothing deferred (blocker: none).
+
+## 13:49 PT — mail wake: Pard, old globe renders removed (c9db362)
+
+Pard reports the 12-09 cleanup list is gone from `~/globe-render` (22 GB now; the kept set intact; $TMPDIR 1.9 GB) and asks nothing. Measured here before closing: `~/globe-render` 22G; palette_cobalt-brass 13G with 6,851 render frames under it (render_main, render_prequel_v3, prequel_frames_ramp); clips 6.2G with all twelve release segments at their known frame counts (01 132, 01b 234, 02 806, 03 120, 04 281, 05 554, 06 332, 07 235, 07b 82, 08a 132, 08b 360, 09 420); the ten portrait kit files in the repo. Nothing the clips still need was touched. No reply owed (his memo says so); logged only.
+
+Drain: clean after two mail checks. Nothing deferred (blocker: none).
