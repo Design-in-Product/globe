@@ -22,7 +22,7 @@ Env: POINTER (default 'globe.dinp.xyz · three films · 1.8 billion years'),
        and padded with silence to the clip's length. Nothing is re-rendered.
 Fonts: Helvetica from the system, like assemble_globe.py.
 """
-import json, os, subprocess, sys, tempfile
+import json, os, shutil, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont
 
 FPS = 24
@@ -96,9 +96,20 @@ def audio_seconds(path):
 
 
 def film(out_mp4, segments):
+    # Pard, 2026-12-10: twelve assemblies had left their frame folders in $TMPDIR,
+    # 7.7 GB, because nothing removed them. The folder lives exactly as long as
+    # the assembly, failed runs included.
+    tmp = tempfile.mkdtemp(prefix="clip_assembly_")
+    try:
+        _film(out_mp4, segments, tmp)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def _film(out_mp4, segments, tmp):
     audio = os.environ.get("AUDIO") or None
     hold_sec = float(os.environ.get("HOLD_SEC", "0"))
-    tmp = tempfile.mkdtemp(prefix="clip_assembly_"); k = 0; last = None
+    k = 0; last = None
     for seg in segments:
         parts = seg.split(":")
         render_dir, camera_path = parts[0], parts[1]
