@@ -8,10 +8,18 @@ stamp; here they are the title); the BOTTOM band carries the one-line pointer
 for the whole clip; a 3 s end card closes every clip.
 
   stills  RENDER_DIR CAMERA_PATH OUT_DIR     stamp every rendered frame to JPEG (proof stills for xian)
-  film    OUT_MP4 SEGMENT [SEGMENT ...]      SEGMENT = RENDER_DIR:CAMERA_PATH; joins segments, adds the end card
+  film    OUT_MP4 SEGMENT [SEGMENT ...]      SEGMENT = RENDER_DIR:CAMERA_PATH[:FIRST-LAST]; joins segments, adds the end card
+                                             FIRST-LAST is an inclusive row range of the camera path (0-based), so one
+                                             rendered segment can lend a hold to another kit (clip 03's 20 s version
+                                             borrows clip 05's Pangaea spin and clip 07b's present-day hold, plan v2 § 3)
 
 Env: POINTER (default 'globe.dinp.xyz · three films · 1.8 billion years'),
-     END_CARD (image for the end card; default: last frame dimmed) , END_SEC (3).
+     END_CARD (image for the end card; default: last frame dimmed) , END_SEC (3),
+     HOLD_SEC (0): hold the last footage frame this long before the end card,
+     AUDIO (none): a voice-over file to mux (xian's recording, plan v2 § 4). The clip is
+       fitted to it: when the recording outlasts footage + end card, the hold grows to
+       cover it (plus HOLD_PAD, 0.5 s); the audio is loudness-normalised to -16 LUFS
+       and padded with silence to the clip's length. Nothing is re-rendered.
 Fonts: Helvetica from the system, like assemble_globe.py.
 """
 import json, os, subprocess, sys, tempfile
@@ -80,24 +88,48 @@ def end_card(last_im):
     return im
 
 
+def audio_seconds(path):
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
+                       capture_output=True, text=True)
+    if r.returncode or not r.stdout.strip(): raise SystemExit(f"ffprobe could not read {path}: {r.stderr[-300:]}")
+    return float(r.stdout.strip())
+
+
 def film(out_mp4, segments):
+    audio = os.environ.get("AUDIO") or None
+    hold_sec = float(os.environ.get("HOLD_SEC", "0"))
     tmp = tempfile.mkdtemp(prefix="clip_assembly_"); k = 0; last = None
     for seg in segments:
-        render_dir, camera_path = seg.split(":", 1)
-        for r in rows(camera_path):
+        parts = seg.split(":")
+        render_dir, camera_path = parts[0], parts[1]
+        sel = rows(camera_path)
+        if len(parts) > 2:
+            a, b = (int(x) for x in parts[2].split("-")); sel = sel[a:b + 1]
+            if not sel: raise SystemExit(f"{seg}: rows {a}-{b} select nothing")
+        for r in sel:
             src = frame_path(render_dir, r["anim_frame"])
             if not os.path.exists(src):
                 raise SystemExit(f"missing {src} — refusing to assemble a gappy clip")
             last = stamp(Image.open(src).convert("RGB"), r["time_ma"], r.get("era_label", ""))
             last.save(os.path.join(tmp, f"f_{k:05d}.png")); k += 1
+    footage = k
+    if audio:
+        need = audio_seconds(audio) + float(os.environ.get("HOLD_PAD", "0.5")) - footage / FPS - END_SEC
+        if need > hold_sec: hold_sec = need
+    for _ in range(int(round(hold_sec * FPS))):
+        last.save(os.path.join(tmp, f"f_{k:05d}.png")); k += 1
     card = end_card(last)
     for _ in range(int(END_SEC * FPS)):
         card.save(os.path.join(tmp, f"f_{k:05d}.png")); k += 1
-    r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(tmp, "f_%05d.png"),
-                        "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", "-movflags", "+faststart", out_mp4],
-                       capture_output=True, text=True)
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(tmp, "f_%05d.png")]
+    if audio:
+        cmd += ["-i", audio, "-af", "loudnorm=I=-16:TP=-1.5:LRA=11,apad", "-c:a", "aac", "-b:a", "160k", "-shortest"]
+    cmd += ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", "-movflags", "+faststart", out_mp4]
+    r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode: raise SystemExit(f"ffmpeg failed: {r.stderr[-600:]}")
-    print(f"{out_mp4}: {k} frames ({k/FPS:.1f} s) incl. {END_SEC:g} s end card")
+    held = f", {hold_sec:.1f} s hold" if hold_sec else ""
+    voiced = f", voice-over {os.path.basename(audio)} ({audio_seconds(audio):.1f} s)" if audio else ""
+    print(f"{out_mp4}: {k} frames ({k/FPS:.1f} s) = {footage} footage{held}, {END_SEC:g} s end card{voiced}")
 
 
 if __name__ == "__main__":

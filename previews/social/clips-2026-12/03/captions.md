@@ -1,6 +1,6 @@
 # Clip 03 — Every supercontinent hides an ocean
 
-Kit written 2026-12-09 on xian's yes to the social strategy (`docs/design/social-media-strategy-2026-12-05.md` § 3.2). Release 1 (clips plan v2 § 3). Source: main film, animation frames 228–347; clock 900 Ma to 900 Ma; about 5 s at 24 fps. Files beside this note when the Release 1 pass has run: `clip03_9x16.mp4` (TikTok, Reels, Shorts), `clip03_16x9.mp4` (Bluesky, Mastodon, LinkedIn). Science claims below are what the Merdith et al. 2021 model shows at these frames, nothing more precise.
+Kit written 2026-12-09 on xian's yes to the social strategy (`docs/design/social-media-strategy-2026-12-05.md` § 3.2). Release 1 (clips plan v2 § 3). Source: the 20 s version the plan offers (§ 3, clip 3: "optionally intercut the Pangaea and present-day spins"), built 2026-12-10 because the voice-over (plan v2 § 4, about 45 words) needs it: main film animation frames 228–347 (the Rodinia hold and turn, 900 Ma), then 2008–2139 (the Pangaea hold and turn, 250 Ma, borrowed from clip 05), then 2606–2687 (the present-day hold, clip 07b); 334 frames, about 14 s at 24 fps, plus the end card. Files beside this note: `clip03_9x16.mp4` (TikTok, Reels, Shorts; 16.9 s with the end card), `clip03_16x9.mp4` (Bluesky, Mastodon, LinkedIn; 13.9 s, the same frames cut from the shipped film). The original 5 s Rodinia-only cuts stay as `clip03_5s_9x16.mp4` and `clip03_5s_16x9.mp4`. Science claims below are what the Merdith et al. 2021 model shows at these frames, nothing more precise.
 
 ## Captions (each ends in the URL)
 

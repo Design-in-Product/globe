@@ -20,6 +20,9 @@
 # and 08b); segments join in table order. Outputs land beside the kit's captions.md:
 #   previews/social/clips-2026-12/<kit>/clip<kit>_9x16.mp4   (assemble_clip.py film: stamps, end card)
 #   previews/social/clips-2026-12/<kit>/clip<kit>_16x9.mp4   (frame-range trim of the shipped film)
+# Kit 03 is the exception (2026-12-10): its shipped files are the 20 s version assembled by hand
+# (03 + clip 05 rows 299-430 + 07b; see the kit's captions.md) so the voice-over fits. A re-run of
+# release 1 would overwrite them with the 5 s Rodinia-only cuts, which are kept as clip03_5s_*.mp4.
 # The 16:9 cut is the shipped film's own camera and pace (its corner clock and era stamp already
 # burned in), NOT the portrait re-aim or re-timing: at 0.6x / 0.4x clips the portrait runs longer.
 # Measured 2026-12-09: each shipped globe film has exactly its camera path's frame count
