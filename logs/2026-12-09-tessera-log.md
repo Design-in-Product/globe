@@ -79,3 +79,9 @@ xian has the avatar and asked which will work best ("I am open"); he continues w
 xian created the YouTube channel (screenshots: `Tectonic Globe`, `@tectonicglobe`, bio and link showing, present-day avatar after he updated it). He said the bare `youtube.com/tectonicglobe` does not render and the canonical does; verified from here: `https://www.youtube.com/@tectonicglobe` 200, `https://www.youtube.com/channel/UCHLgMCQjVzzbnHldT_ck-Vg` 200, the bare path 404 (not a YouTube URL form; the `@` handle is). Card § 1 carries a "Done 12-09" line with both URLs and the have-ready line now names the chosen avatar; the Follow-row snippet marks the YouTube link verified. He is on to TikTok; Pard has a question for him too.
 
 **Drain:** recorded and pushed; the Follow row stays unmerged (blocker: the other accounts are being opened right now; merge when his sitting ends, with every link verified). Release 1 pass: clip 04 267/281, no crash. Other deferrals unchanged.
+
+## 17:52 PT — correction to the entry above: the Follow-row edit had missed
+
+The previous entry said the Follow-row snippet marks the YouTube link verified; in 0403478 it did not — my edit's anchor text did not match the file (the link is an `<a>` tag, not bare text) and the script stopped before that file while the commit went ahead with the card and the log. Fixed in this commit: an HTML comment above the YouTube link records the verification and the channel id. Fix-forward, the earlier entry stands as written.
+
+**Drain:** corrected and pushed; nothing else changed.
