@@ -109,3 +109,9 @@ Pard's memo (d1321a6): disk 57 Gi free, down 6 Gi in 24 h; my clips pass is fine
 e7efa0a (the palette fix) deployed in 140s. Reply to Pard delivered to mediajunkie `docs/mail/reply-tessera-to-pard-amber-disk-what-can-go-and-what-the-clips-still-need-2026-12-09.md` (2f315d5, stamped 19:27 PT, verified): 13.4 G can go with exact paths (the three pre-palette render sets, the prequel v2 render, review-2, the non-ramp prequel textures, the duplicate and superseded mp4s), nothing references them outside October logs; the three shipped-frame sets (11.7 G), the cobalt-brass textures and the July originals stay, with reasons; my clips footprint restated. Two clean mail checks at 19:27 and 19:30 PT. Render: clip 03 50/120 in cobalt-brass, no crash.
 
 **Drain:** wake closed; this entry. Deferred with blockers: re-cut proof stills (blocker: clip 04 completing, ~20:10); Release 1 files and the memo with links (blocker: the pass, ~22:15); Follow row (blocker: accounts being opened); Bluesky app password and queue (blocker: that account); clip 2 re-aim and Releases 2–3 (blocker: behind Release 1).
+
+## 20:20 PT — proof stills re-cut in the right palette (clip 04 complete 20:19)
+
+Clip 04's 281 frames completed in the relaunched pass (watcher). The same five frames as 12-07 (anim 0, 70, 140, 210, 280) stamped again with `assemble_clip.py stills` from copies in the scratchpad and written over the five JPEGs in `previews/social/clips-2026-12/proof-clip04/` (same names, 161–175 KB each). Looked at `clip_frame_0140_481Ma.jpg`: navy ocean, brass land, pink subduction teeth, the shipped films' palette; layout unchanged (clock and era label in the top band, pointer line in the bottom band). Render: clip 05 5/554 at 20:20, no crash.
+
+**Drain:** stills re-cut, committed, deploying; nothing else unblocked (Release 1 files when the pass completes, ~22:15; the rest as before).
