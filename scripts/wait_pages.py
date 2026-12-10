@@ -19,12 +19,13 @@ Exit 0 only when the target commit is built/deployed successfully. 1 on
 errored/failure, 2 on timeout.
 
 Usage: python3 scripts/wait_pages.py [--sha <full sha>] [--timeout 480]
-Default timeout 480 s (2026-12-07): the retry path of pages.yml is a failed
-first deploy-pages, a 30 s wait, then a second deploy-pages, and on 12-07 that
-second deploy alone took 168 s — 354 s from run creation to done, so the old
-300 s default reported TIMEOUT for a deploy that then succeeded. First-try
-deploys since 12-01 measured 96–234 s; 480 s covers the retry path with room
-and still ends before the LaunchAgent's next fire.
+Default timeout 720 s (2026-12-10; was 480 from 12-07, 300 before): the retry
+path of pages.yml is a failed first deploy-pages, a 30 s wait, then a second
+deploy-pages with its own 600 s ceiling. Natural completions on that path
+measured 354 s (12-07), 313, 441 and 525 s (12-10); the 525 s run outlived the
+480 s default, which then reported TIMEOUT for a deploy that succeeded. 720 s
+is the path's own ceiling (gates ~90 s + 30 s + 600 s); a timeout is a
+right-censored read, never a measurement (brief 12-10, Klatch unit-602).
 """
 import argparse, json, subprocess, sys, time
 
@@ -86,7 +87,7 @@ def workflow(want):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--sha", default=None, help="default: origin/main")
-    ap.add_argument("--timeout", type=int, default=480)
+    ap.add_argument("--timeout", type=int, default=720)
     ap.add_argument("--every", type=int, default=10)
     a = ap.parse_args()
     # the deployments API matches the full sha only; expand a short one
@@ -107,7 +108,9 @@ def main():
         if state == "err":
             print(f"pages: {msg} for {want[:7]}", file=sys.stderr); return 1
         if time.time() - t0 > a.timeout:
-            print(f"pages: TIMEOUT after {a.timeout}s [{mode}] — {msg}, wanted {want[:7]}",
+            # brief 12-10 (Klatch unit-602): this number is a ceiling, not a duration.
+            # The deploy may still finish; re-arm and read the run, never derive a budget from it.
+            print(f"pages: TIMEOUT — still {msg} at {a.timeout}s [{mode}] (a ceiling, not a measurement), wanted {want[:7]}",
                   file=sys.stderr); return 2
         time.sleep(a.every)
 
