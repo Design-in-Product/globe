@@ -13,7 +13,7 @@
 -80.0,
 136.3
 ],
-"frames_dir": "~/globe-render/frames",
+"frames_dir": "~/globe-render/palette_cobalt-brass/frames",
 "frame_prefix": "globe_frame_",
 "fps": 24,
 "time_range": "551 Ma to 476 Ma",

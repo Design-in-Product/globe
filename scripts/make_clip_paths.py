@@ -48,8 +48,16 @@ CLIPS = [
     dict(id="07b", release=1, title="India's run north, to today (present-day hold tail)", film="main", start=108.6, end=112.0, speed=1.0, aim=None),
     dict(id="01", release=2, title="One slow turn, 1.8 billion years ago", film="prequel", start=0.0, end=5.5, speed=1.0, aim=None),
     dict(id="01b", release=2, title="One slow turn (drift at 2x)", film="prequel", start=5.5, end=25.0, speed=2.0, aim=None),
-    # Clip 2's re-aim (haze centroid 1400-1200 Ma) is measured when Release 2 renders; as shipped until then.
-    dict(id="02", release=2, title="The blur is nine Earths", film="prequel", start=57.5, end=91.1, speed=1.0, aim=None),
+    # Clip 2's re-aim, measured 2026-12-09 on the cobalt-brass ramp textures (land weight = red channel,
+    # area-weighted spherical centroid, geo frames 400-600 every 4th): the haze centroid sits at lat 6-12,
+    # lon -128 to -137 from 1400 to 1240 Ma (mean 9.6, -131.7; it scatters at 1200 Ma as the models part
+    # before converging) while the shipped view sits at lon -113 to -115, 18 deg east of it; the shipped
+    # camera then swings west across the dateline to Rodinia (view 4.6, 116.5 at 1000 Ma, where the land
+    # centroid is -7.1, 117.4). So: hold (10, -132) while the haze is coherent, ease to the shipped camera
+    # between 1240 and 1100 Ma (to the shipped camera as it stands at 1100 Ma, a still target, at a constant
+    # tempo in frames), and ride the shipped path from there (its Rodinia hold).
+    dict(id="02", release=2, title="The blur is nine Earths", film="prequel", start=57.5, end=91.1, speed=1.0,
+         aim=dict(lat=10.0, lon=-132.0, hold_until_ma=1240.0, shipped_from_ma=1100.0)),
     dict(id="08a", release=3, title="Today, then four futures (present-day hold)", film="main", start=108.6, end=114.1, speed=1.0, aim=None),
     dict(id="08b", release=3, title="Today, then four futures (superposition)", film="sequel", start=0.0, end=15.0, speed=1.0, aim=None),
     dict(id="09", release=3, title="Pangaea Ultima", film="sequel", start=31.6, end=49.1, speed=1.0, aim=None),
@@ -74,6 +82,27 @@ def cut(spec, src):
     else:
         seg = [dict(r) for r in seg]
     aim = spec["aim"]
+    if isinstance(aim, dict):
+        # Hold one TRUE aim, then ease to the shipped camera and ride it. The ease runs in CAMERA angles
+        # from the held camera to the shipped camera AT the hand-over frame (a still target, so the ease
+        # adds no motion of its own to the shipped path's westward swing), smootherstep by FRAME index
+        # (the prequel path is tempo-matched with static holds, so an ease by time_ma inherits its uneven
+        # tempo); latitude linear, longitude along the shorter arc — not a per-frame numerical inverse
+        # (the note below). Measured 12-09 on clip 2: by time_ma toward the moving shipped camera the
+        # peak was 1.19 deg/frame, toward the still target 1.29 (the shipped range peaks at 0.51);
+        # by frame index toward the still target at 1100 Ma it peaks at 0.61.
+        cl, co = renderer_cam(aim["lat"], aim["lon"]); hold, ship = aim["hold_until_ma"], aim["shipped_from_ma"]
+        j0 = next(j for j, r in enumerate(seg) if r["time_ma"] < hold)
+        j1 = next(j for j, r in enumerate(seg) if r["time_ma"] <= ship)
+        tl, to = seg[j1]["camera_lat"], seg[j1]["camera_lon"]; dlon = (to - co + 180.0) % 360.0 - 180.0
+        for j, r in enumerate(seg):
+            r["source_anim_frame"] = r["anim_frame"]; r["anim_frame"] = j
+            if j < j1:
+                u = 0.0 if j < j0 else (lambda x: x * x * x * (x * (x * 6 - 15) + 10))((j - j0) / (j1 - j0))
+                r["camera_lat"] = (1 - u) * cl + u * tl
+                r["camera_lon"] = (co + u * dlon + 180.0) % 360.0 - 180.0
+            r["aim_true"] = [round(v, 2) for v in view_of(r["camera_lat"], r["camera_lon"])]
+        return a, b, seg
     if aim is not None and aim[1] == "lon_from_shipped":
         # Pin ONE longitude for the whole clip (the shipped view longitude at
         # mid-clip): a per-frame re-aim would move the camera with the shipped
@@ -112,6 +141,8 @@ def main():
             "time_range": f"{t0:g} Ma to {t1:g} Ma", "pacing": f"shipped path at {spec['speed']}x",
             "anim_frames": len(seg), "duration_sec": round(len(seg) / FPS, 2),
             "portrait": [1080, 1920],
+            **({"aim_mode": f"hold the aim to {spec['aim']['hold_until_ma']:g} Ma, ease at a constant tempo to the shipped "
+                            f"camera as it stands at {spec['aim']['shipped_from_ma']:g} Ma, shipped from there"} if isinstance(spec["aim"], dict) else {}),
         }
         json.dump({"metadata": meta, "eras": src.get("eras", []), "frames": seg},
                   open(os.path.join(out_dir, "camera_path.json"), "w"), indent=0)

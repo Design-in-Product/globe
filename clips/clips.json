@@ -202,7 +202,10 @@
    2185
   ],
   "speed": 1.0,
-  "aim_true": null,
+  "aim_true": [
+   10.0,
+   -132.0
+  ],
   "frames_dir": "~/globe-render/palette_cobalt-brass/prequel_frames_ramp",
   "frame_prefix": "prequel_frame_",
   "fps": 24,
@@ -213,7 +216,8 @@
   "portrait": [
    1080,
    1920
-  ]
+  ],
+  "aim_mode": "hold the aim to 1240 Ma, ease at a constant tempo to the shipped camera as it stands at 1100 Ma, shipped from there"
  },
  {
   "clip": "08a",
