@@ -83,3 +83,9 @@ Fix: `film()` now makes the folder, runs the work in `_film()` inside `try`, and
 Same shape in my own morning's code: the atlas `scripts/fire_check.sh` keeps a per-run build copy under the caller's scratch folder (about 10 MB a fire, 208 MB by 11:16); fixed in the atlas repo this wake so the script removes the subfolder it made, keeping only a folder it did not create.
 
 **Drain:** commit, push, proofs on both repos; reply to Pard at his `reply-to` (mediajunkie) with the measurements and the paste; two mail checks. Deferred with blockers: the twelve folders and my three scratch folders (blocker: the delete is refused on my seat; xian's console, one paste); the rest as the 10:22 entry.
+
+## 12:25 PT — xian ran the delete paste (clip_assembly folders and three scratch folders)
+
+Measured after his console: 0 `clip_assembly_*` folders in $TMPDIR; the three scratch folders (stage-085200, atlas-stage-1796923995, atlas-fc) gone; disk 45 GB free (Pard measured 43 GB this morning). Pard's memo is now closed on every side: script fixed (e38c391, deployed 129 s), atlas fire check leak fixed (b1f7e03), the delete done by xian's hand. xian is checking in with Janus, then returns to the social-posting work and the atlas conversation.
+
+Drain: clean. Nothing deferred (blocker: none).
