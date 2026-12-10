@@ -25,9 +25,14 @@ from compute_sequel_path import view_of, renderer_cam  # noqa: E402
 
 FPS = 24
 PATHS = {
-    "main": ("camera_path_spin_v8.json", "~/globe-render/frames", "globe_frame_"),
-    "prequel": ("prequel_camera_path_v3.json", "~/globe-render/prequel_frames", "prequel_frame_"),
-    "sequel": ("sequel_camera_path.json", "~/globe-render/sequel_frames", "sequel_frame_"),
+    # Textures are the cobalt-brass recolours the SHIPPED films rendered from (palette_pipeline.sh,
+    # measured 2026-12-09 from ~/globe-render/palette_cobalt-brass/pipeline.log: main render_main from
+    # frames/, prequel render_prequel_v3 from prequel_frames_ramp/, sequel render_sequel from
+    # sequel_frames/). Until 12-09 this table named the July originals (~/globe-render/frames etc.),
+    # so the clip 4 proof stills and the first Release 1 pass rendered in the old palette.
+    "main": ("camera_path_spin_v8.json", "~/globe-render/palette_cobalt-brass/frames", "globe_frame_"),
+    "prequel": ("prequel_camera_path_v3.json", "~/globe-render/palette_cobalt-brass/prequel_frames_ramp", "prequel_frame_"),
+    "sequel": ("sequel_camera_path.json", "~/globe-render/palette_cobalt-brass/sequel_frames", "sequel_frame_"),
 }
 
 # One entry per segment. start/end in SECONDS of the shipped film (plan § 3).
