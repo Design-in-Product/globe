@@ -111,6 +111,10 @@ while IFS= read -r t; do
   if [ "$fz" -eq 0 ] && [ "$trc" -ne 0 ]; then gap "$t: summary says $summ but the suite exited $trc — its exit and its summary disagree; neither is a pass"
   elif [ "$fz" -ne 0 ] && [ "$trc" -eq 0 ]; then gap "$t: summary says $summ but the suite exited 0 — its exit and its summary disagree; the summary is the failure"
   elif [ "$fz" -ne 0 ]; then gap "$t: $summ (exit $trc) — the handoff presents it as a passing $n-case suite"
+    # 12-10 16:22: one case failed once and three re-runs passed; the FAIL line had
+    # been captured and thrown away, so the one-off is undiagnosable. Keep it.
+    printf '%s\n' "$tout" | grep -E '^FAIL' | sed 's/^/      /'
+    [ "$(printf '%s\n' "$tout" | grep -cE '^FAIL')" = 0 ] && printf '%s\n' "$tout" | tail -5 | sed 's/^/      /'
   elif [ $((pz+fz)) -ne "$n" ]; then gap "handoff says $t has $n cases; it ran $((pz+fz)) ($summ) — typed figure is stale"
   else echo "    $t: $summ (handoff says $n cases)"; fi
 done < <(grep -oE '\`scripts/test_[a-z_]+\.sh\`' "$H" | tr -d '\`' | sort -u)
