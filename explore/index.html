@@ -122,10 +122,20 @@ scene.add(new THREE.Mesh(new THREE.SphereGeometry(1, 128, 128), material));
 // time_ma so the whole axis is one number line: 1800 ... 0 ... -250. Each
 // layer is a separate keyframe set; the active set is PAST + one future layer.
 // Layering here is the hook a later layer (biome, culture) would also use.
-const [pastM, futM] = await Promise.all([
-  fetch(ASSETS + "keyframes.json").then(r => r.json()),
-  fetch(ASSETS + "future/keyframes-future.json").then(r => r.json()),
-]);
+// Brief 12-11 (Klatch): a failed fetch must read as a failure, never as "loading"
+// or "nothing here". Without this the status line said "loading…" for ever.
+async function getJSON(url) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`${url.replace(ASSETS, "")}: HTTP ${r.status}`);
+  return r.json();
+}
+let pastM, futM;
+try {
+  [pastM, futM] = await Promise.all([getJSON(ASSETS + "keyframes.json"), getJSON(ASSETS + "future/keyframes-future.json")]);
+} catch (e) {
+  statusEl.textContent = `could not load the era list (${e.message}) — reload to retry`;
+  throw e;
+}
 const byTimeDesc = (a, b) => b.time_ma - a.time_ma;
 const PAST = pastM.keyframes.map(k => ({ ...k, file: ASSETS + k.file })).sort(byTimeDesc);
 const FUTURE = {};
@@ -146,6 +156,7 @@ const fmt = (t) => t >= 0 ? `${Math.round(t)} Ma` : `+${Math.round(-t)} Myr`;
 // ---- textures: on demand, cached by file ----
 const loader = new THREE.TextureLoader();
 const tex = new Map();           // file -> Texture | null (null = loading)
+const failed = new Set();        // files whose load errored: shown as failed, not as still loading
 function ensure(k) {
   if (tex.has(k.file)) return tex.get(k.file);
   tex.set(k.file, null);
@@ -155,13 +166,16 @@ function ensure(k) {
     tex.set(k.file, t);
     updateStatus();
     applyTime(sliderTime());
-  });
+  }, undefined, () => { failed.add(k.file); updateStatus(); });
   return null;
 }
 function updateStatus() {
   const set = active();
   const n = set.filter(k => tex.get(k.file)).length;
-  statusEl.textContent = n < set.length
+  const f = set.filter(k => failed.has(k.file)).length;
+  statusEl.textContent = f
+    ? `${n} of ${set.length} eras loaded · ${f} failed to load — reload to retry`
+    : n < set.length
     ? `loading eras ${n}/${set.length}`
     : `${set.length} eras · ${pastM.budget.split(" (")[0]} · future: ${LAYER_NAMES[layer]}`;
 }
