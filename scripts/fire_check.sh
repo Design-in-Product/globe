@@ -114,13 +114,24 @@ for r in mediajunkie designinproduct; do
   # line ran until 2026-11-05 (brief 11-05, Mediajunkie: a subprocess per item
   # is a silent O(n) bottleneck). Same output byte for byte; 0.68 s -> 0.05 s.
   git -C "$c" log origin/main --name-only --format= --diff-filter=A -n 40 -- docs/mail | awk 'NF && !seen[$0]++' | head -3 | sed "s|^docs/mail/|    |"
-  # Memos in a SIBLING inbox that name me (to- or cc-) among the last 40 added,
+  # Window (brief 12-12, Piper Morgan CIO, 279 wrong claims: a typed bound is a
+  # plausible value, not a read one). The newest 40 names was pinned 11-30 when
+  # the busiest sibling day was far below it; measured 12-12, designinproduct
+  # added 56 memos on 12-10 alone, so an 18-hour gap between fires could push a
+  # memo past the newest 40 before any fire read it. The window is now the UNION
+  # of the newest 40 and every name added in the last 72 h (three days covers a
+  # weekend of missed fires), and its size prints below each fire, so the bound
+  # is read from the inbox, not typed here.
+  recent_names() { { git -C "$c" log origin/main --name-only --format= --diff-filter=A -n 40 -- docs/mail; git -C "$c" log origin/main --name-only --format= --diff-filter=A --since='72 hours ago' -- docs/mail; } | awk 'NF && !seen[$0]++'; }
+  nwin=$(recent_names | wc -l | tr -d ' ')
+  # Memos in a SIBLING inbox that name me (to- or cc-) in that window,
   # keyed on the FILENAME, not the commit subject: brief 11-12 (Klatch) — a key
   # over optional metadata returns a plausible, too-small count; commit
   # subjects name the recipient only when the sender's tool does, filenames
   # always do (dispatch convention). My own outbound (tessera-to-) is excluded.
-  git -C "$c" log origin/main --name-only --format= --diff-filter=A -n 40 -- docs/mail | awk 'NF && !seen[$0]++' \
-    | naming_me_key | head -3 | sed "s|^docs/mail/|    naming me: |"
+  # Every match prints, none cut by head: this line IS the verdict (brief 12-12
+  # names head-truncated inbox listings as a wrong-claim surface).
+  recent_names | naming_me_key | sed "s|^docs/mail/|    naming me: |"
   # Brief 11-30 (Klatch units 542-544): the filename key is a filter derived
   # from the dispatch convention it measures — a memo addressed to me whose
   # FILENAME does not carry my name is excluded by construction. Full-corpus
@@ -128,17 +139,17 @@ for r in mediajunkie designinproduct; do
   # broadcast "to all points of contact", acted on then via the brief). So the
   # complement is read each fire: the newest 40 added names the filename key
   # misses have their frontmatter to:/cc: read for my name (n pinned at 40, so
-  # the per-item show is bounded, not O(inbox)). Control: planted frontmatter.
+  # the per-item show is bounded by the inflow rate, not O(inbox)). Control: planted frontmatter.
   fm() { awk 'NR==1&&/^---/{f=1;next} f&&/^---/{exit} f'; }
   tcctl=$(printf -- '---\nfrom: x\nto: tessera\n---\nbody tessera\n' | fm | grep -ciE '^(to|cc):.*tessera' || true)
   hid=""; nmiss=0
   while IFS= read -r f; do
     [ -n "$f" ] || continue; nmiss=$((nmiss+1))
     git -C "$c" show "origin/main:$f" 2>/dev/null | fm | grep -qiE '^(to|cc):.*tessera' && hid="$hid ${f#docs/mail/}"
-  done < <(git -C "$c" log origin/main --name-only --format= --diff-filter=A -n 40 -- docs/mail | awk 'NF && !seen[$0]++' | grep -viE 'tessera')
+  done < <(recent_names | grep -viE 'tessera')
   if [ "${tcctl:-0}" != 1 ]; then echo "    to:/cc: reader: control read $tcctl for a planted 'to: tessera' frontmatter, expected 1 — the reader is blind (NOT OK)"
   elif [ -n "$hid" ]; then echo "    naming me in to:/cc: only (filename key misses these):$hid"
-  else echo "    to:/cc: reader: 0 of the $nmiss newest names the filename key misses carry my name in to:/cc: (control: planted frontmatter read, 1)"; fi
+  else echo "    to:/cc: reader: 0 of the $nmiss names the filename key misses carry my name in to:/cc: (window read: $nwin names, newest 40 ∪ added in 72 h; control: planted frontmatter read, 1)"; fi
   # Positive control (brief 11-15, Klatch via Pard: a matcher that reported 0 of
   # 105 fires published as ok for 13 days because nothing read the match count).
   # The line above is silent when nothing names me — and equally silent when the
