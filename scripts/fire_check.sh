@@ -57,6 +57,20 @@ deployment failure
 deployment error
 deployment inactive'
 FAILKEY=$(printf '%s\n' "$FAIL_LABELS" | paste -sd'|' -)
+# Brief 12-13 (Klatch, Calliope: an interrupted experiment records VOID, not
+# FAIL; the two findings have opposite meanings, and folding voids into the
+# failure count inflates the evidence). These labels say the INSTRUMENT could
+# not measure — a read that did not run, a ceiling reached, a source
+# unreachable — which is no evidence about the site or repo either way. The
+# verdict counts them apart from the failure lines, which ARE evidence; both
+# still refuse "clean" and both are listed, so nothing is read less, only
+# classified. Every void label must also be a failure label (subset control in
+# run_checks; tested by scripts/test_fire_verdict.sh).
+VOID_LABELS='UNMEASURABLE
+did not run
+not a pass
+TIMEOUT'
+VOIDKEY=$(printf '%s\n' "$VOID_LABELS" | paste -sd'|' -)
 echo "fire check $(ts)"
 # Brief 11-01 (Piper Morgan CIO, methodology-57 "an alarm needs a reader"): a
 # check is unfinished until a named reader reads it at a named time through a
@@ -499,6 +513,17 @@ miss=$(grep -nE '^[^#]*(echo|print\(|printf )' "$0" | grep -vE 'FAIL_LABELS|FAIL
 if [ "${lo:-9}" -eq 0 ] && [ "${hi:-0}" -eq 1 ] && [ -z "$miss" ]; then echo "  verdict key: case-sensitive — planted lowercase memo filename misses (0), uppercase label hits (1); reach: $lcase real inbox filename(s) carry a label word in lowercase, 0 own emitters (echo, print, printf lines) a failure could hide in (1 healthy emitter excluded by name)"
 elif [ "${lo:-9}" -eq 0 ] && [ "${hi:-0}" -eq 1 ]; then echo "  verdict key: case-sensitive (planted: 0/1 as expected) but own emitter line(s) $miss carry a label word in a case the key misses — a failure printed there is invisible to the verdict (NOT OK)"
 else echo "  verdict key: planted lowercase filename matched $lo time(s), uppercase label $hi — the mail block could forge or hide a verdict (NOT OK)"; fi
+# Void labels are a subset of the failure labels (brief 12-13): a void label
+# outside the failure list would let an unmeasured line read as clean. Pattern
+# match, not a grep pipe (grep -q under pipefail can SIGPIPE the producer).
+vsub=0; nvoid=0
+while IFS= read -r v; do
+  [ -n "$v" ] || continue; nvoid=$((nvoid+1))
+  case $'\n'"$FAIL_LABELS"$'\n' in *$'\n'"$v"$'\n'*) ;; *) vsub=$((vsub+1));; esac
+done <<< "$VOID_LABELS"
+if [ "$nvoid" -eq 0 ]; then echo "  verdict key: void label list is empty — unmeasured lines cannot be told from failures (NOT OK)"
+elif [ "$vsub" -eq 0 ]; then echo "  verdict key: $nvoid void labels, each also a failure label (an unmeasured line refuses clean and is counted apart)"
+else echo "  verdict key: $vsub void label(s) missing from the failure list — an unmeasured line could read as clean (NOT OK)"; fi
 # Ignore-pattern census (brief 11-20, Klatch unit-487): a count of markers is
 # an upper bound on markers doing work. The bulk sweep above trusts the ignore
 # list by name; this line says which .gitignore patterns match a path on disk
@@ -575,5 +600,11 @@ fails=$(grep -cE "$FAILKEY" "$out" || true)
 if [ ! -s "$out" ]; then echo "VERDICT: the checks' output is empty — nothing ran or the capture failed (did not run — not a pass)"
 elif [ "$(tail -1 "$out")" != "--- end of checks ---" ]; then echo "VERDICT: checks did not run to completion — output ends at line $nl: '$(tail -1 "$out" | cut -c1-120)' (not a pass)"; [ "${fails:-0}" -gt 0 ] && grep -nE "$FAILKEY" "$out" | head -8 | sed 's/^/  /'
 elif [ "${fails:-0}" -eq 0 ]; then echo "VERDICT: clean — no failure line in $nl lines"
-else echo "VERDICT: $fails FAILURE LINE(S) above — read them:"; grep -nE "$FAILKEY" "$out" | head -8 | sed 's/^/  /'; fi
+else
+  # Brief 12-13: voids (the instrument could not read) counted apart from
+  # failures (evidence). Neither is clean; both are listed.
+  voids=$(grep -E "$FAILKEY" "$out" | grep -cE "$VOIDKEY" || true); evid=$((fails-${voids:-0}))
+  echo "VERDICT: $fails LINE(S) TO READ above — $evid failure line(s), evidence the site or repo is wrong; ${voids:-0} unmeasured line(s), the instrument could not read and nothing is known either way (re-arm the read or fix the reader):"
+  grep -nE "$FAILKEY" "$out" | head -8 | sed 's/^/  /'
+fi
 rm -f "$out"

@@ -79,9 +79,56 @@ def workflow(want):
     state = sts[0]["state"] if isinstance(sts, list) and sts else "pending"
     if state == "success":
         return "ok", "deployed (workflow)"
-    if state in ("failure", "error", "inactive"):
+    if state == "inactive":
+        return superseded(want)
+    if state in ("failure", "error"):
         return "err", f"deployment {state} (workflow) — see gh run list --workflow pages"
     return "wait", f"deployment {state}"
+
+
+def is_ancestor(want, live):
+    """0 yes, 1 no, 2 unknown locally (after one fetch)."""
+    for attempt in (0, 1):
+        r = subprocess.run(["git", "merge-base", "--is-ancestor", want, live], capture_output=True)
+        if r.returncode in (0, 1):
+            return r.returncode
+        if attempt == 0:
+            subprocess.run(["git", "fetch", "-q", "origin"], capture_output=True)
+    return 2
+
+
+def superseded(want):
+    """Brief 12-13 (Piper Morgan CIO, red-main: a point check on a moving trunk
+    cannot converge; an ancestry check is true once and true forever). GitHub
+    marks every superseded github-pages deployment "inactive" once a newer one
+    succeeds (read 12-13: the three deployments before the live one all read
+    inactive). So a poll for X that starts, or reads, after a push on top of X
+    has deployed saw X inactive and returned err — a FAIL for a deploy that
+    succeeded and was then superseded. The condition is now: X deployed, or the
+    live successful deployment is a DESCENDANT of X. Checked once."""
+    deps = api(f"repos/{REPO}/deployments?environment=github-pages&per_page=1")
+    if deps is None:
+        return "wait", f"gh api unreachable ({api.last_error})"
+    if not isinstance(deps, list) or not deps:
+        return "err", "deployment inactive (workflow) and no newer deployment registered — see gh run list --workflow pages"
+    d = deps[0]
+    live = d.get("sha", "")
+    sts = api(f"repos/{REPO}/deployments/{d['id']}/statuses?per_page=1")
+    if sts is None:
+        return "wait", f"gh api unreachable ({api.last_error})"
+    state = sts[0]["state"] if isinstance(sts, list) and sts else "pending"
+    if live == want:
+        return "err", "deployment inactive (workflow) yet newest for the environment — see gh run list --workflow pages"
+    anc = is_ancestor(want, live)
+    if anc == 2:
+        return "err", f"deployment inactive (workflow); live deployment {live[:7]} is unknown locally after a fetch — cannot tell whether it descends from the wanted commit"
+    if anc == 1:
+        return "err", f"deployment inactive (workflow); live deployment {live[:7]} does not descend from the wanted commit — see gh run list --workflow pages"
+    if state == "success":
+        return "ok", f"deployed (workflow; superseded by descendant {live[:7]}, now live)"
+    if state in ("failure", "error", "inactive"):
+        return "err", f"deployment inactive (workflow); its descendant {live[:7]} reads {state} — see gh run list --workflow pages"
+    return "wait", f"deployment inactive (workflow); descendant {live[:7]} is {state}"
 
 
 def main():
