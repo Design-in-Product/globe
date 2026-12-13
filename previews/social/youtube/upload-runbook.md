@@ -4,7 +4,7 @@ Written 2026-12-10 for xian, or for a Cowork agent working in his signed-in brow
 
 ## The six uploads, in this order
 
-Each film is a pair, globe first, flat second, in one playlist per film (flat parity). Files are tracked in the repo root of `Design-in-Product/globe` and served at `https://globe.dinp.xyz/<file>`; the draft for each film holds its title, description, chapters, pinned comment and tags.
+Each film is a pair, globe first, flat second, in one playlist per film (flat parity). Files are tracked in the repo root of `Design-in-Product/globe` and served at `https://globe.dinp.xyz/<file>`; the draft for each film holds its title, description, chapters, pinned comment and tags: [`main.md`](main.md), [`prequel.md`](prequel.md), [`sequel.md`](sequel.md), beside this runbook in the repo, not on the site (open them at https://github.com/Design-in-Product/globe/tree/main/previews/social/youtube and copy from the Raw view).
 
 | # | file | playlist | draft |
 |---|---|---|---|
@@ -18,7 +18,7 @@ Each film is a pair, globe first, flat second, in one playlist per film (flat pa
 ## Per upload
 
 1. YouTube Studio → Create → Upload videos → choose the file.
-2. Title: from the draft (globe or flat as the table says). Description: the draft's whole "Description" section, then a blank line, then the "Chapters" lines exactly as written (YouTube reads chapters from the description: the first must be `0:00`, at least three, each at least 10 s apart; the drafts satisfy this).
+2. Title: from the draft (the file the table names, in this folder; globe or flat as the table says). Description: the draft's whole "Description" section, then a blank line, then the "Chapters" lines exactly as written (YouTube reads chapters from the description: the first must be `0:00`, at least three, each at least 10 s apart; the drafts satisfy this).
 3. Thumbnail: skip for now (YouTube picks a frame; a still from `previews/` can replace it later).
 4. Playlist: create the film's playlist on the first upload of the pair ("Tectonic Globe — main film", "— the prequel", "— the sequel"), add the second to it.
 5. Audience: **not made for kids**. Age restriction: none.
