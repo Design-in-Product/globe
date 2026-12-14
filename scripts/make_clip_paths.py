@@ -17,7 +17,8 @@ with time_range and pacing), plus clips/clips.json, the table of what was cut.
 Clip 8 is two segments (main tail, sequel head) because render_globe.py takes
 one FRAMES_DIR per run; assemble_clip.py joins them.
 
-Usage: python3 scripts/make_clip_paths.py [--only 4]      (from the repo root)
+Usage: python3 scripts/make_clip_paths.py [--only 4]      (from the repo root; --only merges
+       its rows into clips/clips.json, a run without it rewrites the whole table)
 """
 import argparse, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -154,7 +155,27 @@ def main():
         print(f"clip {spec['id']:>3}  R{spec['release']}  {spec['film']:7s} {a0:5d}-{b0-1:<5d} -> {len(seg):4d} f "
               f"{len(seg)/FPS:5.1f} s  speed {spec['speed']}  aim {spec['aim']}  "
               f"{'cam ' + str(cams[0]) if spec['aim'] else 'cam as shipped'}")
-    json.dump(table, open("clips/clips.json", "w"), indent=1)
+    if a.only:
+        # --only asked for SOME segments, so it must not replace the table for ALL
+        # of them: on 12-13 `--only 07c` overwrote the 13-row table with one row,
+        # restored by hand. Merge into the existing table instead: rows whose clip
+        # id matches are replaced, every other row is kept, new rows go in CLIPS
+        # order. Only a run with no --only rewrites the whole table (brief 12-14:
+        # a destructive write binds to what was asked, not to what is current).
+        try:
+            kept = json.load(open("clips/clips.json"))
+        except (OSError, ValueError):
+            kept = []
+        order = {spec["id"]: i for i, spec in enumerate(CLIPS)}
+        new_ids = {m["clip"] for m in table}
+        merged = [m for m in kept if m["clip"] not in new_ids] + table
+        merged.sort(key=lambda m: order.get(m["clip"], len(order)))
+        replaced = sum(1 for m in kept if m["clip"] in new_ids)
+        print(f"--only: {replaced} row(s) replaced, {len(table) - replaced} added, "
+              f"{len(kept) - replaced} kept of {len(kept)} in clips/clips.json")
+        table = merged
+    with open("clips/clips.json", "w") as f:
+        json.dump(table, f, indent=1); f.write("\n")
     print(f"wrote clips/clips.json ({len(table)} segments, {sum(m['anim_frames'] for m in table)} frames, "
           f"{sum(m['duration_sec'] for m in table):.1f} s of globe footage)")
 
