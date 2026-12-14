@@ -5,7 +5,7 @@ Written 2026-12-10 so the first posting day is a checklist, not a decision. Ever
 ## Before the day
 
 - Done 12-13: the main film is on the channel **unlisted** (both files of the pair), its watch URL https://youtu.be/ta2GOOn0MfQ is in this kit's Science caption and in `youtube/main.md`.
-- The voice-over for this clip is recorded and muxed (`clip03_9x16.mp4` carries it; until then the file is silent, and a silent post with the burned-in text is still a valid post).
+- Done 12-13: the voice-over is recorded and muxed; `clip03_9x16.mp4` and `clip03_16x9.mp4` carry xian's first take (the silent cuts are kept as `clip03_*-silent.mp4`).
 - The Bluesky app password is in the private place, so Tessera can read replies from the first hour.
 
 ## Day 1 (same day, same clip)
