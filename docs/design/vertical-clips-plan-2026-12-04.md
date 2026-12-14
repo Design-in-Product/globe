@@ -49,14 +49,16 @@ Why this order works on screen, not only as a story: Release 1 is the footage wi
 
 Each ends on the same pointer in xian's words, so the series sounds like one person. The written pointer stays burned in throughout.
 
+**Revision 2026-12-13, after xian's first take of clip 3.** His take read 46 words in 15.2 s, three words a second; the footage lengths are in § 3 and `clips/clips.json`. Checked each script against its footage at that pace: 3 was written for the 5 s Rodinia clip and said "here's Rodinia" over today's Earth once the 20 s version was built (12-10), so it is rewritten below to follow the footage; 7 named the 66 Ma marker after it had passed, so its sentences are reordered; 2 ends with "snaps into focus" ten seconds before the footage reaches 1000 Ma, which the mix fixes by starting the voice later, no rewrite. The other six match. **Reading convention:** leave a clear one-second pause wherever a script shows " · ", and Tessera places each part on its own footage; the holds grow to fit (`HOLD_SEC`), nothing is re-rendered.
+
 **1 · One slow turn, 1.8 billion years ago** (about 50 words)
 > This is the Earth one point eight billion years ago. Or rather, it's every version of the Earth we think might be right, drawn on top of each other. Where the models agree, the land is solid. Where they don't, it's a haze. Watch what happens as we come forward in time.
 
 **2 · The blur is nine Earths** (about 70 words)
 > That blur isn't a rendering glitch. Before about a billion years ago, nobody knows exactly where the continents were, so this film draws nine published reconstructions at once and averages them. As we approach a billion years ago the evidence firms up, the nine agree, and the map snaps into focus. That's Rodinia, the first supercontinent we can draw with confidence. The full film runs from here straight through to today, at globe dot dinp dot x y z.
 
-**3 · Every supercontinent hides an ocean** (about 45 words)
-> When all the land gathers into one supercontinent, the other side of the planet is one ocean. So every time the film pauses on a supercontinent, the globe turns all the way round once, to show you the ocean nobody draws. Here's Rodinia, nine hundred million years ago.
+**3 · Every supercontinent hides an ocean** (about 55 words, three parts on three pieces of footage: Rodinia turn 5 s, Pangaea turn 5.5 s, today 3.4 s plus hold; revised 12-13, the first version pointed at Rodinia over today's Earth)
+> Rodinia, nine hundred million years ago. All the land on one side of the planet, one ocean on the other. · Pangaea, two hundred and fifty million years ago. Same thing: a supercontinent on one side, and the ocean nobody draws on the other. · And today, the Pacific. The globe turns all the way round at every pause in the film.
 
 **4 · Gondwana sat on the pole** (about 50 words)
 > Half a billion years ago most of the world's land sat over the south pole, in a supercontinent called Gondwana. Africa, South America, India, Australia, Antarctica, all one piece. We're looking up at it from underneath. Everything you know as the southern continents is in this one shape.
@@ -67,8 +69,8 @@ Each ends on the same pointer in xian's words, so the series sounds like one per
 **6 · The Atlantic opens** (about 55 words)
 > Pangaea doesn't last. Around two hundred million years ago a rift opens between what will be Africa and the Americas, and it unzips from the middle outward. That's the Atlantic Ocean being born. It's still opening today, at about the speed your fingernails grow. Slowed down here, because in the full film this takes eight seconds.
 
-**7 · India's run north** (about 60 words)
-> Watch India. It breaks off from Africa and Antarctica and heads north on its own, faster than any continent moves today, and slams into Asia. The crumple zone is the Himalaya, and it's still rising. The little marker you'll see pass is sixty-six million years ago, the asteroid that ended the dinosaurs, while India was mid-ocean.
+**7 · India's run north** (about 55 words; reordered 12-13 so the marker is named as it passes, about seven seconds in, and the collision comes last, on today's hold)
+> Watch India. It breaks off from Africa and Antarctica and heads north on its own, faster than any continent moves today. · The marker going by is sixty-six million years ago, the asteroid that ended the dinosaurs, while India was mid-ocean. · Then it slams into Asia. The crumple zone is the Himalaya, and it's still rising.
 
 **8 · Today, then four futures** (about 65 words)
 > This is today. The film doesn't stop here. Geologists have published four different futures, four possible next supercontinents, and nobody knows which is right. So the sequel draws all four at once. Dim where one scenario puts land, brighter where they agree. Then it visits each one alone. Two hundred and fifty million years from now, the Atlantic may close again.
