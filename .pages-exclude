@@ -17,6 +17,14 @@ tectonic_prequel_globe_v1.mp4
 tectonic_sequel_flat_v2.mp4
 tectonic_globe_v1 copy.mp4
 tectonic_globe.mp4
+# The YouTube upload films with music (2026-12-13): copies of the v8 / v3 films
+# with a CC0 bed muxed in, for upload only; the site plays the silent films.
+previews/social/youtube/music/tectonic_globe_v8-music.mp4
+previews/social/youtube/music/tectonic_flat_v8-music.mp4
+previews/social/youtube/music/tectonic_prequel_globe_v3-music.mp4
+previews/social/youtube/music/tectonic_prequel_v3-music.mp4
+previews/social/youtube/music/tectonic_sequel_globe_v3-music.mp4
+previews/social/youtube/music/tectonic_sequel_flat_v3-music.mp4
 # Raw plate-model inputs (GPlates .gpml / rotations), read by the render
 # scripts only; Explore loads scrubber_assets/.
 data/plate-models/

@@ -8,12 +8,14 @@ Each film is a pair, globe first, flat second, in one playlist per film (flat pa
 
 | # | file | playlist | draft |
 |---|---|---|---|
-| 1 | `tectonic_globe_v8.mp4` | Main film | `main.md`, title (globe) |
-| 2 | `tectonic_flat_v8.mp4` | Main film | `main.md`, title (flat companion) |
-| 3 | `tectonic_prequel_globe_v3.mp4` | Prequel | `prequel.md`, title (globe) |
-| 4 | `tectonic_prequel_v3.mp4` | Prequel | `prequel.md`, title (flat companion) |
-| 5 | `tectonic_sequel_globe_v3.mp4` | Sequel | `sequel.md`, title (globe) |
-| 6 | `tectonic_sequel_flat_v3.mp4` | Sequel | `sequel.md`, title (flat companion) |
+| 1 | `tectonic_globe_v8-music.mp4` | Main film | `main.md`, title (globe) |
+| 2 | `tectonic_flat_v8-music.mp4` | Main film | `main.md`, title (flat companion) |
+| 3 | `tectonic_prequel_globe_v3-music.mp4` | Prequel | `prequel.md`, title (globe) |
+| 4 | `tectonic_prequel_v3-music.mp4` | Prequel | `prequel.md`, title (flat companion) |
+| 5 | `tectonic_sequel_globe_v3-music.mp4` | Sequel | `sequel.md`, title (globe) |
+| 6 | `tectonic_sequel_flat_v3-music.mp4` | Sequel | `sequel.md`, title (flat companion) |
+
+**Since 2026-12-13 the upload files carry music** (xian's choice, 12-13: Borodin for the main film, Suk for the prequel, Brahms for the sequel, the same excerpt on the globe and flat cuts of a film). They are the silent root films with a CC0 recording muxed in, video stream untouched, in `previews/social/youtube/music/` (in the repo, listed in `.pages-exclude`, so not served on the site; on Amber open the folder in Finder, or download from https://github.com/Design-in-Product/globe/tree/main/previews/social/youtube/music). Sources, excerpts and loudness are in `music/README.md`. The site keeps playing the silent root films until xian says otherwise.
 
 ## Per upload
 
@@ -22,16 +24,16 @@ Each film is a pair, globe first, flat second, in one playlist per film (flat pa
 3. Thumbnail: skip for now (YouTube picks a frame; a still from `previews/` can replace it later).
 4. Playlist: create the film's playlist on the first upload of the pair ("Tectonic Globe — main film", "— the prequel", "— the sequel"), add the second to it.
 5. Audience: **not made for kids**. Age restriction: none.
-6. "Show more": tags from the draft's "Tags" line; language English; licence "Standard YouTube licence" (the CC BY line in the description states the media licence; YouTube's own Creative Commons option is CC BY too, and is fine if offered); category Education; comments on.
+6. "Show more": tags from the draft's "Tags" line; language English; licence "Standard YouTube licence" (the CC BY line in the description states the media licence; YouTube's own Creative Commons option is CC BY too, and is fine if offered); category Education, type **Concept overview**, the Problems box and the academic fields empty; "AI use" **No** (the films are renders of published reconstructions, none of the four listed cases); comments on.
 7. Visibility: **Unlisted**. Save.
-8. After processing finishes: post the draft's "Pinned comment" as the first comment and pin it.
+8. After processing finishes: post the draft's "Pinned comment" as the first comment and pin it. Pinning needs the channel verified (xian submitted the identity check 12-13; YouTube says up to 24 h), so on a fresh channel the pin may wait a day.
 
 Each pair's playlist order: globe first, flat second.
 
 ## What stays for the release days
 
 - Flip main (1 and 2) to **Public** the day Release 1's first clip posts; prequel with Release 2; sequel with Release 3. Shorts link to the long film in their descriptions (each kit's captions file says which).
-- Audio: the films are silent. Whether they get a music bed or a narration is an open decision (xian, 12-10); see the Audio note below once settled. Nothing about audio blocks the unlisted uploads: an audio track or a music bed can be added to an uploaded video without re-uploading, and a narration re-upload later would be a new video only if YouTube's editor cannot take it.
+- Audio: settled 12-13, a public-domain music bed muxed into the upload files (table above). A narration for the full films stays a later version, not a gate. A music change means a new upload and a new watch URL, so settle the music before any URL goes into a posted Short.
 
 ## If a Cowork agent does this
 

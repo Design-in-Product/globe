@@ -31,3 +31,4 @@ gplately.log
 
 # Pages staging folder (CI builds it in the checkout; local runs use tmp)
 _site/
+music-cache/
