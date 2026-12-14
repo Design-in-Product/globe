@@ -23,7 +23,9 @@
 # run_checks ends with a sentinel the verdict requires.
 set -uo pipefail
 ts() { TZ=America/Los_Angeles date "+%F %T %Z"; }
-cd "$(git rev-parse --show-toplevel)"
+# The repo is the one this script lives in, not the caller's cwd (the atlas twin, run from this
+# checkout on 2026-12-13, read this tree and reported 4 NOT OK for a globe sha).
+cd "$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && git rev-parse --show-toplevel)"
 # The failure labels the VERDICT counts, one per line (brief 11-20, Klatch
 # unit-486: a label that is a substring of another — GUARDED inside UNGUARDED —
 # lets a stable reader pick up the wrong row). Kept as a list so the pairwise
