@@ -1,6 +1,6 @@
 # Clip 03 — Every supercontinent hides an ocean
 
-**Voiced 2026-12-13, take 2** of the revised § 4 script (three parts, plan v2 § 4 revision 12-13). `clip03_voiceover.m4a` is xian's take trimmed to 0.3 s before the first word and 0.5 s after the last (25.1 s, −16 LUFS in the mix), its own pauses kept. `scripts/fit_clip_to_voice.py` slows each piece of footage to its spoken part instead of cutting the voice: the Rodinia turn runs 8.1 s (×1.6), the Pangaea turn 13.0 s (×2.4), today's hold 3.7 s, then the 3 s end card: `clip03_9x16.mp4` 27.8 s; `clip03_16x9.mp4` the same without the end card, 24.8 s. The silent cuts are kept as `clip03_*-silent.mp4`; take 1 (the first script) is superseded.
+**Voiced 2026-12-13, take 2** of the revised § 4 script (three parts, plan v2 § 4 revision 12-13). `clip03_voiceover.m4a` is xian's take trimmed to 0.3 s before the first word and 0.5 s after the last (25.1 s, −16 LUFS in the mix), its own pauses kept. `scripts/fit_clip_to_voice.py` slows each piece of footage to its spoken part instead of cutting the voice: the Rodinia turn runs 8.1 s (×1.6), the Pangaea turn 12.2 s (×2.2), then today's full turn at 1.0× (5.5 s; since 12-13 evening the kit carries the whole present-day turn, segments 07b + 07c, so the Pacific passes at its midpoint when the words name it), then the 3 s end card: `clip03_9x16.mp4` 28.8 s; `clip03_16x9.mp4` the same without the end card, 25.8 s. The silent cuts are kept as `clip03_*-silent.mp4`; take 1 (the first script) is superseded.
 
 ## Captions (each ends in the URL)
 

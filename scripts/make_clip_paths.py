@@ -46,6 +46,9 @@ CLIPS = [
     dict(id="06", release=1, title="The Atlantic opens", film="main", start=94.3, end=102.6, speed=0.6, aim=(10.0, -30.0)),
     dict(id="07", release=1, title="India's run north, to today", film="main", start=102.6, end=106.5, speed=0.4, aim=(0.0, 75.0)),
     dict(id="07b", release=1, title="India's run north, to today (present-day hold tail)", film="main", start=108.6, end=112.0, speed=1.0, aim=None),
+    # 07c (2026-12-13): the rest of the present-day turn, so kit 03 can end on the Pacific when xian's
+    # third part names it (the turn is frames 2606-2737 of the main path; 07b stops at 2687 over Asia).
+    dict(id="07c", release=1, title="Present-day turn, second half (kit 03 tail)", film="main", start=112.0, end=114.1, speed=1.0, aim=None),
     dict(id="01", release=2, title="One slow turn, 1.8 billion years ago", film="prequel", start=0.0, end=5.5, speed=1.0, aim=None),
     dict(id="01b", release=2, title="One slow turn (drift at 2x)", film="prequel", start=5.5, end=25.0, speed=2.0, aim=None),
     # Clip 2's re-aim, measured 2026-12-09 on the cobalt-brass ramp textures (land weight = red channel,
