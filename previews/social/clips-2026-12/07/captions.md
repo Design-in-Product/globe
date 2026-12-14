@@ -8,7 +8,7 @@ Kit written 2026-12-09 on xian's yes to the social strategy (`docs/design/social
 
 **Story (Instagram):** A hundred million years ago India had broken away from Gondwana and was heading north across an ocean faster than any large continent moves today. Fifty million years ago it reached Asia; the collision is still pushing the Himalaya up. The clip ends on the Earth as it is now. globe.dinp.xyz
 
-**Science (YouTube Short description):** India's northward drift, 101 to 51 Ma, from the Merdith et al. 2021 reconstruction, ending on a present-day hold. The Indian plate's speed in this interval is among the fastest recorded for a continental plate; its collision with Eurasia begins near the end of the clip. Main film: 1,001 frames, one per million years. Full film with chapters here; globe.dinp.xyz/explore/ to scrub. globe.dinp.xyz
+**Science (YouTube Short description):** India's northward drift, 101 to 51 Ma, from the Merdith et al. 2021 reconstruction, ending on a present-day hold. The Indian plate's speed in this interval is among the fastest recorded for a continental plate; its collision with Eurasia begins near the end of the clip. Main film: 1,001 frames, one per million years. Full film with chapters: https://youtu.be/ta2GOOn0MfQ; globe.dinp.xyz/explore/ to scrub. globe.dinp.xyz
 
 **Day after (Bluesky, Mastodon; 16:9 cut):** India was an island, and it was in a hurry. 100 to 50 million years ago it crossed an ocean and hit Asia. The Himalaya are the crumple zone. Then: today. globe.dinp.xyz Full films and a scrubber over 1.8 billion years at the link.
 

@@ -8,7 +8,7 @@ Kit written 2026-12-09 on xian's yes to the social strategy (`docs/design/social
 
 **Story (Instagram):** Every continent you know is in this clip, moving. Between 350 and 200 million years ago they converged into one: Pangaea, the supercontinent the dinosaurs were born on. The clock in the corner is real time at a million years per frame. globe.dinp.xyz
 
-**Science (YouTube Short description):** Assembly of Pangaea, 350 to 201 Ma (Carboniferous to the end of the Triassic), from the Merdith et al. 2021 reconstruction. Gondwana and the northern continents converge, and the single landmass is complete by the late Permian. Main film: 1,001 frames, one per million years, 1000 Ma to today. Full film with chapters here; globe.dinp.xyz/explore/ to scrub. globe.dinp.xyz
+**Science (YouTube Short description):** Assembly of Pangaea, 350 to 201 Ma (Carboniferous to the end of the Triassic), from the Merdith et al. 2021 reconstruction. Gondwana and the northern continents converge, and the single landmass is complete by the late Permian. Main film: 1,001 frames, one per million years, 1000 Ma to today. Full film with chapters: https://youtu.be/ta2GOOn0MfQ; globe.dinp.xyz/explore/ to scrub. globe.dinp.xyz
 
 **Day after (Bluesky, Mastodon; 16:9 cut):** Watch a supercontinent form. 350 to 200 million years ago the continents collide into Pangaea. 23 seconds, 150 million years. globe.dinp.xyz Full films and a scrubber over 1.8 billion years at the link.
 

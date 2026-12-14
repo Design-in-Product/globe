@@ -8,7 +8,7 @@ Kit written 2026-12-09 on xian's yes to the social strategy (`docs/design/social
 
 **Story (Instagram):** Half a billion years ago the land that is now Africa, South America, India, Antarctica and Australia was one continent, Gondwana, and it sat over the South Pole. This clip looks up at it from beneath the planet. The clock runs 551 to 476 million years ago. globe.dinp.xyz
 
-**Science (YouTube Short description):** Gondwana over the south polar region, 551 to 476 Ma (Cambrian into Ordovician) in the Merdith et al. 2021 reconstruction, viewed from below the pole. The camera is fixed; the motion is the plates. Main film: 1,001 frames, one per million years. Full film with chapters on this channel; globe.dinp.xyz/explore/ to scrub it. globe.dinp.xyz
+**Science (YouTube Short description):** Gondwana over the south polar region, 551 to 476 Ma (Cambrian into Ordovician) in the Merdith et al. 2021 reconstruction, viewed from below the pole. The camera is fixed; the motion is the plates. Main film: 1,001 frames, one per million years. Full film with chapters: https://youtu.be/ta2GOOn0MfQ; globe.dinp.xyz/explore/ to scrub it. globe.dinp.xyz
 
 **Day after (Bluesky, Mastodon; 16:9 cut):** Gondwana sat on the South Pole. Watch Africa, South America, India, Antarctica and Australia drift as one block, 550 to 475 million years ago, seen from below. globe.dinp.xyz Full films and a scrubber over 1.8 billion years at the link.
 

@@ -4,7 +4,7 @@
 **Title (flat companion):** Tectonic Globe: one billion years of continental drift, Rodinia to today (flat map)
 **Files:** `tectonic_globe_v8.mp4` (globe), `tectonic_flat_v8.mp4` (flat); both 1920×1080, 24 fps; duration 114.1 s by the camera path.
 **Playlist:** one per film, globe first, flat second (flat parity).
-**First upload (silent, 12-13):** https://www.youtube.com/watch?v=r4N8p2NfbDY in playlist https://www.youtube.com/playlist?list=PLas5SeA49a8I, unlisted, by xian. To be replaced by the `-music` file; the URL that goes into the Shorts is the replacement's.
+**On YouTube (unlisted, uploaded by xian 12-13, the `-music` files):** globe https://youtu.be/ta2GOOn0MfQ, flat https://youtu.be/6Gnr699IHIQ. Titles read back by oEmbed match this draft. (A first silent upload the same day was deleted.) Comments and pins pending his channel verification.
 
 ## Description
 

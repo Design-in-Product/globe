@@ -8,7 +8,7 @@ Kit written 2026-12-09 on xian's yes to the social strategy (`docs/design/social
 
 **Story (Instagram):** Pangaea does not last. From 200 to 100 million years ago it splits and the gap fills with a new ocean, the Atlantic, first between North America and Africa, then down between South America and Africa. Europe and the Americas have been drifting apart ever since. globe.dinp.xyz
 
-**Science (YouTube Short description):** Break-up of Pangaea and opening of the Atlantic, 200 to 101 Ma (Jurassic to mid-Cretaceous), in the Merdith et al. 2021 reconstruction: the central Atlantic first, the South Atlantic later. Main film: 1,001 frames, one per million years. Full film with chapters here; globe.dinp.xyz/explore/ to scrub. globe.dinp.xyz
+**Science (YouTube Short description):** Break-up of Pangaea and opening of the Atlantic, 200 to 101 Ma (Jurassic to mid-Cretaceous), in the Merdith et al. 2021 reconstruction: the central Atlantic first, the South Atlantic later. Main film: 1,001 frames, one per million years. Full film with chapters: https://youtu.be/ta2GOOn0MfQ; globe.dinp.xyz/explore/ to scrub. globe.dinp.xyz
 
 **Day after (Bluesky, Mastodon; 16:9 cut):** The Atlantic is young. 200 million years ago it did not exist. Watch it open. globe.dinp.xyz Full films and a scrubber over 1.8 billion years at the link.
 

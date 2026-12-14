@@ -4,6 +4,7 @@
 **Title (flat companion):** Tectonic Globe, the sequel: today to 250 million years ahead, four futures superposed (flat map)
 **Files:** `tectonic_sequel_globe_v3.mp4` (globe), `tectonic_sequel_flat_v3.mp4` (flat); both 1920×1080, 24 fps; duration 74.8 s by the camera path.
 **Playlist:** one per film, globe first, flat second (flat parity).
+**On YouTube (unlisted, uploaded by xian 12-13, the `-music` files):** globe https://youtu.be/WooN5NzgJAI, flat https://youtu.be/tIvTOEiARd0. Titles read back by oEmbed match this draft.
 
 ## Description
 

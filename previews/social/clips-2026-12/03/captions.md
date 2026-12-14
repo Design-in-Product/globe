@@ -8,7 +8,7 @@ Kit written 2026-12-09 on xian's yes to the social strategy (`docs/design/social
 
 **Story (Instagram):** Spin the Earth 900 million years ago and you find all the land in one place, Rodinia, with a single ocean wrapped around the rest of the globe. Every supercontinent in Earth's history has hidden an ocean like this on its far side. Watch where the camera goes when the land runs out. globe.dinp.xyz
 
-**Science (YouTube Short description):** Rodinia at about 900 Ma, from the Merdith et al. 2021 plate reconstruction, rendered as a 3D globe. A supercontinent on one hemisphere implies a superocean on the other; the camera orbit at the hold shows both. Main film: 1,001 frames, one per million years, 1000 Ma to today. Full film with chapters on this channel; scrub it yourself at globe.dinp.xyz/explore/. globe.dinp.xyz
+**Science (YouTube Short description):** Rodinia at about 900 Ma, from the Merdith et al. 2021 plate reconstruction, rendered as a 3D globe. A supercontinent on one hemisphere implies a superocean on the other; the camera orbit at the hold shows both. Main film: 1,001 frames, one per million years, 1000 Ma to today. Full film with chapters: https://youtu.be/ta2GOOn0MfQ; scrub it yourself at globe.dinp.xyz/explore/. globe.dinp.xyz
 
 **Day after (Bluesky, Mastodon; 16:9 cut):** One supercontinent means one ocean. This is Rodinia, 900 million years ago: every continent on one side of the planet, and nothing but water on the other. globe.dinp.xyz Full films and a scrubber over 1.8 billion years at the link.
 

@@ -4,6 +4,7 @@
 **Title (flat companion):** Tectonic Globe, the prequel: 1.8 billion years ago to Rodinia, nine Earths at once (flat map)
 **Files:** `tectonic_prequel_globe_v3.mp4` (globe), `tectonic_prequel_v3.mp4` (flat); both 1920×1080, 24 fps; duration 96.6 s by the camera path.
 **Playlist:** one per film, globe first, flat second (flat parity).
+**On YouTube (unlisted, uploaded by xian 12-13, the `-music` files):** globe https://youtu.be/XgRIfdlkH60, flat https://youtu.be/_1kqDK5yqnM. Titles read back by oEmbed match this draft.
 
 ## Description
 

@@ -1,5 +1,7 @@
 # YouTube upload runbook — the six full films, unlisted first
 
+**Done 2026-12-13 by xian:** all six up, unlisted, with music; the watch URLs are in each draft (`main.md`, `prequel.md`, `sequel.md`) and in the nine kits' Short descriptions. Left: the pinned comments, once his channel verification clears. The rest of this page is the record of how, for a re-upload.
+
 Written 2026-12-10 for xian, or for a Cowork agent working in his signed-in browser under his eye (his question that morning). Plan v2 § 8: the three films go up **unlisted** ahead of time and are flipped to public on the day each release's first clip posts. Nothing here is done by Tessera; the channel is xian's.
 
 ## The six uploads, in this order
