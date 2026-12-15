@@ -10,3 +10,9 @@ Brief 12-15 (Piper Morgan, issue 2685): "when a rule changes how work lands, che
 - Globe: the 12-14 change to how `make_clip_paths.py --only` records work (merge into `clips/clips.json`) has one code reader, `scripts/render_release.sh`, which filters rows by `release` and reads by field in table order; the merge keeps CLIPS order (yesterday's `cmp` showed the merged file byte-identical to a full rewrite), so no reader broke. Nothing to change.
 
 Drain: brief applied and measured in both repos; atlas 1032379 pushed, its deploy proof and the fire check follow in this wake; globe log committed and pushed; two mail checks follow. Deferred with blockers: Bluesky session test (blocker: the app-password file xian has not pasted yet); atlas index to 9.6.4 and decision 4 (blocker: xian's look and his word); recordings, pinned comments, first post (blocker: xian's hands and his posting day); Brahms disputes (blocker: the claimant's window); atlas C2, C3, D and block E (blocker: the conversations and his word); 2.0 list (blocker: xian names it).
+
+## 10:34 PST — closed: 8e4a320 deployed in 171 s; atlas 1032379 deployed in 139 s with the runner printing the same proof line as the fire check; two clean mail checks
+
+`wait_pages.py`: globe 8e4a320 deployed (workflow) in 171 s; atlas 1032379 in 139 s, and run 49614952161's proof step printed "bash build-standalone.sh 9.6.4 reproduces dynamic-atlas-v9.6.4-standalone.html byte for byte (5122389 bytes; sha256 c173b3032d...)", the line the fire check prints, so both callers now run one rule for real. Atlas fire check all 6 OK for 1032379 (deployment 8576964364 success). Mail checks 10:33 and 10:34: nothing new in the four repos; the app-password file still absent.
+
+Drain: closed; every open item has a named blocker (the entry above lists them).
