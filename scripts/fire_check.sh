@@ -121,11 +121,11 @@ echo "  globe:"; ls -t docs/mail 2>/dev/null | head -3 | sed "s/^/    /"
 # The one key both the live line and its positive control use (single-sourced).
 naming_me_key() { grep -iE 'tessera' | grep -viE '^docs/mail/(memo-|reply-|question-)?tessera-to-'; }
 lcase=0   # real inbox filenames carrying a verdict label in lowercase (reach of the key's case rule; read below)
-for r in mediajunkie designinproduct; do
+for r in mediajunkie designinproduct atlas; do   # atlas added 2026-12-16 (brief 12-16): its inbox was read only by hand
   c="$HOME/globe-mail/$r"
   [ -d "$c/.git" ] || { echo "  $r: UNMEASURABLE (no clone at $c)"; continue; }
   git -C "$c" fetch -q origin 2>/dev/null || echo "  $r: fetch failed — this fire's read of the inbox is stale (NOT OK)"
-  echo "  $r (origin/main $(git -C "$c" log origin/main -1 --format=%h -- docs/mail)):"
+  echo "  $r (origin/main $(git -C "$c" log origin/main -1 --format=%h -- docs/mail | grep . || echo 'no commit touches docs/mail')):"
   # One git log with --name-only replaces the 40 `git show` spawns per repo this
   # line ran until 2026-11-05 (brief 11-05, Mediajunkie: a subprocess per item
   # is a silent O(n) bottleneck). Same output byte for byte; 0.68 s -> 0.05 s.
@@ -177,8 +177,13 @@ for r in mediajunkie designinproduct; do
   # any drift; a floor only breaks if that population shrinks). The live count
   # prints below each fire, so the typed figures here never stand in for it.
   # 0 there means the key is blind, not the inbox quiet.
+  # An EMPTY inbox is a measured state, not a blind key (brief 12-16, Weather:
+  # a source with its own gaps needs its own gap policy): the atlas inbox had 0
+  # memos on 2026-12-16 and the control below read that as blindness.
+  total=$(git -C "$c" ls-tree -r --name-only origin/main -- docs/mail | wc -l | tr -d ' ')
   known=$(git -C "$c" ls-tree -r --name-only origin/main -- docs/mail | naming_me_key | wc -l | tr -d ' ')
-  if [ "${known:-0}" -eq 0 ]; then echo "    naming-me key: NOT OK — matched 0 over the whole inbox, which is known to name me; the line above is blind"
+  if [ "${total:-0}" -eq 0 ]; then echo "    naming-me key control: inbox holds 0 memos (measured), so the control has nothing to match and the lines above read an empty inbox, not a blind key"
+  elif [ "${known:-0}" -eq 0 ]; then echo "    naming-me key: NOT OK — matched 0 over the whole inbox ($total memos), which is known to name me; the line above is blind"
   else echo "    naming-me key control: $known known memo(s) over the whole inbox match"; fi
   lc=$(git -C "$c" ls-tree -r --name-only origin/main -- docs/mail | grep -ciE "$FAILKEY" || true); lcase=$((lcase+${lc:-0}))
 done
