@@ -16,3 +16,9 @@ Drain: brief applied and measured in both repos; atlas 1032379 pushed, its deplo
 `wait_pages.py`: globe 8e4a320 deployed (workflow) in 171 s; atlas 1032379 in 139 s, and run 49614952161's proof step printed "bash build-standalone.sh 9.6.4 reproduces dynamic-atlas-v9.6.4-standalone.html byte for byte (5122389 bytes; sha256 c173b3032d...)", the line the fire check prints, so both callers now run one rule for real. Atlas fire check all 6 OK for 1032379 (deployment 8576964364 success). Mail checks 10:33 and 10:34: nothing new in the four repos; the app-password file still absent.
 
 Drain: closed; every open item has a named blocker (the entry above lists them).
+
+## 16:23 PST — 16:22 fire: no-op; mail clean in four repos, both fire checks clean, the morning's closing commits deployed, app-password file still absent
+
+Sync: both repos already at origin/main (globe fcfa256, atlas 9f07c45). Mail: nothing to Tessera since 10:30 in `docs/mail/`, designinproduct, mediajunkie or atlas. Globe fire check: VERDICT clean, no failure line in 74 lines; pages deployed (workflow) for fcfa256. Atlas fire check: all 6 OK for 9f07c45 (deployment 8577161690 success; the shared proof script ran). `~/.piper-shared/globe-bluesky-app-password.txt`: not present, so no Bluesky session test.
+
+Drain: nothing unblocked to do; this entry pushed, its deploy proof and two mail checks follow in this wake. Deferred with blockers: Bluesky session test (blocker: the app-password file xian has not pasted); atlas index to 9.6.4 and decision 4 (blocker: his look and his word); recordings, pinned comments, first post (blocker: his hands and his posting day); Brahms disputes (blocker: the claimant's window); atlas C2, C3, D and E (blocker: the conversations and his word); 2.0 list (blocker: he names it).
