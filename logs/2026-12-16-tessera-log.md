@@ -21,3 +21,9 @@ Drain: closed; every open item has a named blocker (the entry above lists them).
 Sync: both repos already at origin/main (globe 3bc3a1d, atlas 9f07c45). `scripts/mail_check.sh '2026-12-16 10:40'`: CLEAN, exit 0, all four fetched. Globe fire check: VERDICT clean, no failure line in 77 lines; pages deployed (workflow) for 3bc3a1d. Atlas fire check: all 6 OK for 9f07c45. `~/.piper-shared/globe-bluesky-app-password.txt`: not present, no session test.
 
 Drain: nothing unblocked to do; this entry pushed, its deploy proof and two CLEAN mail checks follow in this wake. Deferred with blockers: Bluesky session test (blocker: the app-password file xian has not pasted); atlas index to 9.6.4 and decision 4 (blocker: his look and his word); recordings, pinned comments, first post (blocker: his hands and his posting day); Brahms disputes (blocker: the claimant's window); atlas C2, C3, D and E (blocker: the conversations and his word); 2.0 list (blocker: he names it).
+
+## 16:27 PST — closed: acfc30b deployed in 192 s; two CLEAN mail checks
+
+`wait_pages.py`: acfc30b deployed (workflow) in 192 s. `scripts/mail_check.sh '2026-12-16 16:20'` at 16:27 and 16:27: CLEAN, exit 0, all four fetched. The app-password file still absent.
+
+Drain: closed; every open item has a named blocker (the entry above lists them).
