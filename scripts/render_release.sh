@@ -40,6 +40,14 @@ repo=$(cd "$(dirname "$0")/.." && pwd)
 GR="${GLOBE_RENDER:-$HOME/globe-render}"
 REL="${1:-}"; DRY=0; LAND=0
 for arg in "${@:2}"; do case "$arg" in --dry-run) DRY=1;; --landscape-only) LAND=1;; *) echo "render_release: unknown option $arg" >&2; exit 1;; esac; done
+# The 16:9 join writes hidden part files and a list into $out and removes them
+# only after a successful join; a failed trim or join exited with them left in
+# previews/social/ (untracked, not ignored, one `git add -A` from the public
+# repo). Brief 12-17 (Piper Morgan): the dry run stops before these writes, so
+# no dry run could show them. The trap removes the current kit's parts on ANY
+# exit; a completed kit has already removed its own.
+cleanup_parts() { [ -n "${out:-}" ] && rm -f "$out"/.clip*_16x9_part*.mp4 "$out"/.clip*_16x9_parts.txt; return 0; }
+trap cleanup_parts EXIT
 [[ "$REL" =~ ^[0-9]+$ ]] || { sed -n 2,12p "$0" | sed 's/^# \{0,1\}//' >&2; exit 1; }
 mkdir -p "$GR/clips"
 LOG="$GR/clips/release$REL.log"
