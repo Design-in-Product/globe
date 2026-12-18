@@ -270,8 +270,14 @@ llms_body=$(mktemp "${TMPDIR:-/tmp}/fire_llms.XXXXXX")
 lcode=$(http_code https://globe.dinp.xyz/llms.txt "$llms_body")
 lsum_live=$(shasum -a 256 < "$llms_body" | cut -c1-12); rm -f "$llms_body"
 lsum_tree=$(shasum -a 256 < llms.txt 2>/dev/null | cut -c1-12)
-lctl=$(http_code https://globe.dinp.xyz/llms-control-missing.txt /dev/null)
-if [ "$lctl" = 200 ]; then echo "  live /llms.txt: control path that does not exist answered 200 — the edge soft-404s, this read is blind (NOT OK)"
+# The control's value is a literal here, so the corpus it is read against is
+# checked for it first (brief 12-18, Klatch: a negative control works only if
+# its value exists nowhere the instrument can see): a tracked file at that path
+# would make the 200 a true answer and the soft-404 read blind.
+lctl_path=llms-control-missing.txt
+lctl=$(http_code "https://globe.dinp.xyz/$lctl_path" /dev/null)
+if git ls-files --error-unmatch "$lctl_path" >/dev/null 2>&1; then echo "  live /llms.txt: the control path $lctl_path is a tracked file — the negative control is contaminated and the soft-404 read is blind (NOT OK)"
+elif [ "$lctl" = 200 ]; then echo "  live /llms.txt: control path that does not exist answered 200 — the edge soft-404s, this read is blind (NOT OK)"
 elif [ ! -f llms.txt ]; then echo "  live /llms.txt: no llms.txt in the tree — moved or deleted without this check following (NOT OK)"
 elif [ "$lcode" != 200 ]; then echo "  live /llms.txt: $lcode (NOT OK)"
 elif [ "$lsum_live" != "$lsum_tree" ]; then echo "  live /llms.txt: 200 but sha $lsum_live differs from the tree's $lsum_tree — a deploy in flight, or a stale edge (NOT OK)"
@@ -358,8 +364,12 @@ for d in "$(date -v-1d +%F)" "$(date +%F)"; do for hm in 10:22 16:22; do
   [ "$fe" -le $((now_e - 3600)) ] && [ "$fe" -ge $((now_e - 86400)) ] || continue
   due=$((due+1)); fire_logged "$d" "$hm" || missing="$missing $d $hm;"
 done; done
-fire_logged 2000-01-01 10:22; fctl=$?
-if [ "$fctl" != 1 ]; then echo "  scheduled fires: reader control returned $fctl for a date with no log, expected 1 — the missing-entry check is blind (NOT OK)"
+# The control date is a literal; the corpus (logs/) is checked for it first
+# (brief 12-18): a log file for that date would make "missing" a false read.
+fctl_date=2000-01-01
+fire_logged "$fctl_date" 10:22; fctl=$?
+if [ -e "logs/$fctl_date-tessera-log.md" ]; then echo "  scheduled fires: a log exists for the control date $fctl_date — the negative control is contaminated and the missing-entry check is blind (NOT OK)"
+elif [ "$fctl" != 1 ]; then echo "  scheduled fires: reader control returned $fctl for a date with no log, expected 1 — the missing-entry check is blind (NOT OK)"
 elif [ "$due" -eq 0 ]; then echo "  scheduled fires: 0 due in the last 24 h — with two fires a day at least one is always due, so the schedule reader is blind (NOT OK)"
 elif [ -n "$missing" ]; then echo "  scheduled fires: $due due in the last 24 h, no log entry within 3 h of:$missing — a fire that writes nothing may be stopped at a prompt (NOT OK)"
 else echo "  scheduled fires: $due due in the last 24 h, each has a log entry within 3 h (control: date with no log reads missing, 1)"; fi
