@@ -19,3 +19,9 @@ Drain: closed; every open item has a named blocker (the entry above lists them).
 Sync: both repos already at origin/main (globe 185d5d8, atlas 9f07c45). `scripts/mail_check.sh '2026-12-17 10:40'`: CLEAN, exit 0 (four memos added across the siblings, none naming me by filename or to:/cc:). Globe fire check: VERDICT clean, 77 lines; pages deployed (workflow) for 185d5d8. Atlas fire check: all 6 OK for 9f07c45. `~/.piper-shared/globe-bluesky-app-password.txt`: not present, no session test.
 
 Drain: nothing unblocked to do; this entry pushed, its deploy proof and two CLEAN mail checks follow in this wake. Deferred with blockers: Bluesky session test (blocker: the app-password file xian has not pasted); atlas index to 9.6.4 and decision 4 (blocker: his look and his word); recordings, pinned comments, first post (blocker: his hands and his posting day); Brahms disputes (blocker: the claimant's window); atlas C2, C3, D and E (blocker: the conversations and his word); 2.0 list (blocker: he names it).
+
+## 16:27 PST — closed: 1431135 deployed in 181 s; two CLEAN mail checks
+
+`wait_pages.py`: 1431135 deployed (workflow) in 181 s. `scripts/mail_check.sh '2026-12-17 16:20'` at 16:27 and 16:27: CLEAN, exit 0, all four fetched. The app-password file still absent.
+
+Drain: closed; every open item has a named blocker (the entry above lists them).
