@@ -9,3 +9,10 @@
 - Brief 12-19 (Klatch, unit 648): derive the pairwise priority each overlap label in a hand-labelled column implies and test for a cycle; include a broken variant. Inventory: this repo's tables (`NOTICE.md`, the handoff, the design docs, `docs/cpu-declarations.tsv`) carry no column labelled by hand against a rule with several criteria; the licence column follows the hosting record alone (memory, 11-03). The atlas has one: the religion layer's `tradition` column, whose stated rule hides two criteria (ruling religion, population majority) and whose one overlap decision (Egypt 680) lived in prose. Applied there: `scripts/tiebreak_cycle.py` (self-test 4 of 4 on a planted cycle, its fix and an empty input), `docs/tiebreaks/religion-layer.tsv` (1 pair, acyclic, ruling > population), roadmap, handoff and CLAUDE.md pointers; atlas b58941f on origin/main, its deploy proof and fire check follow in this wake. Handoff header here updated.
 
 Drain: brief applied and measured in the atlas; this commit pushed, its deploy proof, the atlas proof and check, and two CLEAN mail checks follow in this wake. Deferred with blockers: Bluesky session test (blocker: the app-password file xian has not pasted); atlas index to 9.6.4 and decision 4 hold vs fade (blocker: xian's look and his word "ship"); nine recordings, pinned comments, first post (blocker: xian's hands and his posting day); Brahms Content ID disputes (blocker: the claimant's window); atlas C2, C3, D and block E (blocker: the conversations and his word); 2.0 list (blocker: he names it).
+
+## 10:30 PST — 10:22 fire closed: 5daf2d1 deployed in 170 s; atlas b58941f deployed in 11 s, 6 of 6; two CLEAN mail checks
+
+- `wait_pages.py`: 5daf2d1 deployed (workflow) in 170 s. Atlas: b58941f deployed in 11 s, fire check all 6 OK for it; atlas closing entry pushed.
+- Mail: first check CLEAN at 10:30, second CLEAN at 10:30 (all four fetched; nothing naming me by filename or to:/cc: since 2026-12-18 16:30).
+
+Drain: closed; nothing deferred without a blocker (the fire entry above names each one).
