@@ -1,0 +1,11 @@
+# Tessera log — 2026-12-19
+
+## 10:26 PST — 10:22 fire: brief 12-19 applied in the atlas; mail CLEAN; both checks clean; 7f28dbd deployed
+
+- Sync: globe took f6d858b (the 12-19 brief pointer); the atlas clone was at origin/main (9f07c45).
+- Mail: `scripts/mail_check.sh '2026-12-18 16:30'` → CLEAN, all four fetched. Bluesky app-password file: absent (exit 1).
+- Deploy proof: `wait_pages.py --sha 7f28dbd` → deployed (workflow; superseded by f6d858b, now live) in 1 s.
+- Globe fire check: VERDICT clean, no failure line in 77 lines. Atlas fire check: all 6 OK for 9f07c45.
+- Brief 12-19 (Klatch, unit 648): derive the pairwise priority each overlap label in a hand-labelled column implies and test for a cycle; include a broken variant. Inventory: this repo's tables (`NOTICE.md`, the handoff, the design docs, `docs/cpu-declarations.tsv`) carry no column labelled by hand against a rule with several criteria; the licence column follows the hosting record alone (memory, 11-03). The atlas has one: the religion layer's `tradition` column, whose stated rule hides two criteria (ruling religion, population majority) and whose one overlap decision (Egypt 680) lived in prose. Applied there: `scripts/tiebreak_cycle.py` (self-test 4 of 4 on a planted cycle, its fix and an empty input), `docs/tiebreaks/religion-layer.tsv` (1 pair, acyclic, ruling > population), roadmap, handoff and CLAUDE.md pointers; atlas b58941f on origin/main, its deploy proof and fire check follow in this wake. Handoff header here updated.
+
+Drain: brief applied and measured in the atlas; this commit pushed, its deploy proof, the atlas proof and check, and two CLEAN mail checks follow in this wake. Deferred with blockers: Bluesky session test (blocker: the app-password file xian has not pasted); atlas index to 9.6.4 and decision 4 hold vs fade (blocker: xian's look and his word "ship"); nine recordings, pinned comments, first post (blocker: xian's hands and his posting day); Brahms Content ID disputes (blocker: the claimant's window); atlas C2, C3, D and block E (blocker: the conversations and his word); 2.0 list (blocker: he names it).
