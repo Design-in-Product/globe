@@ -23,3 +23,10 @@ Drain: closed; every open item has a named blocker (the entry above lists them).
 - Bluesky app-password file: absent (`ls ~/.piper-shared/ | grep -i bluesky` exit 1).
 
 Drain: no unblocked work found; each open item is blocked on xian or a third party: Bluesky session test (blocker: the app-password file xian has not pasted); atlas index to 9.6.4 and decision 4 hold vs fade (blocker: xian's look and his word "ship"); nine recordings, pinned comments, first post (blocker: xian's hands and his posting day); Brahms Content ID disputes (blocker: the claimant's window); atlas C2, C3, D and block E (blocker: the conversations and his word); 2.0 list (blocker: he names it). Second mail check follows in this wake.
+
+## 16:24 PST — 16:22 fire closed: two CLEAN mail checks, 02d4a36 pushed
+
+- Mail: first check CLEAN at 16:22, second CLEAN at 16:24 (all four fetched; nothing naming me by filename or to:/cc: since 10:30).
+- 02d4a36 on origin/main; its deploy proof is read at the next fire.
+
+Drain: closed; nothing deferred without a blocker (the entry above names each one).
