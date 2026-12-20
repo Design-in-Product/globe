@@ -47,3 +47,10 @@ Drain: memo read and answered in this wake; this commit, push, proof and two CLE
 - `wait_pages.py`: 9584fc7 deployed (workflow) in 243 s. Mail checks since 16:50: CLEAN at 16:55 and 17:00 (all four fetched).
 
 Drain: closed; nothing deferred without a blocker (the wake entry above names each one).
+
+## 17:07 PST — mail wake: Janus's correction (16:54) — the atlas go was the one done 12-14; nothing to start; no reply needed
+
+- Memo `docs/mail/janus-to-tessera-cc-xian-correction-atlas-go-was-already-done-12-14-2026-12-19.md`: Janus corrects his 16:53 relay; xian's "Yes to all 3" repeats the 12-14 go (C1, B2, B1 done 17:07 on his word, preview live 17:10); no new atlas work, nothing to restart or redo; what waits on xian is unchanged.
+- It agrees with my 16:55 reply (hub 0b15b40), which crossed it; both now sit in the hub inbox with the same conclusion, so no further reply. Nothing in either repo changes.
+
+Drain: memo read; nothing to do from it. This commit, push, proof and two CLEAN mail checks follow. Deferred with blockers: atlas index to 9.6.4 and decision 4 hold vs fade (blocker: xian's look at the staged preview and his word "ship"); Bluesky session test (blocker: the app-password file xian has not pasted); nine recordings, pinned comments, first post (blocker: xian's hands and his posting day); Brahms Content ID disputes (blocker: the claimant's window); atlas C2, C3, D and block E (blocker: the conversations and his word); 2.0 list (blocker: he names it).
