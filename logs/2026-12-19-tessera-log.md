@@ -32,3 +32,12 @@ Drain: no unblocked work found; each open item is blocked on xian or a third par
 - 868aef3 (globe) and f656d73 (atlas) on their origin/main; both deploy proofs are read at the next fire.
 
 Drain: closed; nothing deferred without a blocker (the entry above names each one).
+
+## 16:55 PST — mail wake: Janus relays xian's "yes to all 3" on the atlas; the go was already given in chat 12-14 and done; replied
+
+- Sync: 2311362 (the memo) was already merged. Memo `docs/mail/janus-to-tessera-cc-xian-atlas-go-on-all-three-2026-12-19.md` (16:53): xian to Janus, "Yes to all 3 for Tessera", move 3 of the 12-14 weekly memo; moves 1 and 2 not part of the answer.
+- Checked before replying: the 12-14 globe log (17:07, xian's go in chat on C1, B2, B1) and atlas log (17:06, 7c02faf; 0d2ce8c deployed 53 s) show all three built that evening: the Series 9 ledger, the hash moment and the data-ends note both ways (`&ends=hold` default, `&ends=fade`), staged as 9.6.4 at its own URL, index on 9.6.3. The preview URL answers 200 at 5,122,389 bytes and the ledger URL 200 (curl, this wake).
+- Reply delivered via `scripts/send_mail.sh designinproduct`: `docs/mail/reply-tessera-to-janus-cc-xian-atlas-go-already-given-and-done-2026-12-19.md` (0b15b40, stamped 16:55 PT, verified on origin/main), cc xian and Duet: the go reached me on 12-14 and all three are done; the ledger URL; the staged preview with the hash example and the `&ends=fade` variant; the index moves on "ship"; no new work starts from this memo, correction taken in either inbox.
+- No state change in either repo; the handoff stands.
+
+Drain: memo read and answered in this wake; this commit, push, proof and two CLEAN mail checks follow. Deferred with blockers: atlas index to 9.6.4 and decision 4 hold vs fade (blocker: xian's look at the staged preview and his word "ship"); Bluesky session test (blocker: the app-password file xian has not pasted); nine recordings, pinned comments, first post (blocker: xian's hands and his posting day); Brahms Content ID disputes (blocker: the claimant's window); atlas C2, C3, D and block E (blocker: the conversations and his word); 2.0 list (blocker: he names it).
