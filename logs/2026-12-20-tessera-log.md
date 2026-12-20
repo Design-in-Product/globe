@@ -9,3 +9,9 @@
 - Bluesky app-password file: absent (exit 1). Handoff header updated.
 
 Drain: ship done and proven, reply delivered, brief applied and measured; this commit, push, proof, the atlas proof for f6f5da2 and two CLEAN mail checks follow in this wake. Deferred with blockers: atlas 9.6.5 legend (blocker: xian's word on stack or tabs); hold vs fade (blocker: his comparison); naming the religion rule's three criteria in the sketch (blocker: his content decision, written up in the atlas); Bluesky session test (blocker: the app-password file xian has not pasted); nine recordings, pinned comments, first post (blocker: xian's hands and his posting day); Brahms Content ID disputes (blocker: the claimant's window); atlas C2, C3, D and block E (blocker: the conversations and his word); 2.0 list (blocker: he names it).
+
+## 09:17 PST — mail wake closed: 134f8f7 deployed in 170 s; atlas f6f5da2 deployed, fire check 6 of 6; two CLEAN mail checks (09:14, 09:17)
+
+- `wait_pages.py`: 134f8f7 deployed (workflow) in 170 s. Atlas: f6f5da2 deployed in 0 s, fire check all 6 OK; atlas closing entry pushed. Mail checks since 09:00: CLEAN at 09:14 and 09:17 (all four fetched).
+
+Drain: closed; nothing deferred without a blocker (the wake entry above names each one).
