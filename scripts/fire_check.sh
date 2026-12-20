@@ -313,12 +313,19 @@ if command -v gh >/dev/null 2>&1; then
   # Brief 11-25: a run whose read failed was dropped from both counts and the
   # census quietly shrank (planted: 9 unreadable runs read "fired on 1 of the
   # last 1 runs", no failure word). An unreadable run is counted and named.
-  for id in $rids; do c=$(retry_of "$id"); [ -n "$c" ] || { ru=$((ru+1)); continue; }; rn=$((rn+1)); [ "$c" = success ] && { rr=$((rr+1)); rl="$rl $id"; }; done
+  # 2026-12-20: a run the workflow's concurrency rule cancelled before any job
+  # started (a newer push a minute later) has no steps at all, so the step read
+  # is empty for a known reason. Read the run's own conclusion before calling it
+  # unreadable: "cancelled" is counted and named as such; only an empty read of a
+  # run that was NOT cancelled is a reader failure (UNMEASURABLE).
+  conclusion_of() { gh run view "$1" --json conclusion -q '.conclusion' 2>/dev/null; }
+  rc=0
+  for id in $rids; do c=$(retry_of "$id"); if [ -z "$c" ]; then if [ "$(conclusion_of "$id")" = cancelled ]; then rc=$((rc+1)); else ru=$((ru+1)); fi; continue; fi; rn=$((rn+1)); [ "$c" = success ] && { rr=$((rr+1)); rl="$rl $id"; }; done
   rctl=$(retry_of 45296844062)
   if [ "$rctl" != success ]; then echo "  pages retry: control run 45296844062 (a known race) read '${rctl:-nothing}', expected success — the retry reader is blind (UNMEASURABLE) (NOT OK)"
   elif [ "$rn" -eq 0 ]; then echo "  pages retry: no completed run readable — UNMEASURABLE (NOT OK)"
-  elif [ "$ru" -gt 0 ]; then echo "  pages retry: fired on $rr of $rn readable runs, but $ru of the last $((rn+ru)) could not be read — census incomplete (UNMEASURABLE) (NOT OK)"
-  else echo "  pages retry: fired on $rr of the last $rn runs${rl:+ (runs$rl)} (control: known race reads as a retry, 1)"; fi
+  elif [ "$ru" -gt 0 ]; then echo "  pages retry: fired on $rr of $rn readable runs, but $ru of the last $((rn+ru+rc)) could not be read — census incomplete (UNMEASURABLE) (NOT OK)"
+  else echo "  pages retry: fired on $rr of the last $rn runs${rl:+ (runs$rl)}$([ "$rc" -gt 0 ] && printf '; %s cancelled by a newer push before any job ran, not read' "$rc") (control: known race reads as a retry, 1)"; fi
 else echo "  pages retry: gh not on PATH — UNMEASURABLE (NOT OK)"; fi
 
 echo "--- repo + host ---"
