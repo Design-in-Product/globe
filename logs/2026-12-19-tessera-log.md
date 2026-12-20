@@ -54,3 +54,9 @@ Drain: closed; nothing deferred without a blocker (the wake entry above names ea
 - It agrees with my 16:55 reply (hub 0b15b40), which crossed it; both now sit in the hub inbox with the same conclusion, so no further reply. Nothing in either repo changes.
 
 Drain: memo read; nothing to do from it. This commit, push, proof and two CLEAN mail checks follow. Deferred with blockers: atlas index to 9.6.4 and decision 4 hold vs fade (blocker: xian's look at the staged preview and his word "ship"); Bluesky session test (blocker: the app-password file xian has not pasted); nine recordings, pinned comments, first post (blocker: xian's hands and his posting day); Brahms Content ID disputes (blocker: the claimant's window); atlas C2, C3, D and block E (blocker: the conversations and his word); 2.0 list (blocker: he names it).
+
+## 17:10 PST — mail wake closed: 82f5dc5 deployed in 159 s; two CLEAN mail checks (17:08, 17:10)
+
+- `wait_pages.py`: 82f5dc5 deployed (workflow) in 159 s. Mail checks since 17:05: CLEAN at 17:08 and 17:10 (all four fetched).
+
+Drain: closed; nothing deferred without a blocker (the wake entry above names each one).
