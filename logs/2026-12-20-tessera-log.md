@@ -25,3 +25,9 @@ Drain: closed; nothing deferred without a blocker (the wake entry above names ea
 - Handoff header updated.
 
 Drain: legend note written, census reading fixed and proven; this commit, push, proof, the committed fire check and two CLEAN mail checks follow in this wake. Deferred with blockers: building 9.6.5 (blocker: xian's word on stack or tabs, or "pick one"); hold vs fade (blocker: his comparison); naming the religion rule's three criteria in the sketch (blocker: his content decision); Bluesky session test (blocker: the app-password file xian has not pasted); nine recordings, pinned comments, first post (blocker: xian's hands and his posting day); Brahms Content ID disputes (blocker: the claimant's window); atlas C2, C3, D and block E (blocker: the conversations and his word); 2.0 list (blocker: he names it).
+
+## 10:32 PST — 10:22 fire closed: ab84fcd deployed in 149 s; committed fire check clean at 77 lines with the cancelled run named; two CLEAN mail checks (10:24, 10:31)
+
+- `wait_pages.py`: ab84fcd deployed (workflow) in 149 s. Fire check on it: VERDICT clean, no failure line in 77 lines; the retry line reads "fired on 0 of the last 9 runs; 1 cancelled by a newer push before any job ran, not read". Mail checks since 10:20: CLEAN at 10:24 and 10:31.
+
+Drain: closed; nothing deferred without a blocker (the fire entry above names each one).
