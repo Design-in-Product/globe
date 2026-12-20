@@ -41,3 +41,9 @@ Drain: closed; nothing deferred without a blocker (the entry above names each on
 - No state change in either repo; the handoff stands.
 
 Drain: memo read and answered in this wake; this commit, push, proof and two CLEAN mail checks follow. Deferred with blockers: atlas index to 9.6.4 and decision 4 hold vs fade (blocker: xian's look at the staged preview and his word "ship"); Bluesky session test (blocker: the app-password file xian has not pasted); nine recordings, pinned comments, first post (blocker: xian's hands and his posting day); Brahms Content ID disputes (blocker: the claimant's window); atlas C2, C3, D and block E (blocker: the conversations and his word); 2.0 list (blocker: he names it).
+
+## 17:00 PST — mail wake closed: 9584fc7 deployed in 243 s; two CLEAN mail checks (16:55, 17:00)
+
+- `wait_pages.py`: 9584fc7 deployed (workflow) in 243 s. Mail checks since 16:50: CLEAN at 16:55 and 17:00 (all four fetched).
+
+Drain: closed; nothing deferred without a blocker (the wake entry above names each one).
