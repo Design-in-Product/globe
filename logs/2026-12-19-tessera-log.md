@@ -25,3 +25,10 @@ Drain: closed; nothing deferred without a blocker (the fire entry above names ea
 - Globe fire check: VERDICT clean, no failure line in 77 lines. Atlas fire check: all 6 OK for b7216b1.
 
 Drain: no unblocked work found; each open item is blocked on xian or a third party: Bluesky session test (blocker: the app-password file xian has not pasted); atlas index to 9.6.4 and decision 4 hold vs fade (blocker: xian's look and his word "ship"); nine recordings, pinned comments, first post (blocker: xian's hands and his posting day); Brahms Content ID disputes (blocker: the claimant's window); atlas C2, C3, D and block E (blocker: the conversations and his word); 2.0 list (blocker: he names it). Second mail check follows in this wake.
+
+## 16:24 PST — 16:22 fire closed: two CLEAN mail checks; 868aef3 and atlas f656d73 pushed
+
+- Mail: first check CLEAN at 16:22, second CLEAN at 16:24 (all four fetched; nothing naming me by filename or to:/cc: since 10:35).
+- 868aef3 (globe) and f656d73 (atlas) on their origin/main; both deploy proofs are read at the next fire.
+
+Drain: closed; nothing deferred without a blocker (the entry above names each one).
