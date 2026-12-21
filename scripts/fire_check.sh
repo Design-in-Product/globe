@@ -331,14 +331,18 @@ if [ "${lac#* }" != 78 ]; then echo "  launchd: parse control read '${lac}' for 
 elif [ -z "$la" ]; then echo "  launchd: com.xian.tessera-cycle NOT LOADED — no fire will come (NOT OK)"
 elif [ "${la#* }" != 0 ]; then echo "  launchd: com.xian.tessera-cycle loaded, last exit ${la#* } (NOT OK)"
 else echo "  launchd: com.xian.tessera-cycle loaded, last exit 0 (10:22 + 16:22 PT) (control: planted last-exit-78 line reads 78, 1)"; fi
-# Bluesky (strategy decision 3, shared account): xian put the app password in the
-# private place on 2026-12-21; each fire opens a session and reads the
-# notification counts, so a reply waiting for the approval queue is seen within
-# a fire, not when someone remembers to look. Read-only; nothing is posted here.
+# Bluesky (strategy decision 3, shared account): each fire opens a session and
+# reads the notification counts, so a reply waiting for the approval queue is
+# seen within a fire. Read-only; nothing is posted here. The password reaches
+# the script only through GLOBE_BLUESKY_APP_PASSWORD (12-21: the file in the
+# private place is a credential file by fleet convention, which this seat does
+# not open); unarmed, the line says so without a label: a known parked state,
+# not an instrument failure.
 bo=$(python3 scripts/bluesky_session.py 2>&1); brc=$?
 case $brc in
   0) printf '%s\n' "$bo" | grep -E '^bluesky: (session OK|[0-9]+ notification)' | sed "s/^/  /";;
-  2) echo "  bluesky: $(printf '%s\n' "$bo" | head -1 | sed 's/^bluesky: //') — the app-password file xian placed 12-21 is gone (NOT OK)";;
+  2) echo "  bluesky: $(printf '%s\n' "$bo" | head -1 | sed 's/^bluesky: //') (NOT OK)";;
+  3) echo "  bluesky: not read this fire — the app password is a credential file by fleet convention (Exec, 12-21) and this seat does not open those; the hand-over path waits on xian (handoff, xian row)";;
   1) echo "  bluesky: $(printf '%s\n' "$bo" | head -1 | sed 's/^bluesky: //') (NOT OK)";;
   *) echo "  bluesky: session script did not run (exit $brc) — not a pass";;
 esac

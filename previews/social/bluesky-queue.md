@@ -19,3 +19,7 @@ Approval per item until xian says otherwise; then the standing answers in `repli
 ## Status 2026-12-21 12:23 PST
 
 The app password is in the private place (xian, 12-21); `scripts/bluesky_session.py` opened a session for @globe.dinp.xyz and reads the notifications each fire through `scripts/fire_check.sh`. Read 12-21: 0 posts on the account, 2 follow notifications, nothing to answer. The queue stays empty until xian opens the first thread (strategy § 4.1); every answer of Tessera's is listed here for his approval before it is posted.
+
+## Status 2026-12-21 12:37 PST
+
+Parked at Exec's request: the app password file is renamed to the fleet convention (`…-credential.txt`), and this seat does not open credential files, so `scripts/bluesky_session.py` reads the password only from `GLOBE_BLUESKY_APP_PASSWORD` in its environment or `--password-file` on a human run. The one session opened at 12:21 read 0 posts and nothing to answer. The read resumes when xian chooses how the password reaches the script.

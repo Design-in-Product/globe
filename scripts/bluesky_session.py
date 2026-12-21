@@ -2,20 +2,28 @@
 """scripts/bluesky_session.py [--list] [--password-file PATH]
 
 Open an AT Protocol session for the shared Bluesky account (@globe.dinp.xyz,
-strategy decision 3) with the app password xian put in the private place
-(2026-12-21: ~/.piper-shared/globe-bluesky-app-password.txt), and read the
-account's notifications. Prints "session OK" with the handle and DID, the
+strategy decision 3) and read the account's notifications.
+
+The app password lives in the private place as a CREDENTIAL file by fleet
+convention (~/.piper-shared/globe-bluesky-app-credential.txt, renamed 12-21 at
+Exec's request; the cohort's guards key on credential/token/secret in the
+name). Tessera's seat does not open credential files, by rule and by the
+fleet's classifier (the web seat was refused one on 2026-10-07 even on xian's
+direct go), so this script never reads that file. It takes the password from
+GLOBE_BLUESKY_APP_PASSWORD in the environment (set by whoever launches it:
+xian's shell, a LaunchAgent, or a host-side helper), or from --password-file
+on a human run. With neither it says so and exits 3: the session read is
+parked until xian chooses the hand-over path. Prints "session OK" with the handle and DID, the
 notification counts, and with --list one line per notification (reason, time,
 author handle, the first 80 characters). It never prints the password, never
 writes anything to disk, and never posts: posting is the approval queue's
 job (previews/social/bluesky-queue.md), each item approved by xian first.
-Stdlib only. Exit 0 on a session, 1 on a refusal, 2 when the file is missing.
+Stdlib only. Exit 0 on a session, 1 on a refusal, 2 when a named file is missing, 3 when no hand-over path is armed.
 """
 import json, os, sys, urllib.request, urllib.error
 
 HANDLE = "globe.dinp.xyz"
 PDS = "https://bsky.social"
-DEFAULT_FILE = os.path.expanduser("~/.piper-shared/globe-bluesky-app-password.txt")
 
 def call(method, path, body=None, token=None, params=None):
     url = PDS + "/xrpc/" + path
@@ -31,18 +39,16 @@ def call(method, path, body=None, token=None, params=None):
 
 def main(argv):
     listing = "--list" in argv
-    path = DEFAULT_FILE
+    secret = os.environ.get("GLOBE_BLUESKY_APP_PASSWORD", "").strip()
     if "--password-file" in argv:
         path = argv[argv.index("--password-file") + 1]
-    if not os.path.exists(path):
-        print(f"bluesky: no app-password file at {path}"); return 2
-    mode = os.stat(path).st_mode & 0o777
-    if mode & 0o077:
-        print(f"bluesky: {path} is mode {oct(mode)}; it should be 0600 (chmod 600) — reading anyway")
-    with open(path) as f:
-        secret = f.read().strip()
+        if not os.path.exists(path):
+            print(f"bluesky: no file at {path}"); return 2
+        with open(path) as f:
+            secret = f.read().strip()
     if not secret:
-        print("bluesky: the app-password file is empty"); return 2
+        print("bluesky: no hand-over path armed — the app password is in a credential file this seat does not open; "
+              "set GLOBE_BLUESKY_APP_PASSWORD for the session, or run with --password-file by hand; session not read"); return 3
     try:
         s = call("POST", "com.atproto.server.createSession", {"identifier": HANDLE, "password": secret})
     except urllib.error.HTTPError as e:
