@@ -102,3 +102,9 @@ Drain: closed; the Bluesky read stays parked (blocker: HOST's answer on the patt
 - Recorded in the handoff xian row and memory. The script already fits shape 1 (`--password-file` on a human run) and shape 2 (`GLOBE_BLUESKY_APP_PASSWORD`); nothing else to build until xian chooses. Exec's 12:43 follow-up was read and logged in the entry above.
 
 Drain: the memo read and recorded; no reply owed. Deferred: the Bluesky per-fire read (blocker: xian's choice between a human run and the launcher variable, the latter via Exec with HOST's review); other deferrals as in the entries above.
+
+## 12:52 PST — HOST wake closed
+
+- `wait_pages.py`: ced3529 deployed (workflow) in 191 s (its parent d741f7f is published by that same successful deployment; its own wait was still open when this closed). Mail CLEAN at 12:48 and 12:52 (all four fetched).
+
+Drain: closed; this commit's proof is read at the next fire. The Bluesky per-fire read stays parked (blocker: xian's choice between a human run and the launcher variable via Exec); other deferrals as in the entries above.
