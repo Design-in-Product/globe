@@ -71,7 +71,7 @@ def workflow(want):
     if deps is None:
         return "wait", f"gh api unreachable ({api.last_error})"
     if not isinstance(deps, list) or not deps:
-        return "wait", "no github-pages deployment registered yet"
+        return never_registered(want)
     d = deps[0]
     sts = api(f"repos/{REPO}/deployments/{d['id']}/statuses?per_page=1")
     if sts is None:
@@ -95,6 +95,34 @@ def is_ancestor(want, live):
         if attempt == 0:
             subprocess.run(["git", "fetch", "-q", "origin"], capture_output=True)
     return 2
+
+
+def never_registered(want):
+    """2026-12-21: a push superseded by the next one within a minute has its
+    workflow run CANCELLED by the concurrency rule before any job runs, so no
+    github-pages deployment is ever registered for that sha (d741f7f: run
+    cancelled 20:44:39Z, ced3529 deployed 20:48). The poll above waited the
+    whole ceiling on "no deployment registered yet" and reported TIMEOUT for a
+    commit whose content was live. Same answer as superseded(): the live
+    successful deployment descending from the wanted commit publishes it.
+    Anything short of that keeps waiting (the sha's own deployment may still
+    register); nothing here turns into a pass without the ancestry read."""
+    deps = api(f"repos/{REPO}/deployments?environment=github-pages&per_page=1")
+    if deps is None:
+        return "wait", f"gh api unreachable ({api.last_error})"
+    if not isinstance(deps, list) or not deps:
+        return "wait", "no github-pages deployment registered yet"
+    d = deps[0]
+    live = d.get("sha", "")
+    if live == want or is_ancestor(want, live) != 0:
+        return "wait", "no github-pages deployment registered yet"
+    sts = api(f"repos/{REPO}/deployments/{d['id']}/statuses?per_page=1")
+    if sts is None:
+        return "wait", f"gh api unreachable ({api.last_error})"
+    state = sts[0]["state"] if isinstance(sts, list) and sts else "pending"
+    if state == "success":
+        return "ok", f"deployed (workflow; no deployment of its own, its run was superseded before one registered; descendant {live[:7]} is live)"
+    return "wait", f"no deployment of its own yet; descendant {live[:7]} is {state}"
 
 
 def superseded(want):
