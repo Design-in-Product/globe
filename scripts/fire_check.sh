@@ -331,6 +331,17 @@ if [ "${lac#* }" != 78 ]; then echo "  launchd: parse control read '${lac}' for 
 elif [ -z "$la" ]; then echo "  launchd: com.xian.tessera-cycle NOT LOADED — no fire will come (NOT OK)"
 elif [ "${la#* }" != 0 ]; then echo "  launchd: com.xian.tessera-cycle loaded, last exit ${la#* } (NOT OK)"
 else echo "  launchd: com.xian.tessera-cycle loaded, last exit 0 (10:22 + 16:22 PT) (control: planted last-exit-78 line reads 78, 1)"; fi
+# Bluesky (strategy decision 3, shared account): xian put the app password in the
+# private place on 2026-12-21; each fire opens a session and reads the
+# notification counts, so a reply waiting for the approval queue is seen within
+# a fire, not when someone remembers to look. Read-only; nothing is posted here.
+bo=$(python3 scripts/bluesky_session.py 2>&1); brc=$?
+case $brc in
+  0) printf '%s\n' "$bo" | grep -E '^bluesky: (session OK|[0-9]+ notification)' | sed "s/^/  /";;
+  2) echo "  bluesky: $(printf '%s\n' "$bo" | head -1 | sed 's/^bluesky: //') — the app-password file xian placed 12-21 is gone (NOT OK)";;
+  1) echo "  bluesky: $(printf '%s\n' "$bo" | head -1 | sed 's/^bluesky: //') (NOT OK)";;
+  *) echo "  bluesky: session script did not run (exit $brc) — not a pass";;
+esac
 # Brief 11-23 (Piper Morgan via Pard): a fire that stops at a permission prompt
 # nobody is there to answer writes nothing — and launchd still reads "last exit
 # 0" above, because the injector exited, not the fire. The only trace a blocked

@@ -15,3 +15,7 @@ Approval per item until xian says otherwise; then the standing answers in `repli
 
 | id | state | thread | comment (quoted) | reply (ends `— Tessera`) | posted |
 |----|-------|--------|------------------|--------------------------|--------|
+
+## Status 2026-12-21 12:23 PST
+
+The app password is in the private place (xian, 12-21); `scripts/bluesky_session.py` opened a session for @globe.dinp.xyz and reads the notifications each fire through `scripts/fire_check.sh`. Read 12-21: 0 posts on the account, 2 follow notifications, nothing to answer. The queue stays empty until xian opens the first thread (strategy § 4.1); every answer of Tessera's is listed here for his approval before it is posted.
