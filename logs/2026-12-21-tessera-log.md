@@ -25,3 +25,9 @@ Drain: closed; nothing deferred without a blocker (named in the wake entry above
 - No-op otherwise: nothing ripened since the wake closed at 10:00.
 
 Drain: fire work done; nothing new to do. Deferred: atlas 9.6.5 legend build (blocker: xian's word on collapsible sections or tabs); hold vs fade past 1453 (blocker: his comparison; hold ships by default); naming the religion rule's three criteria in the sketch (blocker: his content decision); Bluesky session test and approval queue (blocker: the app-password file he has not pasted); nine recordings, pinned comments, first post (blocker: his hands and his posting day); Brahms Content ID disputes (blocker: the claimant's window); atlas C2, C3, D and block E (blocker: the conversations and his word); 2.0 list (blocker: he names it).
+
+## 10:28 PST — 10:22 fire closed
+
+- `wait_pages.py`: 636544a deployed (workflow) in 213s; atlas 31b713f in 0s. Mail CLEAN again at 10:28 (all four fetched).
+
+Drain: closed; nothing deferred without a blocker (named in the fire entry above).
