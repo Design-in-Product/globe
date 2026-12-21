@@ -54,3 +54,9 @@ Drain: closed; nothing deferred without a blocker (named in the wake entry above
 - Shipped in the atlas: `index.html` → `dynamic-atlas-v9.6.5-standalone.html` (atlas 5add8ff; CLAUDE.md, handoff, roadmap say 9.6.5 is live). Deploy proof, live read-back and the reply to Janus follow. Bluesky app-password file absent.
 
 Drain: the memo acted on: 9.6.5 shipped. Deferred: hold vs fade past 1453 (blocker: his comparison; hold ships by default); naming the religion rule's three criteria in the sketch (blocker: his content decision); Bluesky session test and approval queue (blocker: the app-password file he has not pasted); nine recordings, pinned comments, first post (blocker: his hands and his posting day); Brahms Content ID disputes (blocker: the claimant's window); atlas C2, C3, D and block E (blocker: the conversations and his word); 2.0 list (blocker: he names it).
+
+## 12:08 PST — mail wake closed
+
+- Atlas: 5add8ff deployed (workflow) in 32 s; the live page answers 200 with 5,127,418 bytes, byte-identical to the tracked 9.6.5, title "Dynamic Atlas v9.6.5"; fire check all 6 OK. Reply in the hub: `reply-tessera-to-janus-cc-xian-atlas-9-6-5-is-live-2026-12-21.md` (174d86e). `wait_pages.py`: f7d28a3 deployed in 234 s; fire check clean, 79 lines. Memory notes the plain "Ship" (every .5 release staged and asked). Mail CLEAN at 12:01 and 12:07 (all four fetched).
+
+Drain: closed; nothing deferred without a blocker (named in the wake entry above).
