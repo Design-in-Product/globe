@@ -33,7 +33,10 @@ brief_dates() { grep -oE '/internal/briefs/[0-9]{4}-[0-9]{2}-[0-9]{2}-brief/' | 
 # test_brief_age.sh cripples the regex and expects this line)
 ctl=$(printf '<a href="/internal/briefs/2030-12-31-brief/">x</a> /internal/briefs/2031-01-02-brief/ /internal/briefs/latest/\n' | brief_dates | tail -1)
 if [ "$ctl" != 2031-01-02 ]; then echo "  brief age: extractor control read '${ctl:-nothing}' for a planted body naming 2031-01-02, expected 2031-01-02 — the web read is blind — UNMEASURABLE (NOT OK)"; exit 2; fi
-parse() { date -j -f %F "$1" +%s 2>/dev/null; }
+# Parse at a fixed noon: `date -j -f %F` fills the CURRENT clock time into the
+# missing fields, so two parses a second apart made a 3-day gap read as 2 (test
+# case 11 flaked once on 2026-12-21). Dates, not instants.
+parse() { date -j -f '%F %T' "$1 12:00:00" +%s 2>/dev/null; }
 te=$(parse "$today") || te=""
 if [ -z "$te" ]; then echo "  brief age: today '$today' does not parse — UNMEASURABLE (NOT OK)"; exit 2; fi
 
