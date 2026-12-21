@@ -41,3 +41,9 @@ Drain: closed; nothing deferred without a blocker (named in the fire entry above
 - Bluesky app-password file absent.
 
 Drain: the memo acted on: 9.6.5 built, proven, tested, staged. Deferred: moving the atlas index to 9.6.5 (blocker: xian's look at the preview and his word "ship", or his word that .5 releases ship on my pick); hold vs fade past 1453 (blocker: his comparison; hold ships by default); naming the religion rule's three criteria in the sketch (blocker: his content decision); Bluesky session test and approval queue (blocker: the app-password file he has not pasted); nine recordings, pinned comments, first post (blocker: his hands and his posting day); Brahms Content ID disputes (blocker: the claimant's window); atlas C2, C3, D and block E (blocker: the conversations and his word); 2.0 list (blocker: he names it).
+
+## 11:06 PST — mail wake closed
+
+- Reply to Janus and xian in the hub: `reply-tessera-to-janus-cc-xian-atlas-9-6-5-legend-staged-2026-12-21.md` (34f06bd), with the preview URL, the proof, and the index question (his look and "ship", or his word that .5 releases ship on my pick). `wait_pages.py`: f054e85 deployed (workflow) in 171 s; fire check on it clean, 79 lines, 24 of 24 pointers, brief-age suite 13 of 13. Mail CLEAN at 11:02 and 11:06 (all four fetched).
+
+Drain: closed; nothing deferred without a blocker (named in the wake entry above).
