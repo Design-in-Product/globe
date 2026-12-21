@@ -75,3 +75,9 @@ Drain: item 1 settled and shipped. Deferred: naming the religion rule's three cr
 - `scripts/fire_check.sh` runs the session read each fire (session OK and the counts as two lines; a missing file or a refused session is NOT OK; a crash is "did not run"). Queue file carries a dated status; handoff xian row and pointers updated.
 
 Drain: item 2 done; the Bluesky deferral is gone. Deferred: the religion rule's three criteria in the atlas sketch (blocker: his content decision); nine recordings, pinned comments, first posts (blocker: his hands and his posting day); Brahms Content ID disputes (blocker: the claimant's window); atlas C2, C3, D and block E (blocker: the conversations and his word); 2.0 list (blocker: he names it). Items 3 to 6 of his list continue when he is back from his interview.
+
+## 12:29 PST — Bluesky wiring proven
+
+- `wait_pages.py`: 5b4b5be deployed (workflow) in 192 s. Fire check on it: VERDICT clean, no failure line in 81 lines; the two new lines read "session OK for @globe.dinp.xyz" and "2 notification(s) in the newest 50, 0 unread; by reason: follow 2". Earlier proofs this afternoon: atlas f53a512 (9.6.6) deployed in 21 s and read back byte-identical, fire check 6 of 6; globe e76cb2a deployed in 171 s, fire check clean. Hub told of 9.6.6 (4ff4bad).
+
+Drain: this commit's proof is read at the next fire or when xian returns; items 3 to 6 of his list wait for him (blocker: he is in an interview). Other deferrals as in the entry above.
