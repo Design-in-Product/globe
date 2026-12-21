@@ -17,3 +17,11 @@ Drain: the asked change made and answered; brief 12-21 applied with the census a
 - `wait_pages.py`: ff9316a deployed (workflow) in 160 s. Fire check on the committed tree: VERDICT clean, no failure line in 79 lines; brief age "ok: newest brief 2026-12-21 (disk), age 0 d; latest page names 2026-12-21"; both new suites counted (15 of 15, 13 of 13); handoff 24 of 24. Atlas: 860bdc8 deployed in 32 s, fire check all 6 OK. Mail checks since 09:45: CLEAN at 09:56 and 10:00 (all four fetched).
 
 Drain: closed; nothing deferred without a blocker (named in the wake entry above).
+
+## 10:24 PST — 10:22 fire
+
+- Sync: globe and the atlas clone already at origin/main (87e71c9, 093da47). Mail: CLEAN at 10:22 and 10:24 (all four fetched). Brief read by its new address: the latest page answered 200 and names 2026-12-21, applied at this morning's wake. Bluesky app-password file absent.
+- Deploy proofs: 87e71c9 deployed (workflow) in 0 s; atlas 093da47 in 0 s. Fire check: VERDICT clean, no failure line in 79 lines (brief age ok from disk, latest page agrees; pages retry 0 of the last 10; launchd last exit 0; 10 suites pass, 24 of 24 pointers). Atlas fire check: all 6 OK for 093da47.
+- No-op otherwise: nothing ripened since the wake closed at 10:00.
+
+Drain: fire work done; nothing new to do. Deferred: atlas 9.6.5 legend build (blocker: xian's word on collapsible sections or tabs); hold vs fade past 1453 (blocker: his comparison; hold ships by default); naming the religion rule's three criteria in the sketch (blocker: his content decision); Bluesky session test and approval queue (blocker: the app-password file he has not pasted); nine recordings, pinned comments, first post (blocker: his hands and his posting day); Brahms Content ID disputes (blocker: the claimant's window); atlas C2, C3, D and block E (blocker: the conversations and his word); 2.0 list (blocker: he names it).
