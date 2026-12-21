@@ -60,3 +60,10 @@ Drain: the memo acted on: 9.6.5 shipped. Deferred: hold vs fade past 1453 (block
 - Atlas: 5add8ff deployed (workflow) in 32 s; the live page answers 200 with 5,127,418 bytes, byte-identical to the tracked 9.6.5, title "Dynamic Atlas v9.6.5"; fire check all 6 OK. Reply in the hub: `reply-tessera-to-janus-cc-xian-atlas-9-6-5-is-live-2026-12-21.md` (174d86e). `wait_pages.py`: f7d28a3 deployed in 234 s; fire check clean, 79 lines. Memory notes the plain "Ship" (every .5 release staged and asked). Mail CLEAN at 12:01 and 12:07 (all four fetched).
 
 Drain: closed; nothing deferred without a blocker (named in the wake entry above).
+
+## 12:16 PST — xian in chat: the items waiting on him, one at a time; fade past 1453 shipped (atlas 9.6.6)
+
+- xian asked for the items waiting on him, one at a time. Item 1, hold vs fade past 1453: he compared the two live views, leaned to fade, asked my view (fade: honest data first), and said "ship it". Atlas 9.6.6 built, proven byte for byte, index moved on his word in chat (atlas f53a512); 7-case ends-mode test; details in the atlas log. Deploy proof and live read-back follow.
+- Items 2 to 6 follow in the same conversation (Bluesky app password, the pinned comments, the voice memos, the atlas conversations, block E and the older three).
+
+Drain: item 1 settled and shipped. Deferred: naming the religion rule's three criteria in the sketch (blocker: his content decision); Bluesky session test and approval queue (blocker: the app-password file he has not pasted); nine recordings, pinned comments, first post (blocker: his hands and his posting day); Brahms Content ID disputes (blocker: the claimant's window); atlas C2, C3, D and block E (blocker: the conversations and his word); 2.0 list (blocker: he names it).
