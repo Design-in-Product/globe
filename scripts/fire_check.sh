@@ -118,8 +118,10 @@ echo "--- mail (newest 3 per repo, read from origin/main) ---"
 # there can autostash their edits into a commit under my name (Pard's rule,
 # 2026-10-08). Until 2026-10-26 this block pulled them every fire.
 echo "  globe:"; ls -t docs/mail 2>/dev/null | head -3 | sed "s/^/    /"
-# The one key both the live line and its positive control use (single-sourced).
-naming_me_key() { grep -iE 'tessera' | grep -viE '^docs/mail/(memo-|reply-|question-)?tessera-to-'; }
+# The one key both the live line and its positive control use, shared with
+# mail_check.sh since 12-21 (scripts/mail_keys.sh; brief 12-21: count the key's
+# sites by the hazard, not the fix — three hand-typed copies were found).
+. scripts/mail_keys.sh
 lcase=0   # real inbox filenames carrying a verdict label in lowercase (reach of the key's case rule; read below)
 for r in mediajunkie designinproduct atlas; do   # atlas added 2026-12-16 (brief 12-16): its inbox was read only by hand
   c="$HOME/globe-mail/$r"
@@ -156,13 +158,12 @@ for r in mediajunkie designinproduct atlas; do   # atlas added 2026-12-16 (brief
   # complement is read each fire: the newest 40 added names the filename key
   # misses have their frontmatter to:/cc: read for my name (n pinned at 40, so
   # the per-item show is bounded by the inflow rate, not O(inbox)). Control: planted frontmatter.
-  fm() { awk 'NR==1&&/^---/{f=1;next} f&&/^---/{exit} f'; }
-  tcctl=$(printf -- '---\nfrom: x\nto: tessera\n---\nbody tessera\n' | fm | grep -ciE '^(to|cc):.*tessera' || true)
+  tcctl=$(printf -- '---\nfrom: x\nto: tessera\n---\nbody tessera\n' | addressed_to_me_fm | grep -c . || true)
   hid=""; nmiss=0
   while IFS= read -r f; do
     [ -n "$f" ] || continue; nmiss=$((nmiss+1))
-    git -C "$c" show "origin/main:$f" 2>/dev/null | fm | grep -qiE '^(to|cc):.*tessera' && hid="$hid ${f#docs/mail/}"
-  done < <(recent_names | grep -viE 'tessera')
+    git -C "$c" show "origin/main:$f" 2>/dev/null | addressed_to_me_fm >/dev/null && hid="$hid ${f#docs/mail/}"
+  done < <(recent_names | naming_me_complement)
   if [ "${tcctl:-0}" != 1 ]; then echo "    to:/cc: reader: control read $tcctl for a planted 'to: tessera' frontmatter, expected 1 — the reader is blind (NOT OK)"
   elif [ -n "$hid" ]; then echo "    naming me in to:/cc: only (filename key misses these):$hid"
   else echo "    to:/cc: reader: 0 of the $nmiss names the filename key misses carry my name in to:/cc: (window read: $nwin names, newest 40 ∪ added in 72 h; control: planted frontmatter read, 1)"; fi
@@ -187,32 +188,15 @@ for r in mediajunkie designinproduct atlas; do   # atlas added 2026-12-16 (brief
   else echo "    naming-me key control: $known known memo(s) over the whole inbox match"; fi
   lc=$(git -C "$c" ls-tree -r --name-only origin/main -- docs/mail | grep -ciE "$FAILKEY" || true); lcase=$((lcase+${lc:-0}))
 done
-echo "  addressed to tessera, newest 2:"; ls -t docs/mail | grep -iE "to-tessera|to-all" | head -2 | sed "s/^/    /"
+echo "  addressed to tessera (shared key: to-/cc-tessera or to-all), newest 2:"; ls -t docs/mail | naming_me_key | head -2 | sed "s/^/    /"
 
-echo "--- brief age (threshold derived from the delivery record) ---"
-dated=$(ls docs/briefs/cross-pollination 2>/dev/null | grep -E "^[0-9]{4}-[0-9]{2}-[0-9]{2}\.md$" | sort)
-if [ -z "$dated" ]; then
-  echo "  UNMEASURABLE: no dated briefs on disk (current.md alone proves nothing)"
-else
-  newest=$(echo "$dated" | tail -1 | cut -c1-10)
-  today=$(TZ=America/Los_Angeles date +%F)
-  # Brief 11-25: an unparsable filename date here raised a bash arithmetic
-  # error that ABORTED run_checks — 28 lines printed, VERDICT clean (planted
-  # 11-25 with a brief named 2026-13-45.md). Parse first and name the failure.
-  te=$(date -j -f %F "$today" +%s 2>/dev/null) || te=""
-  ne=$(date -j -f %F "$newest" +%s 2>/dev/null) || ne=""
-  # largest gap between consecutive dated briefs in the last 30 on record = the tolerated lateness
-  maxgap=$(echo "$dated" | tail -30 | cut -c1-10 | python3 -c "
-import sys,datetime as d
-ds=[d.date.fromisoformat(l.strip()) for l in sys.stdin if l.strip()]
-print(max((b-a).days for a,b in zip(ds,ds[1:])) if len(ds)>1 else 1)" 2>/dev/null) || maxgap=""
-  if [ -z "$te" ] || [ -z "$ne" ] || [ -z "$maxgap" ]; then echo "  brief age: a brief filename date does not parse (newest '$newest', record gap '${maxgap:-unparsed}') — UNMEASURABLE (NOT OK)"
-  else
-    age=$(( (te - ne) / 86400 ))
-    if [ "$age" -gt "$maxgap" ]; then echo "  STALE: newest brief $newest is $age d old; largest gap in record is $maxgap d"
-    else echo "  ok: newest brief $newest, age $age d (record tolerates $maxgap d)"; fi
-  fi
-fi
+echo "--- brief age (threshold derived from the delivery record; newest of disk and the hub's latest page) ---"
+# Inline here until 12-21; now scripts/brief_age.sh, which a 12-case suite
+# drives (brief 12-21: the inline block had no test reaching it). The pointer
+# copies on disk stop a few days after every POC switched to reading the brief
+# by URL (xian, 12-21), so the script also reads the latest page's dated
+# address and measures from the newer source; a failed web read is its own line.
+bash scripts/brief_age.sh docs/briefs/cross-pollination
 
 echo "--- site ---"
 # every tracked page, derived from git — not a hardcoded list (brief 10/06 finding 2)
