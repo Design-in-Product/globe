@@ -116,3 +116,9 @@ Drain: closed; this commit's proof is read at the next fire. The Bluesky per-fir
 - The atlas copy of `wait_pages.py` was a 12-10 copy without even the 12-13 descendant rule: atlas 86970b4, superseded by f53a512, read "deployment inactive … (NOT OK)" exit 1. The atlas copy is now this file with `REPO` swapped (brief 12-15: two drifting copies of one rule): 86970b4 passes "superseded by descendant f53a512", f53a512 passes, the plant times out. The atlas fire check gains a line that the two copies agree.
 
 Drain: the blind spot named and closed in both repos; proofs follow. Deferrals as in the entries above.
+
+## 13:02 PST — proof blind spot closed in both repos
+
+- `wait_pages.py`: 7a1ba8a deployed (workflow) in 193 s; fire check on it clean, 80 lines. Atlas: dffc471 deployed in 32 s, fire check all 7 OK (the twin line reads equal). Mail CLEAN at 12:57 and 13:02 (all four fetched).
+
+Drain: closed; nothing deferred without a blocker (each named in the entries above).
