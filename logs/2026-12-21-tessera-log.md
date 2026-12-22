@@ -142,3 +142,9 @@ Drain: closed; nothing deferred without a blocker (each named in the entries abo
 - Fix: a per-case counter names the destination (`site_1`, `site_2`, …); five runs 15 of 15. The run log above is the evidence of the old failure shape.
 
 Drain: fixed in this fire; the proof of this push follows. Deferrals with blockers as in the entries above (Bluesky read: xian's hand-over choice; recordings, pinned comments, first posts: xian; atlas C2, C3, D, E and the religion criteria: xian's word).
+
+## 16:33 PST — 16:22 fire closed
+
+- `wait_pages.py`: df85407 deployed (workflow) in 181 s; the gate's run reads "pages stage tests: 15 passed, 0 failed". Fire check on it: VERDICT clean, no failure line in 80 lines. Atlas b6f21ab deployed in 32 s. Mail CLEAN at 16:29 and 16:33 (all four fetched).
+
+Drain: closed; nothing deferred without a blocker (each named in the fire entry above).
