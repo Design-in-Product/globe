@@ -134,3 +134,11 @@ Drain: filed; the layer waits on the video (blocker: xian passing it on). Other 
 - `wait_pages.py`: 625db7a deployed (workflow) in 172 s; atlas 5038fa8 deployed in 0 s (already live when read). Mail CLEAN at 14:24 and 14:27 (all four fetched).
 
 Drain: closed; nothing deferred without a blocker (each named in the entries above).
+
+## 16:28 PST — 16:22 fire: the Pages gate failed on fe432a6; self-test scratch names collided
+
+- Sync: both repos already up to date (globe fe432a6, atlas c024fa2). Brief: the latest page (200) still names 12-21, applied this morning. Mail CLEAN since 3 hours ago. Atlas fire check 7 of 7 OK for c024fa2.
+- Globe fire check: 1 failure line in 83: `pages: deployment failure (workflow) … for fe432a6`. Read from the run (https://github.com/Design-in-Product/globe/actions/runs/50914560931): the gate step "Prove the gates can fail here" failed in `scripts/test_pages_stage.sh`, case 5b: the stager refused because `site_1753` already existed. Cause: each case's default destination was `$T/site_$RANDOM`, a 15-bit draw, and two of the fifteen cases drew the same number; the stager's own exists-guard (case 7 proves it) then read as a gate failure. The two earlier runs today passed 15 of 15, so this was the draw, not the change. The live site stayed on 625db7a (200); fe432a6 changed only the log.
+- Fix: a per-case counter names the destination (`site_1`, `site_2`, …); five runs 15 of 15. The run log above is the evidence of the old failure shape.
+
+Drain: fixed in this fire; the proof of this push follows. Deferrals with blockers as in the entries above (Bluesky read: xian's hand-over choice; recordings, pinned comments, first posts: xian; atlas C2, C3, D, E and the religion criteria: xian's word).

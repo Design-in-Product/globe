@@ -38,9 +38,15 @@ H
   git -C "$R" init -q && git -C "$R" -c user.name=t -c user.email=t@example.invalid add -A \
     && git -C "$R" -c user.name=t -c user.email=t@example.invalid commit -q -m init
 }
-# stage <want-exit> <reason|-> <name> [dest]: run the stager in the constructed repo
+# stage <want-exit> <reason|-> <name> [dest]: run the stager in the constructed repo.
+# The default dest is numbered by a counter, not $RANDOM: on 2026-12-21 (run
+# 50914560931) two cases drew the same 15-bit number, case 5b found the earlier
+# case's directory in place, and the stager's own "exists — refusing" guard made
+# a passing case read as a failure of the gate. A counter cannot collide.
+NSTAGE=0
 stage() {
-  local want=$1 msg=$2 name=$3 dest=${4:-$T/site_$RANDOM} out got
+  NSTAGE=$((NSTAGE+1))
+  local want=$1 msg=$2 name=$3 dest=${4:-$T/site_$NSTAGE} out got
   out=$(bash "$R/scripts/stage_pages.sh" "$dest" 2>&1); got=$?
   if [ "$got" != "$want" ]; then bad "$name (want exit $want, got $got): $(printf '%s' "$out" | tail -3)"; return 1; fi
   if [ "$want" != 0 ] && ! printf '%s' "$out" | grep -qF -- "$msg"; then bad "$name refused for another reason: $(printf '%s' "$out" | tail -3)"; return 1; fi
