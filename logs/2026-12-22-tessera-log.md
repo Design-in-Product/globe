@@ -14,3 +14,9 @@ Drain: applied; the proof of this push follows. Deferred with blockers: the Blue
 - `wait_pages.py`: c6f37b7 deployed (workflow) in 213 s. Fire check on it: 2 failure lines, both one cause: I edited the handoff's rows without moving its header from "Updated 2026-12-21" (the header GAP line and the pointer count 1 of 24). Header re-dated to 12-22 with the fire's note; no other edit. Atlas 6f4a1bf deployed in 32 s. Mail CLEAN at 10:26 and 10:31.
 
 Drain: fixed in this fire; the proof of this push follows. Deferrals with blockers as named in the fire entry above.
+
+## 10:37 PST — 10:22 fire closed
+
+- `wait_pages.py`: a4bdff0 deployed (workflow) in 172 s. Fire check on it: VERDICT clean, no failure line in 80 lines; handoff 24 of 24 pointers, header 12-22. Mail CLEAN at 10:33 and 10:37 (all four fetched).
+
+Drain: closed; nothing deferred without a blocker (each named in the fire entry above).
