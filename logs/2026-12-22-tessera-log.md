@@ -8,3 +8,9 @@
 - Not changed: the vocabulary itself (brief 12-08: no authority enumerates deferral words) and the atlas, which has no drain guard.
 
 Drain: applied; the proof of this push follows. Deferred with blockers: the Bluesky per-fire read (blocker: xian's hand-over choice, human run or launcher variable via Exec); recordings, pinned comments, first posts (blocker: xian); atlas C2, C3, D, block E and the religion criteria (blocker: xian's word); the cultural-influence layer (blocker: the video xian will pass on).
+
+## 10:32 PST — fire check on c6f37b7: handoff header not re-dated
+
+- `wait_pages.py`: c6f37b7 deployed (workflow) in 213 s. Fire check on it: 2 failure lines, both one cause: I edited the handoff's rows without moving its header from "Updated 2026-12-21" (the header GAP line and the pointer count 1 of 24). Header re-dated to 12-22 with the fire's note; no other edit. Atlas 6f4a1bf deployed in 32 s. Mail CLEAN at 10:26 and 10:31.
+
+Drain: fixed in this fire; the proof of this push follows. Deferrals with blockers as named in the fire entry above.
