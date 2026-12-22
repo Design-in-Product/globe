@@ -15,8 +15,8 @@ expect() {  # expect <0|1> <name> <<< input
 # Brief 10-25 (Klatch round 450): a test keyed on "did it refuse" cannot tell a
 # guard from its backstop. expect_msg keys the REASON: the refusal must carry
 # the named message substring.
-MSG_NODRAIN='entry without a Drain: line'
-MSG_DEFER='defers work without naming a blocker'
+MSG_NODRAIN="entry has no line opening with 'Drain:'"
+MSG_DEFER='has a deferral term ('
 expect_msg() {  # expect_msg <substring> <name> <<< input   (must refuse, with this reason)
   local want=$1 name=$2 err got
   err=$(bash "$G" 2>&1 >/dev/null); got=$?
@@ -131,9 +131,21 @@ cripple() {  # cripple <name> <sed-expr> <input> : crippled guard must now exit 
   printf '%s\n' "$input" | bash "$SCRATCH" >/dev/null 2>&1; got=$?
   if [ "$got" = 0 ]; then pass=$((pass+1)); else fail=$((fail+1)); echo "FAIL: cripple '$name' still refuses (exit $got) — the test above is proving a backstop, not this guard"; fi
 }
+# Brief 12-22 (Klatch units 663-665): the red message names the measurement and
+# the matched term. The 12-21 shape: a Drain paragraph that deferred nothing but
+# carried "next fire" was refused as "defers work"; the message now says which
+# term matched and which phrases would have cleared it.
+expect_msg "deferral term ('next fire')" "red message names the matched deferral term (12-21 shape)" <<< '## 16:22 fire
+- did a thing.
+
+Drain: closed; this commit'"'"'s proof is read at the next fire. Deferrals as in the entries above.'
+expect_msg "blocker phrases (blocked on / blocker:" "red message lists the blocker phrases that would clear it" <<< '## 16:22 fire
+- x
+
+Drain: deferred the read.'
 cripple "no check_block at end"    '/^check_block$/d'                               '## 16:22 fire
 Sync: fine.'
-cripple "deferral branch disarmed" '/defers work without naming a blocker/,/bad=1/s/bad=1/:/' '## 16:22 fire
+cripple "deferral branch disarmed" '/has a deferral term/,/bad=1/s/bad=1/:/' '## 16:22 fire
 Drain: postponed the ship.'
 cripple "continuation join disarmed (brief 12-08)" '/continuation of a wrapped Drain line/s/dpara="\$dpara \$line"/:/' '## 16:22 fire
 Drain: health check; mail re-read, nothing new. The v8 ship is

@@ -37,19 +37,33 @@ bad=0; head=""; seen_drain=0; in_block=0; body=0; dpara=""
 # A heading with NO added body lines is an edit to an existing heading (a
 # rename, a time fix), not a new entry: its Drain line is unchanged and so
 # not in the diff. Only a heading followed by added body is checked.
+# Brief 12-22 (Klatch units 663-665): a gate's red message names exactly what
+# was measured, not the neighbouring meaning it gets read as. This gate reads
+# bytes: "no line opening with Drain:" and "a deferral TERM present and none of
+# the blocker PHRASES", never "defers work". On 2026-12-21 a Drain paragraph
+# that deferred nothing ("this commit's proof is read at the next fire") was
+# refused as "defers work without naming a blocker" and the author had to guess
+# which word tripped it. Both messages now say the measurement and print the
+# matched term and the phrase list.
+DEFER_RE='\b(defer|deferred|deferring|later|next (fire|cycle|time|session)|tomorrow|postponed?|on hold|parked?|punt(ed)?|when (I|time) (get|allow)s?|by [0-9]{1,2}:[0-9]{2})\b'
+BLOCKER_RE='(blocked on|blocker:|waits? on|waiting on|needs .* from|owed by|awaits)'
+NEGATION_RE='\b(nothing|none|no|not) (is |was |were )?(deferred|postponed|parked|punted|on hold)\b'
+BLOCKER_LIST='blocked on / blocker: / waits on / waiting on / needs … from / owed by / awaits'
 check_block() {
   if [ "$in_block" = 1 ] && [ "$body" -gt 0 ] && [ "$seen_drain" = 0 ]; then
-    echo "check_drain: entry without a Drain: line — refused:" >&2; echo "    $head" >&2; bad=1
+    echo "check_drain: entry has no line opening with 'Drain:' (measured: no added line in the entry starts with the token) — refused:" >&2; echo "    $head" >&2; bad=1
   fi
 }
 # The deferral vocabulary runs over the whole Drain paragraph (brief 12-08):
 # called when the paragraph closes — at a blank line, a heading, or the end.
 check_dpara() {
   [ -n "$dpara" ] || return 0
-  if printf '%s' "$dpara" | grep -qiE '\b(defer|deferred|deferring|later|next (fire|cycle|time|session)|tomorrow|postponed?|on hold|parked?|punt(ed)?|when (I|time) (get|allow)s?|by [0-9]{1,2}:[0-9]{2})\b' && \
-     ! printf '%s' "$dpara" | grep -qiE '(blocked on|blocker:|waits? on|waiting on|needs .* from|owed by|awaits)' && \
-     ! printf '%s' "$dpara" | grep -qiE '\b(nothing|none|no|not) (is |was |were )?(deferred|postponed|parked|punted|on hold)\b'; then
-    echo "check_drain: Drain line defers work without naming a blocker — refused:" >&2
+  local term
+  term=$(printf '%s' "$dpara" | grep -oiE "$DEFER_RE" | head -1)
+  if [ -n "$term" ] && \
+     ! printf '%s' "$dpara" | grep -qiE "$BLOCKER_RE" && \
+     ! printf '%s' "$dpara" | grep -qiE "$NEGATION_RE"; then
+    echo "check_drain: Drain paragraph has a deferral term ('$term') and none of the blocker phrases ($BLOCKER_LIST) — refused:" >&2
     echo "    ${dpara:0:160}" >&2; bad=1
   fi
   dpara=""
