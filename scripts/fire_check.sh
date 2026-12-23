@@ -600,6 +600,43 @@ read -r tn tq tsp tctl tnames <<< "${census:-}"
 if [ -z "$census" ]; then echo "  tracked names: census did not run — UNMEASURABLE (NOT OK)"
 elif [ "${tctl:-0}" != 2 ]; then echo "  tracked names: classifier control read $tctl for a planted non-ASCII spaced name, expected 2 — the census is blind (NOT OK)"
 else echo "  tracked names: $tn tracked, $tq git would quote, $tsp with a space${tnames:+ ($tnames)} — the -z readers' live population (control: planted non-ASCII spaced name classified both, 2)"; fi
+# Brief 12-23 (Klatch units 669-671): test-like code outside the type-checked
+# program carried a type error for two days while the checker reported zero.
+# No TypeScript here; the analogue is every script in scripts/ that nothing
+# runs each fire. Of 72 scripts on 12-23, 24 are named by this check, pages.yml
+# or a test suite; the other 48 are render and pipeline tooling run by hand
+# (grouped in the handoff, "Script syntax sweep" row). This sweep parses ALL
+# of them every fire: bash -n, python ast.parse (NOT py_compile, which writes
+# __pycache__ into the tree and would trip the tree check), node --check.
+# Control: a planted file with a syntax error in scratch must read red, or the
+# sweep is blind. Red files are named; a red count is NOT OK.
+sweep=$(python3 -I - <<'PYS' 2>/dev/null
+import ast,os,subprocess,sys,tempfile
+files=sorted(f for f in os.listdir('scripts') if f.endswith(('.sh','.py','.js')) and os.path.isfile(os.path.join('scripts',f)))
+def parses(path):
+    if path.endswith('.sh'): return subprocess.run(['bash','-n',path],capture_output=True).returncode==0
+    if path.endswith('.js'): return subprocess.run(['node','--check',path],capture_output=True).returncode==0
+    try: ast.parse(open(path,encoding='utf-8',errors='replace').read(),filename=path); return True
+    except SyntaxError: return False
+red=[f for f in files if not parses(os.path.join('scripts',f))]
+prog=set()
+import re
+for src in ['scripts/fire_check.sh','.github/workflows/pages.yml']+[os.path.join('scripts',f) for f in files if f.startswith('test_') and f.endswith('.sh')]:
+    try: prog|=set(m.split('/')[-1] for m in re.findall(r'scripts/[A-Za-z0-9_./-]+\.(?:sh|py|js)',open(src).read()))
+    except OSError: pass
+outside=[f for f in files if f not in prog]
+d=tempfile.mkdtemp(dir=os.environ.get('FIRE_CHECK_SCRATCH') or None)
+bad=os.path.join(d,'planted.py'); open(bad,'w').write('def (:\n')
+badsh=os.path.join(d,'planted.sh'); open(badsh,'w').write('if then fi (\n')
+ctl=int(not parses(bad))+int(not parses(badsh))
+print(len(files),sum(f.endswith('.sh') for f in files),sum(f.endswith('.py') for f in files),sum(f.endswith('.js') for f in files),len(red),len(outside),ctl,' '.join(red[:5]))
+PYS
+)
+read -r sn ssh spy sjs sred sout sctl srednames <<< "${sweep:-}"
+if [ -z "$sweep" ]; then echo "  scripts parse: sweep did not run — UNMEASURABLE (NOT OK)"
+elif [ "${sctl:-0}" != 2 ]; then echo "  scripts parse: control read $sctl of 2 planted unparsable files as red — the sweep is blind (NOT OK)"
+elif [ "${sred:-0}" != 0 ]; then echo "  scripts parse: $sred of $sn scripts do not parse ($srednames) (NOT OK)"
+else echo "  scripts parse: all $sn scripts in scripts/ parse ($ssh sh, $spy py, $sjs js); $sout of $sn are outside the fire check's, the workflow's and the suites' program (render and pipeline tooling, grouped in the handoff) (control: 2 planted unparsable files read red, 2)"; fi
 # Brief 11-29 (Klatch): the status-after read, compared with st0 taken before
 # the sync. The comparer's control plants one extra status line and must see a
 # difference, so a 0-change verdict is not a broken compare.
