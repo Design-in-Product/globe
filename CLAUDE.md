@@ -29,7 +29,7 @@ At the start of each session:
 
 ## Cross-Pollination
 
-Tectonic Globe is a registered participant in the Design in Product cross-pollination network. The daily brief is delivered by Janus to `docs/briefs/cross-pollination/current.md`. Tessera's own activity (once logging) is scanned into the hub brief when relevant to sibling projects.
+Tectonic Globe is a registered participant in the Design in Product cross-pollination network. The daily brief is read at https://designinproduct.com/internal/briefs/latest/ (step 2 above); the morning pointer copy in `docs/briefs/cross-pollination/current.md` keeps arriving until xian turns the delivery down, and this section stays true after it stops. Tessera's own activity (once logging) is scanned into the hub brief when relevant to sibling projects.
 
 ---
 

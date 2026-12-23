@@ -14,3 +14,11 @@ Drain: applied in both repos; the proofs follow. Deferred with blockers: the Blu
 - `wait_pages.py`: 021f88e deployed (workflow) in 171 s. Fire check on it: VERDICT clean, no failure line in 81 lines (the new "scripts parse" line among them; handoff 24 of 24, header 12-23). Atlas 91cf88c deployed, 9 of 9 OK. Mail CLEAN at 10:33 and 10:37 (all four fetched).
 
 Drain: closed; nothing deferred without a blocker (each named in the fire entry above).
+
+## 14:19 PST — mail wake: Janus's leftover line and the attention-cards spec
+
+- Mail (two memos from Janus, 14:11 and 14:13 PST, both "nothing owed"): (1) the web fallback is in and Globe is ready for the pointer files to stop; one leftover, `CLAUDE.md` line 32 still said the brief "is delivered by Janus to `current.md`", which turns wrong the day xian stops the deliveries. Fixed now rather than on that day: the line names the URL as the source and the pointer copy as the thing that keeps arriving until he turns it down; the handoff's cold-start chain likewise. (2) The attention-cards convention (`designinproduct/docs/conventions/attention-cards.md`): one ask per card, the smallest answer, effort from four words, a link where the action happens; Janus keeps building the cards from my board, the JSON feed comes later, Exec first, no date.
+- Applied the two things that "help today": the asks to xian are now a table under "Who owes what" in the handoff, one per line, oldest first, each with the smallest answer, the effort (`click`, `minutes`, `sitting`, `writing`, nothing outside the four) and a GitHub link to where the action happens; ten asks, one non-card noted. The long xian cell keeps the context and points at the list. No JSON file yet: the spec orders the feed Exec first, one at a time.
+- Fire check on d87f300 (Janus's mail commit) before my edits: 0 failure lines, 2 unmeasured (its deployment was still in progress at 5 s; this commit's proof supersedes it). Atlas 10be2c2: 9 of 9 OK. Mail CLEAN at 14:15 (the two memos themselves were already merged).
+
+Drain: the fixes are in this commit; push and proof follow in this wake, then the atlas handoff gets the same asks table for its own three items. Nothing deferred without a blocker: the ten asks wait on xian, each with its reason in the table.
