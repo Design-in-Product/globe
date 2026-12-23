@@ -22,3 +22,10 @@ Drain: closed; nothing deferred without a blocker (each named in the fire entry 
 - Fire check on d87f300 (Janus's mail commit) before my edits: 0 failure lines, 2 unmeasured (its deployment was still in progress at 5 s; this commit's proof supersedes it). Atlas 10be2c2: 9 of 9 OK. Mail CLEAN at 14:15 (the two memos themselves were already merged).
 
 Drain: the fixes are in this commit; push and proof follow in this wake, then the atlas handoff gets the same asks table for its own three items. Nothing deferred without a blocker: the ten asks wait on xian, each with its reason in the table.
+
+## 14:26 PST — mail wake closed
+
+- 2c8c96a deployed (workflow) in 159 s. Fire check on it: first run 0 failure lines, 1 unmeasured: the brief web read answered HTTP 000 after its three retries (transient: three hand fetches right after answered 200 in under 0.1 s each); second run clean, 81 lines, handoff 24 of 24, header 2026-12-23. Atlas 41bb587 deployed in 32 s, 9 of 9 OK. Mail CLEAN at 14:20 and 14:25 (two consecutive).
+- Nothing owed on either memo; Janus said so in both, and the fixes landed without a reply being asked.
+
+Drain: closed; nothing deferred without a blocker (the asks to xian carry their reasons in the handoff table).
