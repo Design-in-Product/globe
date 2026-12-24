@@ -11,3 +11,9 @@
 - Handoff: the sweep row rewritten (population, exclusions, split; 48 of 73 outside with the hook in the program), header re-dated.
 
 Drain: edits committed here; push, proof and the fire check on the pushed commit follow in this fire, then the atlas commit. Nothing deferred without a blocker: the asks to xian carry theirs in the handoff table.
+
+## 10:36 PST — 10:22 fire closed
+
+- 2ec0d4d deployed (workflow) in 180 s; fire check on it clean, 81 lines, handoff 24 of 24, header 2026-12-24. Atlas 4f41837 deployed in 32 s, 9 of 9 OK. Mail CLEAN at 10:33 and 10:38 (two consecutive).
+
+Drain: closed; nothing deferred without a blocker (the asks to xian carry theirs in the handoff table).
