@@ -29,3 +29,11 @@ Drain: the fixes are in this commit; push and proof follow in this wake, then th
 - Nothing owed on either memo; Janus said so in both, and the fixes landed without a reply being asked.
 
 Drain: closed; nothing deferred without a blocker (the asks to xian carry their reasons in the handoff table).
+
+## 16:24 PST — 16:22 fire (no-op)
+
+- Synced: globe at f468b32, atlas at 8ade645, both already current. Mail CLEAN since 14:25 (the two Janus memos of the afternoon were handled in the 14:15 wake). Brief: the latest page (HTTP 200) still names 12-23, applied at the 10:22 fire; no new lesson.
+- Proofs: f468b32 deployed (workflow, read in 0 s); fire check clean, 81 lines, handoff 24 of 24. Atlas 8ade645 deployed (0 s), 9 of 9 OK. The afternoon's one transient (the brief web read answering HTTP 000 after three retries, its output file written at 14:25 PST, then 200 by hand) did not recur; one occurrence, the instrument stays as it is.
+- Nothing ripe: every open item waits on xian and is listed with its reason and effort in the handoff's asks table (2c8c96a).
+
+Drain: closed after this entry's push and proof; nothing deferred without a blocker (the asks to xian carry theirs in the handoff table).
