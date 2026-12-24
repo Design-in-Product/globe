@@ -16,6 +16,10 @@
 # the verdict. A web read that fails is said so on its own line (Janus, 12-21:
 # a seat that cannot fetch says "refused"), and is a void, not a failure: the
 # age is still measured from disk while the copies arrive.
+# The copies stopped on 2026-12-24 (xian's approval, Janus's memo): current.md
+# holds one line saying so and the dated files stay. When current.md says the
+# record is closed, disk is a floor, not the newest brief: a failed web read is
+# then UNMEASURABLE (exit 2), never a STALE read off the frozen record.
 #
 # Env for tests: BRIEF_AGE_TODAY=YYYY-MM-DD pins the clock; BRIEF_LATEST_BODY=
 # FILE stands in for the fetched page (BRIEF_LATEST_BODY=- means the fetch
@@ -40,7 +44,9 @@ parse() { date -j -f '%F %T' "$1 12:00:00" +%s 2>/dev/null; }
 te=$(parse "$today") || te=""
 if [ -z "$te" ]; then echo "  brief age: today '$today' does not parse — UNMEASURABLE (NOT OK)"; exit 2; fi
 
-# disk
+# disk; a closed record (current.md says the deliveries stopped) is a floor
+closed=0; grep -qi 'no longer updated' "$dir/current.md" 2>/dev/null && closed=1
+closed_note=""; [ "$closed" = 1 ] && closed_note=" (record closed)"
 dated=$(ls "$dir" 2>/dev/null | grep -E '^[0-9]{4}-[0-9]{2}-[0-9]{2}\.md$' | sort)
 disk_newest=$(printf '%s\n' "$dated" | grep . | tail -1 | cut -c1-10)
 maxgap=1
@@ -70,6 +76,9 @@ if [ "$wcode" != 200 ]; then web_note="latest page HTTP $wcode"; web_line="  bri
 elif [ -z "$web_newest" ]; then web_note="latest page read 200 but names no dated brief"; web_line="  brief web read: $latest_url read 200 but names no /internal/briefs/YYYY-MM-DD-brief/ address — the page changed shape, so the age below is read from disk alone — UNMEASURABLE (NOT OK)"
 else web_note="latest page names $web_newest"; fi
 
+if [ "$closed" = 1 ] && [ -z "$web_newest" ]; then
+  echo "  brief age: $web_note, and the disk record is closed (current.md says the pointer deliveries stopped), so the age cannot be measured this fire; disk ${disk_newest:-none} is a floor, not the newest brief — UNMEASURABLE (NOT OK)"; exit 2
+fi
 if [ -z "$disk_newest" ] && [ -z "$web_newest" ]; then
   [ -n "$web_line" ] && echo "$web_line"
   echo "  brief age: no dated brief on disk ($dir) and $web_note — UNMEASURABLE (NOT OK)"; exit 2
@@ -80,5 +89,5 @@ if [ -n "$web_newest" ] && { [ -z "$disk_newest" ] || [[ "$web_newest" > "$disk_
 ne=$(parse "$newest") || { echo "  brief age: newest date '$newest' ($src) does not parse — UNMEASURABLE (NOT OK)"; exit 2; }
 age=$(( (te - ne) / 86400 ))
 [ -n "$web_line" ] && echo "$web_line"
-if [ "$age" -gt "$maxgap" ]; then echo "  STALE: newest brief $newest ($src) is $age d old; largest gap in record is $maxgap d; disk ${disk_newest:-none}, $web_note"; exit 1
-else echo "  ok: newest brief $newest ($src), age $age d (record tolerates $maxgap d); disk ${disk_newest:-none}, $web_note"; exit 0; fi
+if [ "$age" -gt "$maxgap" ]; then echo "  STALE: newest brief $newest ($src) is $age d old; largest gap in record is $maxgap d; disk ${disk_newest:-none}$closed_note, $web_note"; exit 1
+else echo "  ok: newest brief $newest ($src), age $age d (record tolerates $maxgap d); disk ${disk_newest:-none}$closed_note, $web_note"; exit 0; fi

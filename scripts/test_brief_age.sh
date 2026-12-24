@@ -10,7 +10,12 @@ pass=0; fail=0
 ok() { pass=$((pass+1)); }
 bad() { fail=$((fail+1)); echo "FAIL: $*"; }
 plant() { rm -rf "$T/d"; mkdir -p "$T/d"; for d in "$@"; do : > "$T/d/$d.md"; done; : > "$T/d/current.md"; }
-body() { printf '%s\n' "$1" > "$T/body"; echo "$T/body"; }
+# the record after 2026-12-24: current.md says the deliveries stopped
+plant_closed() { plant "$@"; echo 'This file is no longer updated (since December 24, 2026). Read the newest brief at https://designinproduct.com/internal/briefs/latest/' > "$T/d/current.md"; }
+# one file per body: the first version wrote every body to the same path, so a
+# body planted earlier was silently replaced by the next one (found 12-24 when
+# case 14 read case 16's page)
+body() { local f; f=$(mktemp "$T/body.XXXXXX"); printf '%s\n' "$1" > "$f"; echo "$f"; }
 run() {  # run <body-or-dash> <want-substring> <want-exit> <name>
   local out rc; out=$(BRIEF_LATEST_BODY="$1" bash scripts/brief_age.sh "$T/d" 2>&1); rc=$?
   case "$out" in *"$2"*) [ "$rc" -eq "$3" ] && ok || bad "$4 — exit $rc, wanted $3; output: $out";; *) bad "$4 — wanted '$2'; output: $out";; esac
@@ -43,5 +48,12 @@ sed 's/-brief\/'"'"'/-brif\/'"'"'/' scripts/brief_age.sh > "$T/crippled.sh"
 if ! grep -q -- "-brif/'" "$T/crippled.sh"; then bad "12: cripple did not change the regex (the control cannot be shown to fail)"
 else out=$(BRIEF_LATEST_BODY="$fresh" bash "$T/crippled.sh" "$T/d" 2>&1); rc=$?
   case "$out" in *"extractor control read 'nothing' for a planted body naming 2031-01-02"*) [ "$rc" -eq 2 ] && ok || bad "12: control fired but exit $rc, wanted 2";; *) bad "12: crippled extractor passed its own control: $out";; esac; fi
+# 13-16: the closed record (Janus, 12-24): disk is a floor, the web is the only fresh source
+plant_closed 2026-12-10 2026-12-11 2026-12-12
+run - "brief age: latest page HTTP 000, and the disk record is closed (current.md says the pointer deliveries stopped), so the age cannot be measured this fire; disk 2026-12-12 is a floor, not the newest brief — UNMEASURABLE (NOT OK)" 2 "13: closed record and a failed fetch is unmeasurable, not STALE off the frozen record"
+run "$fresh" "ok: newest brief 2026-12-21 (web), age 0 d (record tolerates 1 d); disk 2026-12-12 (record closed), latest page names 2026-12-21" 0 "14: closed record and a fresh page: ok from the web, the record named closed"
+old=$(body '<a href="/internal/briefs/2026-12-15-brief/">x</a>')
+run "$old" "STALE: newest brief 2026-12-15 (web) is 6 d old; largest gap in record is 1 d; disk 2026-12-12 (record closed), latest page names 2026-12-15" 1 "15: closed record and a page naming an old brief is STALE from the web"
+run "$nodate" "brief age: latest page read 200 but names no dated brief, and the disk record is closed" 2 "16: closed record and a page with no dated address is unmeasurable"
 echo "brief age tests: $pass passed, $fail failed"
 [ "$fail" -eq 0 ]
