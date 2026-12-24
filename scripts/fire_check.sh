@@ -610,33 +610,78 @@ else echo "  tracked names: $tn tracked, $tq git would quote, $tsp with a space$
 # __pycache__ into the tree and would trip the tree check), node --check.
 # Control: a planted file with a syntax error in scratch must read red, or the
 # sweep is blind. Red files are named; a red count is NOT OK.
+# Brief 12-24 (Klatch units 676-677): a gate that picks its population by file
+# name cannot see the files named differently, and the repair that mattered
+# was printing the excluded set. Measured 12-24 with an independent rule
+# (shebang or executable bit anywhere in the tree): the name rule missed one
+# file, scripts/hooks/pre-commit (no extension), the hook that runs every
+# commit gate. So the population is now every file under scripts/ (recursive)
+# with a script extension OR a shebang, parsed by its shebang's interpreter;
+# what is still left out is printed with its reason, and so is the split of
+# the outside set: called by another script, or run by hand only (named).
 sweep=$(python3 -I - <<'PYS' 2>/dev/null
-import ast,os,subprocess,sys,tempfile
-files=sorted(f for f in os.listdir('scripts') if f.endswith(('.sh','.py','.js')) and os.path.isfile(os.path.join('scripts',f)))
-def parses(path):
-    if path.endswith('.sh'): return subprocess.run(['bash','-n',path],capture_output=True).returncode==0
-    if path.endswith('.js'): return subprocess.run(['node','--check',path],capture_output=True).returncode==0
+import ast,os,subprocess,sys,tempfile,re
+def shebang(p):
+    try:
+        with open(p,'rb') as h: b=h.readline()
+        return b.decode('ascii','replace') if b.startswith(b'#!') else ''
+    except OSError: return ''
+allfiles=sorted(os.path.relpath(os.path.join(r,f),'scripts') for r,_,fs in os.walk('scripts') for f in fs if not f.endswith('.pyc') and '__pycache__' not in r)
+def kind(rel):
+    p=os.path.join('scripts',rel)
+    if rel.endswith('.sh'): return 'sh'
+    if rel.endswith('.py'): return 'py'
+    if rel.endswith('.js'): return 'js'
+    sb=shebang(p)
+    if 'bash' in sb or sb.strip().endswith('/sh') or ' sh' in sb: return 'sh'
+    if 'python' in sb: return 'py'
+    if 'node' in sb: return 'js'
+    return ''
+kinds={f:kind(f) for f in allfiles}
+files=[f for f in allfiles if kinds[f]]
+left=[f for f in allfiles if not kinds[f]]
+def reason(f):
+    if f.endswith('.json'): return 'data'
+    return 'no script extension and no shebang' if not shebang(os.path.join('scripts',f)) else 'shebang of an interpreter this sweep has no parser for'
+leftout=' '.join(f+'('+reason(f).replace(' ','_')+')' for f in left) or '-'
+def parses(path,k):
+    if k=='sh': return subprocess.run(['bash','-n',path],capture_output=True).returncode==0
+    if k=='js': return subprocess.run(['node','--check',path],capture_output=True).returncode==0
     try: ast.parse(open(path,encoding='utf-8',errors='replace').read(),filename=path); return True
     except SyntaxError: return False
-red=[f for f in files if not parses(os.path.join('scripts',f))]
+red=[f for f in files if not parses(os.path.join('scripts',f),kinds[f])]
 prog=set()
-import re
 for src in ['scripts/fire_check.sh','.github/workflows/pages.yml']+[os.path.join('scripts',f) for f in files if f.startswith('test_') and f.endswith('.sh')]:
-    try: prog|=set(m.split('/')[-1] for m in re.findall(r'scripts/[A-Za-z0-9_./-]+\.(?:sh|py|js)',open(src).read()))
+    try: prog|=set(m.split('scripts/',1)[1] for m in re.findall(r'scripts/[A-Za-z0-9_./-]+\.(?:sh|py|js)',open(src).read()))
     except OSError: pass
+prog|={f for f in files if f.startswith('hooks/')}  # the hook runs on every commit; the hooks check above reads it
 outside=[f for f in files if f not in prog]
+texts={}
+for r,_,fs in list(os.walk('scripts'))+list(os.walk('.github')):
+    for f in fs:
+        q=os.path.join(r,f)
+        try: texts[q]=open(q,encoding='utf-8',errors='replace').read()
+        except OSError: pass
+def called(f):
+    b=os.path.basename(f); pat=re.compile(r'(?<![A-Za-z0-9_.-])'+re.escape(b)+r'(?![A-Za-z0-9_-])')
+    return any(q!=os.path.join('scripts',f) and pat.search(t) for q,t in texts.items())
+by_hand=[f for f in outside if not called(f)]
 d=tempfile.mkdtemp(dir=os.environ.get('FIRE_CHECK_SCRATCH') or None)
 bad=os.path.join(d,'planted.py'); open(bad,'w').write('def (:\n')
 badsh=os.path.join(d,'planted.sh'); open(badsh,'w').write('if then fi (\n')
-ctl=int(not parses(bad))+int(not parses(badsh))
-print(len(files),sum(f.endswith('.sh') for f in files),sum(f.endswith('.py') for f in files),sum(f.endswith('.js') for f in files),len(red),len(outside),ctl,' '.join(red[:5]))
+ctl=int(not parses(bad,'py'))+int(not parses(badsh,'sh'))
+print(len(files),sum(k=='sh' for k in kinds.values()),sum(k=='py' for k in kinds.values()),sum(k=='js' for k in kinds.values()),len(red),len(outside),len(outside)-len(by_hand),len(by_hand),ctl,len(left))
+print(leftout)
+print(' '.join(by_hand) or '-')
+print(' '.join(red[:5]) or '-')
 PYS
 )
-read -r sn ssh spy sjs sred sout sctl srednames <<< "${sweep:-}"
+read -r sn ssh spy sjs sred sout scalled shand sctl sleft <<< "$(printf '%s\n' "${sweep:-}" | sed -n 1p)"
+sleftout=$(printf '%s\n' "${sweep:-}" | sed -n 2p); shandnames=$(printf '%s\n' "${sweep:-}" | sed -n 3p); srednames=$(printf '%s\n' "${sweep:-}" | sed -n 4p)
 if [ -z "$sweep" ]; then echo "  scripts parse: sweep did not run — UNMEASURABLE (NOT OK)"
 elif [ "${sctl:-0}" != 2 ]; then echo "  scripts parse: control read $sctl of 2 planted unparsable files as red — the sweep is blind (NOT OK)"
 elif [ "${sred:-0}" != 0 ]; then echo "  scripts parse: $sred of $sn scripts do not parse ($srednames) (NOT OK)"
-else echo "  scripts parse: all $sn scripts in scripts/ parse ($ssh sh, $spy py, $sjs js); $sout of $sn are outside the fire check's, the workflow's and the suites' program (render and pipeline tooling, grouped in the handoff) (control: 2 planted unparsable files read red, 2)"; fi
+else echo "  scripts parse: all $sn scripts under scripts/ parse ($ssh sh, $spy py, $sjs js, by extension or shebang); left out of the sweep: $sleft ($sleftout); $sout of $sn are outside the fire check's, the workflow's and the suites' program: $scalled called by another script, $shand run by hand only ($shandnames) (control: 2 planted unparsable files read red, 2)"; fi
 # Brief 11-29 (Klatch): the status-after read, compared with st0 taken before
 # the sync. The comparer's control plants one extra status line and must see a
 # difference, so a 0-change verdict is not a broken compare.
