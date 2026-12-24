@@ -24,3 +24,9 @@ Drain: closed; nothing deferred without a blocker (the asks to xian carry theirs
 - Mail CLEAN at the wake since 10:40 (the memo itself already merged).
 
 Drain: edits committed here; push, proof and the fire check on the pushed commit follow in this wake. Nothing deferred without a blocker: the asks to xian carry theirs in the handoff table.
+
+## 13:07 PST — mail wake closed
+
+- 49f8048 deployed (workflow) in 181 s; fire check on it clean, 81 lines, the brief-age line reading ok with the record named closed; handoff 24 of 24. Mail CLEAN twice, the second read just before this entry.
+
+Drain: closed; nothing deferred without a blocker (the asks to xian carry theirs in the handoff table).
