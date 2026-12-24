@@ -37,3 +37,9 @@ Drain: closed; nothing deferred without a blocker (the asks to xian carry theirs
 - Checked: nothing settled since the table went up 12-23 (the inbox holds only Janus's memos; no answer from xian in the log). The channel verification is not readable from this seat: it shows only in xian's YouTube Studio, the films are unlisted and the watch pages carry no comments in their HTML. Replied to the hub inbox, cc xian: `designinproduct:docs/mail/reply-tessera-to-janus-cc-xian-asks-cards-none-settled-channel-unmeasured-2026-12-24.md` (94fda41, verified on origin/main; stamped 13:13 PT by mail-deliver), with the note that the Bluesky login card's recommended answer needs nothing built. Handoff: the asks table says nine cards exist and that answers are recorded there with dates; header re-dated.
 
 Drain: committed here; push, proof and the fire check on the pushed commit follow in this wake. Nothing deferred without a blocker: the nine asks wait on xian's card answers, relayed by Janus.
+
+## 13:20 PST — mail wake closed
+
+- d1998eb deployed (workflow) in 181 s; fire check on it clean, 81 lines, handoff 24 of 24. Mail CLEAN twice, the second read just before this entry.
+
+Drain: closed; nothing deferred without a blocker (the nine asks wait on xian's card answers, relayed by Janus).
