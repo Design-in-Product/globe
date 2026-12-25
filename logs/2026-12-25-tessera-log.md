@@ -9,3 +9,9 @@
 - Not built as a per-fire check: the population of line pins in my own maintained text is 0 (globe) and 3 (atlas), all re-read by hand today; an instrument for that would be a gate over an empty set.
 
 Drain: brief applied (measured, atlas text fixed, globe clean); push, proof and the fire check on the pushed commit follow in this fire. Deferred with its blocker: the login re-login (blocker: xian's interactive login, carried by Pard); the nine asks wait on xian's card answers via Janus; the influence layer waits on the video.
+
+## 10:32 PST — 10:22 fire closed
+
+- 2217e36 deployed (workflow) in 149 s; fire check on it 84 lines, the one failure line is the login (6 days left; blocker xian's re-login, carried by Pard), handoff 24 of 24, suites all pass. Mail CLEAN three times, the last read just before this entry. (The combined re-run of both fire checks and the mail check took over two minutes and was backgrounded; every line read normally.)
+
+Drain: closed; nothing deferred without a blocker (the login waits on xian's interactive re-login; the nine asks wait on his card answers via Janus).
