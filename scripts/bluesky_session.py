@@ -12,8 +12,9 @@ fleet's classifier (the web seat was refused one on 2026-10-07 even on xian's
 direct go), so this script never reads that file. It takes the password from
 GLOBE_BLUESKY_APP_PASSWORD in the environment (set by whoever launches it:
 xian's shell, a LaunchAgent, or a host-side helper), or from --password-file
-on a human run. With neither it says so and exits 3: the session read is
-parked until xian chooses the hand-over path. Prints "session OK" with the handle and DID, the
+on a human run. With neither it says so and exits 3: xian chose the hand run
+(12-25, by voice via Janus), so a person runs this when replies need checking and
+nothing runs unattended. Prints "session OK" with the handle and DID, the
 notification counts, and with --list one line per notification (reason, time,
 author handle, the first 80 characters). It never prints the password, never
 writes anything to disk, and never posts: posting is the approval queue's
@@ -47,8 +48,8 @@ def main(argv):
         with open(path) as f:
             secret = f.read().strip()
     if not secret:
-        print("bluesky: no hand-over path armed — the app password is in a credential file this seat does not open; "
-              "set GLOBE_BLUESKY_APP_PASSWORD for the session, or run with --password-file by hand; session not read"); return 3
+        print("bluesky: not armed — xian chose the hand run (12-25): run with --password-file by hand when replies need checking, "
+              "or set GLOBE_BLUESKY_APP_PASSWORD if a launcher is ever asked for; the credential file stays unread; session not read"); return 3
     try:
         s = call("POST", "com.atproto.server.createSession", {"identifier": HANDLE, "password": secret})
     except urllib.error.HTTPError as e:
