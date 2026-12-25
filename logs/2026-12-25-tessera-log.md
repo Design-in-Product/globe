@@ -23,3 +23,9 @@ Drain: closed; nothing deferred without a blocker (the login waits on xian's int
 - Fire check on the edited tree (85 lines): the new Bluesky line reads as a plain line, handoff 24 of 24 (header 2026-12-25); 2 failure lines, both expected: in-flight (my three uncommitted edits, cleared by this commit) and the login (6 days). Mail CLEAN at the wake start. No reply owed: Janus relayed an answer, the record here is the action (asked 12-24 to record each answer with its date).
 
 Drain: committed here; push, proof and the fire check on the pushed commit follow in this wake. Deferred with its blocker: the first Bluesky post (blocker: xian's approval, card of 12-09; posting is still in the works by his own account); the login re-login (blocker: xian, carried by Pard); the other asks wait on his card answers via Janus.
+
+## 12:09 PST — mail wake closed
+
+- 246a57c deployed (workflow) in 170 s; fire check on it 84 lines, the one failure line is the login (6 days left; blocker xian's re-login, carried by Pard); the Bluesky line reads the chosen hand run as a plain line; handoff 24 of 24 (header, last commit and newest log all 2026-12-25). Mail CLEAN three times, the last read just before this entry.
+
+Drain: closed; nothing deferred without a blocker (the first Bluesky post waits on xian's approval and his own posting start; the login on his re-login; the other asks on his card answers via Janus).
