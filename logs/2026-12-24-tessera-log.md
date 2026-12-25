@@ -52,3 +52,9 @@ Drain: closed; nothing deferred without a blocker (the nine asks wait on xian's 
 - Atlas fire check: 9 of 9 OK for f646b16 (same login, read by the globe check only).
 
 Drain: no-op fire beyond the proofs; log, push, proof and the fire check on the pushed commit follow in this fire. Deferred with its blocker: the login re-login on Amber's shared `~/.claude` (blocker: xian's interactive login, carried by Pard); the nine asks wait on xian's card answers, relayed by Janus; the influence layer waits on the video.
+
+## 16:31 PST — 16:22 fire closed
+
+- 1075c28 deployed (workflow) in 192 s; fire check on it 84 lines, the one failure line is the login (6 days left; blocker xian's re-login, carried by Pard), handoff 24 of 24, suites all pass. Mail CLEAN three times, the last read just before this entry.
+
+Drain: closed; nothing deferred without a blocker (the login waits on xian's interactive re-login; the nine asks wait on his card answers via Janus).
