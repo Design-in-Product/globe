@@ -43,3 +43,12 @@ Drain: committed here; push, proof and the fire check on the pushed commit follo
 - d1998eb deployed (workflow) in 181 s; fire check on it clean, 81 lines, handoff 24 of 24. Mail CLEAN twice, the second read just before this entry.
 
 Drain: closed; nothing deferred without a blocker (the nine asks wait on xian's card answers, relayed by Janus).
+
+## 16:26 PST — cycle fire (16:22): login 6 days left (xian, Pard carries it); brief still 12-24; both closes proven deployed
+
+- Synced: globe already at 0a160e2, atlas at f646b16. Brief page: HTTP 200, names 2026-12-24, applied at the 10:22 fire; nothing new to apply. Mail CLEAN at the fire start (four repos fetched).
+- Proofs owed from the last closes: 0a160e2 deployed (workflow) in 0 s; atlas f646b16 deployed (workflow) in 0 s.
+- Fire check (16:22 run, 84 lines): VERDICT 1 failure line, 0 unmeasured — **login (/Users/xian/.claude): expires 2026-12-31T22:54:09.425Z — 6 days left, renew now (NOT OK)**. First red read of this expiry (yesterday's 16:22 run was clean, 7 days). Renewal is xian's interactive re-login on Amber's shared `~/.claude`, the config dir every seat on it uses; Pard's cycle-check read the same 6 days this morning and he put it to xian in session (his 12-24 log: logout then login renews it; it pairs with the weekend restart). Same shape as 12-01 to 12-04, when his card carried it and the line went green on 12-04. Not added to the asks table (a fire-check line, not a decision; precedent 12-04). Everything else green: pages deployed for 0a160e2, retry census 2 of 10 unchanged, scripts parse 73 of 73, brief age 0 d (record closed), handoff 24 of 24.
+- Atlas fire check: 9 of 9 OK for f646b16 (same login, read by the globe check only).
+
+Drain: no-op fire beyond the proofs; log, push, proof and the fire check on the pushed commit follow in this fire. Deferred with its blocker: the login re-login on Amber's shared `~/.claude` (blocker: xian's interactive login, carried by Pard); the nine asks wait on xian's card answers, relayed by Janus; the influence layer waits on the video.
