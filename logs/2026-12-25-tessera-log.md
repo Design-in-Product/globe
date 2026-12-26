@@ -29,3 +29,10 @@ Drain: committed here; push, proof and the fire check on the pushed commit follo
 - 246a57c deployed (workflow) in 170 s; fire check on it 84 lines, the one failure line is the login (6 days left; blocker xian's re-login, carried by Pard); the Bluesky line reads the chosen hand run as a plain line; handoff 24 of 24 (header, last commit and newest log all 2026-12-25). Mail CLEAN three times, the last read just before this entry.
 
 Drain: closed; nothing deferred without a blocker (the first Bluesky post waits on xian's approval and his own posting start; the login on his re-login; the other asks on his card answers via Janus).
+
+## 16:24 PST — cycle fire (16:22): no-op; login 5 days left; both closes proven deployed
+
+- Synced: globe already at a94751a, atlas at 18d2755; both deployed (workflow), 0 s each. Brief page still names 2026-12-25 (applied at the 10:22 fire). Mail CLEAN at the fire start.
+- Fire check (16:22 run, 84 lines): VERDICT 1 failure line, 0 unmeasured — the login (expires 2026-12-31, 5 days left; blocker xian's interactive re-login on Amber's shared `~/.claude`). Pard's log today tracks it as a card item paired with the macOS update, so the ask is on his rollup. Everything else green, including the Bluesky line in its chosen-state wording. Atlas fire check 9 of 9 OK for 18d2755.
+
+Drain: no-op fire beyond the proofs; log, push, proof and the fire check on the pushed commit follow in this fire. Deferred with its blocker: the login re-login (blocker: xian, Pard's card); the first Bluesky post (blocker: xian's approval and his posting start); the other asks wait on his card answers via Janus; the influence layer waits on the video.
