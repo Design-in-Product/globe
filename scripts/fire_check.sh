@@ -21,6 +21,17 @@
 # missing TSV read 0/0, the bulk sweep read "none", and the VERDICT read an
 # empty capture — and a part-run abort — as clean). Each is named now, and
 # run_checks ends with a sentinel the verdict requires.
+#
+# Brief 12-26 (Klatch census rule, parts 1-4): a published count carries its
+# unit and key beside the number, and a count that holds its own planted
+# examples prints N total, P planted, N-P pre-existing, else it is a count and
+# never a rate. Measured 2026-12-26 over the 11 control clauses this script
+# prints: every control plants OUTSIDE the published population (a piped
+# string, a name fed to check-ignore, a literal byte string, a mktemp dir), so
+# no headline count here contains a plant; each count line names its unit and
+# key. A second derivation from the keys alone agreed (4229 tracked, 1 with a
+# space, 0 quoted; 72 by extension + 1 by shebang = 73 scripts). A new control
+# that must plant inside its population prints the three figures.
 set -uo pipefail
 ts() { TZ=America/Los_Angeles date "+%F %T %Z"; }
 # The repo is the one this script lives in, not the caller's cwd (the atlas twin, run from this
