@@ -45,3 +45,10 @@ Drain: assembled and committed here; push, proof, the memo to Janus with the lin
 - Handoff: the 10-21 ghost ask row reads moved 12-26 with the page and the three shapes to pick from; the "deliberately unresolved" note points there; header re-dated.
 
 Drain: handoff moved and committed here; push, proof and the fire check on the pushed commit follow. Deferred with its blocker: the fix itself (blocker: xian's pick after watching the side-by-side); the login (blocker: xian, Pard's card); the other asks on his card answers via Janus.
+
+## 12:16 PST — mail wake closed (the ghost side-by-side)
+
+- 3ce259c deployed (workflow) in 180 s; fire check on it 85 lines, the one failure line is the login (5 days left; blocker xian's re-login, Pard's card), handoff 24 of 24, declarations 1 live and 0 expired. Mail CLEAN three times since the pass ended, the last read just before this entry.
+- The pass's declaration row (window to 12:28) retired here: the pass completed at 12:05 and nothing of mine runs on the GPU; the 240 frames stay in `~/globe-render/ghost_hardcut_2026-12-26/` (416 MB) for the full fix if xian picks hard cuts.
+
+Drain: closed; nothing deferred without a blocker (the fix waits on xian's pick after the side-by-side; the login on his re-login; the other asks on his card answers via Janus).
