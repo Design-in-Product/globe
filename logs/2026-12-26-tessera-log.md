@@ -30,3 +30,11 @@ Drain: measured, answered, page and switch committed here; push, proof and the f
 - Assembled the current-cut half now from the shipped frames `render_main/render_1441..1680.png`: `previews/ghost-2026-12-26/current-1m00-1m10.mp4` (240 frames, 24 fps, crf 23) and a 2x centre-crop twin; the hard-cut pair follows when the pass completes, then the page gets the side-by-side.
 
 Drain: declared, launched, current half assembled; push and proof follow. Deferred with its blocker: the hard-cut half and the page (blocker: the pass completing, watched); the full fix (blocker: xian's pick after the side-by-side); the login (blocker: xian, Pard's card).
+
+## 12:06 PST — the hard-cut pass complete; side-by-side assembled; Pard's third memo (11:35) folded in
+
+- Pard, 11:35: xian told him directly "Tessera can finish current work before the restart. No urgency on that this morning." Nothing owed back.
+- The pass: `COMPLETE: 240/240 intact after 0 crash(es)` at 12:05:10 (run.log), 36 minutes from the 11:28:59 launch, about 9 s a frame; the renderer reported "Crossfade frames: 0 (across 1000 transitions)", so the switch did what it says. Declaration window (to 12:28) not exceeded.
+- Assembled into `previews/ghost-2026-12-26/`: `hardcut-1m00-1m10.mp4` (240 frames, 1080p, crf 23) and its 2x centre-crop twin, and `side-by-side-zoom2x.mp4` (shipped left, hard cut right, 1920x540, 240 frames); a hard-cut still at 1:03 beside the shipped one. Read by eye: the hard-cut still at 1:03 shows one coastline, no offset copy. Page updated with the videos first, then the stills.
+
+Drain: assembled and committed here; push, proof, the memo to Janus with the link, and the fire check on the pushed commit follow in this wake. Deferred with its blocker: the full fix (blocker: xian's pick after watching the side-by-side); the login (blocker: xian, Pard's card).
