@@ -62,7 +62,7 @@ def png_complete(path):
             return f.read(12) == b"\x00\x00\x00\x00IEND\xaeB`\x82"
     except OSError:
         return False
-CROSSFADE_HALF = 1  # frames from each side of transition = 2-frame crossfade window
+CROSSFADE_HALF = int(os.environ.get("CROSSFADE_HALF", "1"))  # frames from each side of a transition; 1 = the shipped 2-frame crossfade, 0 = hard cuts (the 1:03 ghost test, 12-26)
 
 # Renderer: set to True for fast drafts, False for final quality
 USE_EEVEE = False
