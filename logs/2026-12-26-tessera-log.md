@@ -8,3 +8,9 @@
 - Changed: the convention is written into both fire checks' docblocks (plants sit outside the population; a control that must plant inside prints the three figures), both parse; the handoff rows for the fire check carry the measurement; headers bumped. No emitter text changed, so the verdict suites stand as they are.
 
 Drain: brief applied (measured, docblocks and handoffs); push, proof and the fire check on the pushed commit follow in this fire. Deferred with its blocker: the login re-login (blocker: xian, Pard's card); the first Bluesky post (blocker: xian's approval and his posting start); the other asks wait on his card answers via Janus; the influence layer waits on the video.
+
+## 10:31 PST — 10:22 fire closed
+
+- 505d3ce deployed (workflow) in 148 s; fire check on it 84 lines, the one failure line is the login (5 days left; blocker xian's re-login, Pard's card), handoff 24 of 24 (header, last commit and newest log all 2026-12-26). Mail CLEAN three times, the last read just before this entry.
+
+Drain: closed; nothing deferred without a blocker (the login waits on xian's interactive re-login; the first Bluesky post on his approval; the other asks on his card answers via Janus).
