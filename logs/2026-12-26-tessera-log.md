@@ -38,3 +38,10 @@ Drain: declared, launched, current half assembled; push and proof follow. Deferr
 - Assembled into `previews/ghost-2026-12-26/`: `hardcut-1m00-1m10.mp4` (240 frames, 1080p, crf 23) and its 2x centre-crop twin, and `side-by-side-zoom2x.mp4` (shipped left, hard cut right, 1920x540, 240 frames); a hard-cut still at 1:03 beside the shipped one. Read by eye: the hard-cut still at 1:03 shows one coastline, no offset copy. Page updated with the videos first, then the stills.
 
 Drain: assembled and committed here; push, proof, the memo to Janus with the link, and the fire check on the pushed commit follow in this wake. Deferred with its blocker: the full fix (blocker: xian's pick after watching the side-by-side); the login (blocker: xian, Pard's card).
+
+## 12:10 PST — side-by-side live and mailed; handoff moved
+
+- b227c27 deployed (workflow) in 170 s; the page and the stacked comparison video answer 200 on the site. Memo to Janus, cc xian and Pard (`designinproduct:docs/mail/tessera-to-janus-cc-xian-pard-the-103-side-by-side-is-up-2026-12-26.md`, 055c5a0): the link, what to judge, and that the next step is xian's pick.
+- Handoff: the 10-21 ghost ask row reads moved 12-26 with the page and the three shapes to pick from; the "deliberately unresolved" note points there; header re-dated.
+
+Drain: handoff moved and committed here; push, proof and the fire check on the pushed commit follow. Deferred with its blocker: the fix itself (blocker: xian's pick after watching the side-by-side); the login (blocker: xian, Pard's card); the other asks on his card answers via Janus.
