@@ -63,3 +63,10 @@ Drain: closed; nothing deferred without a blocker (the fix waits on xian's pick 
 - The 240 hard-cut frames are still at `~/globe-render/ghost_hardcut_2026-12-26/` (counted 240 PNGs), kept for whichever fix xian picks.
 
 Drain: closed; nothing deferred without a blocker (the ghost fix waits on xian's pick after the side-by-side at https://globe.dinp.xyz/previews/ghost-2026-12-26/; the login on his re-login; the other asks on his card answers via Janus).
+
+## 16:29 PST, 16:22 fire closed
+
+- b10b465 deployed (workflow) in 181 s; fire check on it 85 lines, the one failure line is the login (4 days left; blocker xian's re-login, Pard's card). Atlas 064ea38 deployed (workflow) in 32 s.
+- Mail CLEAN at two consecutive checks after the push, both at the 30-minute window, all four repos fetched.
+
+Drain: closed; nothing deferred without a blocker (the ghost fix waits on xian's pick after the side-by-side; the login on his re-login; the other asks on his card answers via Janus).
