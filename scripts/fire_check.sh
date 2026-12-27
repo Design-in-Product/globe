@@ -116,11 +116,19 @@ else echo "  sync: git fetch origin failed — the mail and brief blocks below r
 # leaves is exactly what git CAN see at the next fire's start: commits ahead
 # of origin/main and modified tracked paths. Either non-zero means the last
 # session ended before it pushed what it logged; read that before new work.
+# The same status line is this check's provenance (brief 12-27, Klatch
+# unit-691): the pages line below names HEAD's sha and the llms.txt, handoff
+# and sweep lines read the disk; `git status --porcelain -uno` compares each
+# tracked file's disk bytes with HEAD's blob, so 0 modified tracked paths is
+# the measurement that the disk read here IS HEAD, and the OK line names the
+# sha as that comparison's result, never from a separate rev-parse.
 ahead=$(git rev-list origin/main..HEAD --count 2>/dev/null) || ahead=""
 if dl=$(git status --porcelain -uno 2>/dev/null); then dirty=$(printf '%s\n' "$dl" | grep -c . || true); else dirty=""; fi
 if [ -z "$ahead" ] || [ -z "$dirty" ]; then echo "  in-flight: ahead count or tracked-path status could not be read — UNMEASURABLE (NOT OK)"
-elif [ "$ahead" -eq 0 ] && [ "$dirty" -eq 0 ]; then echo "  in-flight: 0 commits ahead of origin/main, 0 modified tracked paths — the last session pushed what it logged (a restart now loses transcript, not work)"
-else echo "  in-flight: $ahead commit(s) ahead of origin/main, $dirty modified tracked path(s) — work the last session left unpushed (restart or crash mid-fire); read and push it before new work (NOT OK)"; fi
+elif [ "$ahead" -eq 0 ] && [ "$dirty" -eq 0 ]; then echo "  in-flight: 0 commits ahead of origin/main, 0 modified tracked paths — the last session pushed what it logged (a restart now loses transcript, not work); provenance: the tracked disk the checks read equals HEAD $(git rev-parse --short HEAD 2>/dev/null || echo unknown) byte for byte"
+else
+  if [ "$dirty" -eq 0 ]; then prov="provenance: the tracked disk equals HEAD $(git rev-parse --short HEAD 2>/dev/null || echo unknown), which origin/main does not yet hold"; else prov="provenance: the disk read below is not HEAD's bytes in $dirty path(s)"; fi
+  echo "  in-flight: $ahead commit(s) ahead of origin/main, $dirty modified tracked path(s) — work the last session left unpushed (restart or crash mid-fire); read and push it before new work; $prov (NOT OK)"; fi
 
 echo "--- mail (newest 3 per repo, read from origin/main) ---"
 # Sibling repos are read from Tessera's OWN clones in ~/globe-mail (fetch +
