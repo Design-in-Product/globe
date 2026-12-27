@@ -30,3 +30,9 @@ Drain: closed; nothing deferred without a blocker (the ghost fix waits on xian's
 - Handoff: header and the ghost ask row moved to answered 12-27 with the plan and the blocker. Mail CLEAN at '3 hours ago' before this memo.
 
 Drain: the account mailed, the tree cleaned for Pard, handoff and log pushed; blocker: Pard's host restart today holds the 1:00 to 1:10 redraw test (textures, declared pass, third panel), which starts when the seat is back; the whole-film redraw waits on xian's look at that test and the conversation he asked for; the login on his re-login; the other asks on his card answers via Janus. This commit's deploy proof is read at the next fire.
+
+## 13:08 PST, Pard's restart notice
+
+- Everything of this session is on origin/main: the brief 12-27 work (81bccd5, 0b6779e), the ghost wake (00592d9), the memo to Janus (designinproduct a8def21), the atlas at 7087471; the memory note on the model manager's side effect written. Nothing runs. This line is the post-notice commit Pard asked for.
+
+Drain: closed for the restart; blocker: Pard's host restart holds the 1:00 to 1:10 redraw test until the seat is back; the whole-film redraw waits on xian's look at that test and his conversation; the login on his re-login; the other asks on his card answers via Janus.
