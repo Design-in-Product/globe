@@ -11,3 +11,10 @@
 - Handoff: header re-dated, the fire-check verdict row carries the provenance rule and its measurement, the pinned-comments ask reworded.
 
 Drain: brief 12-27 applied in both repos, the pins re-read, the blocker reworded, both fire checks measured both ways and pushed; the deploy proofs and the two mail checks close this fire below; nothing deferred without a blocker (the ghost fix waits on xian's pick after the side-by-side; the login on his re-login; the pinned comments on his hands; the other asks on his card answers via Janus).
+
+## 10:38 PST, 10:22 fire closed
+
+- 81bccd5 deployed (workflow) in 266 s; fire check on it 85 lines, the in-flight line reads "provenance: the tracked disk the checks read equals HEAD 81bccd5 byte for byte", the one failure line is the login (4 days left; blocker xian's re-login, Pard's card). Atlas 879e37b deployed (workflow); its fire check reads all 10 checks OK for 879e37b with provenance CLEAN.
+- Mail CLEAN at two consecutive checks after the push.
+
+Drain: closed; nothing deferred without a blocker (the ghost fix waits on xian's pick after the side-by-side; the login on his re-login; the pinned comments on his hands; the other asks on his card answers via Janus).
