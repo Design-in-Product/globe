@@ -55,3 +55,10 @@ Drain: mail-key fix committed and pushed, the fire checks read, the textures dra
 - Handoff: header and the ghost row (the test is up; waits on xian's look and his conversation).
 
 Drain: the test rendered, assembled, committed and pushed; the memo to Janus and xian goes once the page proves deployed, in this fire's close; the whole-film redraw waits on xian's look at the test and the conversation he asked for; the host restart on Exec's clear to Pard; the other asks on his card answers via Janus.
+
+## 17:22 PST, 16:22 fire closed
+
+- 3318a0c deployed (workflow) in 170 s; the page and its new files read 200 from the site (index 5723 B, the three-way clip 3633866 B, the ages 9400 B, the still 136633 B). Memo sent: `designinproduct:docs/mail/tessera-to-janus-cc-xian-pard-the-coastline-redraw-test-is-up-beside-the-other-two-2026-12-27.md` (0cbb729, verified on origin/main).
+- Fire check on 3318a0c: 82 lines, VERDICT clean, no failure line (the login line green since this afternoon, 0 live declarations). Atlas fire check earlier this fire: all 10 checks OK for 7087471. Mail CLEAN at two consecutive checks after the push.
+
+Drain: closed; nothing deferred without a blocker (the whole-film redraw waits on xian's look at the test and the conversation he asked for; the host restart on Exec's clear to Pard; the other asks on his card answers via Janus).
