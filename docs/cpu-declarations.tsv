@@ -6,4 +6,3 @@
 # expired row is itself reported by name. "If you cannot name when it ends, it
 # does not belong here." Write a row at LAUNCH TIME with scripts/declare_render.sh —
 # never ahead of a pass that has not started. No live row = nothing is running.
-Blender	2026-12-27T17:37	tessera	coastline-redraw test pass, frames 1441-1680 on per-frame textures, no crossfade (xian's pick 12-27; Exec holds the restart)

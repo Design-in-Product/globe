@@ -9,11 +9,18 @@ p.lead,li,.cap{color:var(--muted)}img,video{width:100%;background:#000;border:1p
 </style></head><body>
 <h1>The crossfade ghost: where it shows</h1>
 <p class="lead">Stills from the shipped main films (globe v8 and flat v8), cropped to the centre at 1.5×, at the four moments the land-change measurement ranks highest. The ghost is the faint second copy of each coastline, offset by one million years of motion: every frame outside the holds is a blend of two textures 1 Myr apart. The hard-cut side-by-side for 1:00 to 1:10 is first; the stills follow.</p>
-<h2>Side by side: 1:00 to 1:10, the shipped cut and the hard-cut test</h2>
+<h2>Side by side: 1:00 to 1:10, the shipped cut and the hard-cut test (12-26)</h2>
 <p class="lead">Left, the shipped film (every frame a blend of two textures 1 Myr apart). Right, the same 240 frames rendered with the crossfade off: each texture shown crisp for 2 or 3 frames, 8 to 12 steps a second. Same renderer, same camera, same textures; one switch. Both at the centre of the frame, enlarged 2×, so the ghost and the step shimmer are easy to see; the full-frame clips are below.</p>
 <video controls preload="metadata" src="side-by-side-zoom2x.mp4"></video><p class="cap">Left: shipped. Right: hard cuts. Centre crop at 2×. Pause anywhere and step with the keyboard (period and comma keys in most browsers).</p>
 <div class="pair"><div><video controls preload="metadata" src="current-1m00-1m10.mp4"></video><p class="cap">Shipped cut, full frame</p></div><div><video controls preload="metadata" src="hardcut-1m00-1m10.mp4"></video><p class="cap">Hard cuts, full frame</p></div></div>
 <div class="pair"><div><img src="globe-1m03s-439Ma.jpg" alt="shipped globe at 1:03"><p class="cap">1:03, shipped (blend)</p></div><div><img src="globe-1m03s-439Ma-hardcut.jpg" alt="hard-cut globe at 1:03"><p class="cap">1:03, hard cut (one texture)</p></div></div>
+<h2>The redraw test (12-27): 1:00 to 1:10 with one texture per frame, drawn at the frame's exact age</h2>
+<p class="cap">xian's pick on 12-27 was neither hard-cut option but a plan to redraw the coastlines. This is that plan on the same ten seconds: the 240 frames each get their own map from the Merdith 2021 model at the frame's exact age (a run of two or three frames at a whole million years is spread across it), and the crossfade is off. Shipped left, hard cuts middle, redraw right, centre crop at 2&times;. Pause and step with the keyboard (period and comma).</p>
+<video controls preload="metadata" src="side-by-side-three-zoom2x.mp4"></video>
+<video controls preload="metadata" src="side-by-side-hardcut-redraw-zoom2x.mp4"></video><p class="cap">Left: hard cuts (yesterday's test). Right: redraw. Centre crop at 2&times;.</p>
+<div class="pair"><div><video controls preload="metadata" src="hardcut-1m00-1m10.mp4"></video><p class="cap">Hard cuts, full frame</p></div><div><video controls preload="metadata" src="redraw-1m00-1m10.mp4"></video><p class="cap">Redraw, full frame</p></div></div>
+<div class="pair"><div><img src="globe-1m03s-439Ma-hardcut.jpg" alt="hard-cut globe at 1:03"><p class="cap">1:03, hard cut</p></div><div><img src="globe-1m03s-439Ma-redraw.jpg" alt="redraw globe at 1:03"><p class="cap">1:03, redraw</p></div></div>
+<p class="cap">The age of every frame in the window is in <a href="redraw-window-ages.tsv">redraw-window-ages.tsv</a>. The generator is the shipped one (<code>scripts/generate_frames.py</code>, run at fractional ages); a fresh 439 Ma map equals the shipped texture pixel for pixel, so the redraw changes only how often the map is drawn.</p>
 <h2>Where it shows: stills at the four worst moments</h2>
 <h2>1:03, 439 Ma (the moment xian saw): 15.9 % of land pixels change at this step</h2>
 <div class="pair"><div><img src="globe-1m03s-439Ma.jpg" alt="globe at 1:03"><p class="cap">Globe</p></div><div><img src="flat-1m03s-439Ma.jpg" alt="flat at 1:03"><p class="cap">Flat, same frame</p></div></div>
