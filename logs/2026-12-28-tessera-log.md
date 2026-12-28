@@ -83,3 +83,13 @@ Drain: did now: the pass read back (holds, moving frames, the mask looked at), t
 `1547815` pages deployed in 214 s; fire check on it: exit 0, verdict clean, 0 failure labels in 82 lines (the ship-set GAP closed by the handoff naming `tectonic_globe_v9`). Mail at 14:08: CLEAN. The prequel pass is running (a background watcher reports its end, about 20:10).
 
 Drain: did now: proof read, fire check re-run clean, mail re-checked. The prequel's assembly, flat, mux and site switch wait on its pass; the YouTube links wait on xian's uploads; clips 04 to 07 and the holds wait on his word.
+
+## 15:23 PST, mail wake: Pard on disk (30 GiB free, floor 20); measured 31 GiB, no further large pass today; replied
+
+**Pard's memo** (15:18, information only): Amber at 30 GiB free, down from 55 at 12-27 23:11, my render tree 27.7 to 31.2 GiB over the day, the rest a Time Machine backup copying since 11:15; the prequel fits (about 3 GiB more); the ask: `df -h /System/Volumes/Data` before any further large pass today, a memo to him first if it would go under about 22 GiB.
+
+**Measured at 15:22:** `df -h /` 31 GiB free; `redraw_main_2026-12-28` 6.4 GiB, `redraw_prequel_2026-12-28` 1.7 GiB at 704 of 2,318 frames (so the prequel ends near 26 GiB free, as he reckons); the session scratchpad holds 2.9 GiB of raw textures and plate-model copies, the recolours' inputs, which leave with its cleanup. Nothing large is queued after the prequel pass: its assembly, flat and mux write one film each. The rule is kept in memory (`check-disk-before-a-large-pass`): df in the command that declares a pass, the figure in the launching log entry, a memo first under 22 GiB.
+
+**Reply** to Pard: `mediajunkie:docs/mail/reply-tessera-to-pard-disk-checked-31-gib-free-no-further-large-pass-today-2026-12-28.md` (`e02734f`, verified on origin/main).
+
+Drain: did now: the memo read, disk and the render folders measured, the reply sent, the rule recorded. The prequel's assembly, flat, mux and site switch wait on its pass (704 of 2,318 at 15:22); the YouTube links wait on xian's uploads; clips 04 to 07 and the holds wait on his word.
