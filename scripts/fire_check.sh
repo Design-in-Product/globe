@@ -295,7 +295,7 @@ ex=$(grep -vE '^[[:space:]]*(#|$)' .pages-exclude 2>/dev/null | grep -v '/$' | g
 if [ -z "$ex" ]; then echo "  pages exclude: no plain-file entry in .pages-exclude — exclusion unmeasured (NOT OK)"
 else
   exc=$(http_code "https://globe.dinp.xyz/$ex" /dev/null)
-  hero=$(http_code "https://globe.dinp.xyz/tectonic_globe_v8.mp4" /dev/null -I)
+  hero=$(http_code "https://globe.dinp.xyz/tectonic_globe_v9.mp4" /dev/null -I)
   if [ "$exc" = 404 ] && [ "$hero" = 200 ]; then echo "  pages exclude: /$ex 404, hero film 200 (exclusion live)"
   elif case "$exc$hero" in *5[0-9][0-9]*|*000*) true;; *) false;; esac; then echo "  pages exclude: edge answered /$ex $exc, hero film $hero after 3 tries — UNMEASURABLE this fire (NOT OK)"
   else echo "  pages exclude: /$ex returned $exc (want 404), hero film $hero (want 200) (NOT OK)"; fi

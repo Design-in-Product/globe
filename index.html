@@ -9,7 +9,7 @@
     <meta property="og:title" content="Tectonic Globe">
     <meta property="og:description" content="1.8 billion years of continental drift, and 250 million more, in three films">
     <meta property="og:type" content="video.other">
-    <meta property="og:video" content="https://globe.dinp.xyz/tectonic_globe_v8.mp4">
+    <meta property="og:video" content="https://globe.dinp.xyz/tectonic_globe_v9.mp4">
     <meta property="og:video:type" content="video/mp4">
     <meta property="og:video:width" content="1920">
     <meta property="og:video:height" content="1080">
@@ -395,7 +395,7 @@
 
     <div class="hero-video-wrap">
         <video id="hero-video"
-               src="tectonic_globe_v8.mp4"
+               src="tectonic_globe_v9.mp4"
                poster="poster_v8.png"
                controls
                playsinline
@@ -486,10 +486,16 @@
             <video src="tectonic_globe_v7.mp4" poster="poster_v7.png" controls playsinline preload="none"></video>
         </div>
 
-        <div class="version-card current">
+        <div class="version-card">
             <h3><span>v8</span> &mdash; Cobalt and brass</h3>
             <p class="version-desc">The palette. Earth tones give way to brass continents on a cobalt ocean, across every film, both projections and the Explore keyframes. No new science: the same frames, recoloured role by role (ocean, land, coastline, ridge, trench) with the anti-aliased edges and the prequel's probability cloud preserved, then re-rendered through the same Cycles setup. Three candidates were rendered as stills first; eleven hours of GPU time followed the pick, not the other way round.</p>
             <video src="tectonic_globe_v8.mp4" poster="poster_v8.png" controls playsinline preload="none"></video>
+        </div>
+
+        <div class="version-card current">
+            <h3><span>v9</span> &mdash; One map per frame</h3>
+            <p class="version-desc">The coastline redraw. Until v8 the globe wore one map per million years and dissolved between neighbours, so for two frames at every step the coastlines were drawn twice, a faint doubled edge most visible where the plates move fastest (around 1:03). Now every frame carries its own map drawn at that frame's exact age, a third or a half of a million years apart, and the dissolve is gone. Same palette, same camera, same science; the four holds are the same pictures as before.</p>
+            <video src="tectonic_globe_v9.mp4" poster="poster_v8.png" controls playsinline preload="none"></video>
         </div>
 
     </div>
@@ -570,7 +576,7 @@
     // (null) would fall back to the globe and disable the Flat button.
     const FILMS = {
         deep:   { globe: 'tectonic_prequel_globe_v3.mp4', flat: 'tectonic_prequel_v3.mp4' },
-        main:   { globe: 'tectonic_globe_v8.mp4',         flat: 'tectonic_flat_v8.mp4' },
+        main:   { globe: 'tectonic_globe_v9.mp4',         flat: 'tectonic_flat_v9.mp4' },
         future: { globe: 'tectonic_sequel_globe_v3.mp4',  flat: 'tectonic_sequel_flat_v3.mp4' },
     };
     const ERA_BTNS = ['btn-deep', 'btn-main', 'btn-future'];

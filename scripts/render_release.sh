@@ -26,7 +26,7 @@
 # The 16:9 cut is the shipped film's own camera and pace (its corner clock and era stamp already
 # burned in), NOT the portrait re-aim or re-timing: at 0.6x / 0.4x clips the portrait runs longer.
 # Measured 2026-12-09: each shipped globe film has exactly its camera path's frame count
-# (tectonic_globe_v8.mp4 2738 = camera_path_spin_v8.json; tectonic_prequel_globe_v3.mp4 2318 =
+# (tectonic_globe_v9.mp4 2738 = camera_path_spin_v8.json, v8 until 12-28; tectonic_prequel_globe_v3.mp4 2318 =
 # prequel_camera_path_v3.json; tectonic_sequel_globe_v3.mp4 1795 = sequel_camera_path.json), and the
 # burned-in time at every clip boundary frame reads the path's time_ma there (1335 and 1000 Ma;
 # 0, +90, +200, +250 Myr), so film frame n IS anim_frame n in all three. A kit whose segments come
@@ -69,7 +69,7 @@ PY
 
 film_for() {  # shipped landscape film for a source camera path; only what has been measured
   case "$1" in
-    camera_path_spin_v8.json) echo "$repo/tectonic_globe_v8.mp4";;
+    camera_path_spin_v8.json) echo "$repo/tectonic_globe_v9.mp4";;  # v9 since 12-28: the coastline redraw, same path, one texture per frame
     prequel_camera_path_v3.json) echo "$repo/tectonic_prequel_globe_v3.mp4";;
     sequel_camera_path.json) echo "$repo/tectonic_sequel_globe_v3.mp4";;
     *) echo "";;
