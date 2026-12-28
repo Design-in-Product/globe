@@ -27,3 +27,11 @@ Drain: the main film's Blender pass runs under its row (blocker: wall clock, unt
 Denominator: the flat's equality check ran on 2 of 2,738 frames (the two the renderer dumps); the hold-frame check on the globe pass waits for frame 229 (the 900 Ma hold begins at anim frame 228).
 
 Drain: the main pass runs under its row (blocker: wall clock, about 14:55); the prequel textures run under theirs (blocker: wall clock, about 09:05), then their recolour at two jobs, then the prequel pass is declared and launched when the main pass ends; the clip redraws wait on xian's yes or no; the upload is his.
+
+## 08:24 PST, same wake: the main pass reads back right at its first hold; the rest is chained
+
+- Read-back at 08:23, 241 frames in: the two interior frames of the 900 Ma hold compared (render_0235, render_0240) equal the shipped render in 0.000 % of pixels, max channel difference 1, as a hold must (same texture, same camera). Three moving frames (render_0002, 0100, 0200) differ from the shipped ones in 0.61, 0.45 and 1.06 % of pixels (max channel difference 76 to 127): the coastline shift of a fractional age against a whole one, nothing else. Control: two adjacent shipped frames differ in 2.36 %. Denominator: 5 of 241 frames rendered so far, 2 of them hold frames.
+- Chained so nothing waits on a fire: `~/globe-render/redraw_prequel_2026-12-28/prequel_chain.sh` (log `chain.log` there) waits for the two texture workers, checks 1,118 intact raw textures, recolours at two jobs with the ramp set's land ramp under the open row (to 09:53), builds the prequel frames dir (801 shipped links plus 1,118 new), waits for the main pass's COMPLETE line, assembles `tectonic_globe_v9.mp4` with `assemble_globe.py`, then runs `declare_render.sh 7` and launches `prequel_run.sh` (2,318 frames) only on its exit 0; otherwise it logs NOT launched and the next fire declares by hand. The music mux and the staging of the files stay by hand at the next fire that finds the films done.
+- Pushed: 0db381e deployed (246 s).
+
+Drain: the main pass runs (blocker: wall clock, about 14:55); the prequel textures and their recolour run under the row to 09:53 (blocker: wall clock); the prequel pass is declared and launched by the chain when the main pass completes; the clip redraws wait on xian's yes or no; the upload is his.
