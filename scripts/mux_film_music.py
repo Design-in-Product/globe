@@ -17,6 +17,10 @@ Usage: scripts/mux_film_music.py [CACHE_DIR]
   Downloads the recordings into CACHE_DIR (default: ./music-cache, ignored by git) and
   verifies each against the SHA-1 Commons publishes, then writes the six files into
   previews/social/youtube/music/ (listed in .pages-exclude: not served on the site).
+  FILMS_DIR=dir reads the silent films from dir instead of the repo root (a render
+  folder before the films are staged); FILMS_ONLY=main,prequel limits the run to the
+  films named. A film whose file is not there yet is reported and skipped, so the
+  flat cut can be muxed while the globe cut is still rendering (12-28 redraw).
 """
 import hashlib, json, os, subprocess, sys, urllib.parse, urllib.request
 
@@ -31,8 +35,10 @@ PIECES = {
     "suk": "Suk - Meditation on the Old Czech Chorale Saint Wenceslas, Op. 35a (Musopen String Quartet).flac",
     "brahms": "Brahms - Symphony No. 1 in C minor, Op. 68 - II. Andante sostenuto (Musopen Symphony).flac",
 }
-FILMS = {  # film: (duration s by the camera path, videos in the repo root)
-    "main": (114.083, ["tectonic_globe_v8.mp4", "tectonic_flat_v8.mp4"]),
+FILMS_DIR = os.environ.get("FILMS_DIR", ROOT)
+FILMS_ONLY = [f for f in os.environ.get("FILMS_ONLY", "").split(",") if f]
+FILMS = {  # film: (duration s by the camera path, videos in FILMS_DIR, the repo root by default)
+    "main": (114.083, ["tectonic_globe_v9.mp4", "tectonic_flat_v9.mp4"]),  # v9: the coastline redraw, 12-28
     "prequel": (96.583, ["tectonic_prequel_globe_v3.mp4", "tectonic_prequel_v3.mp4"]),
     "sequel": (74.792, ["tectonic_sequel_globe_v3.mp4", "tectonic_sequel_flat_v3.mp4"]),
 }
@@ -73,6 +79,8 @@ def main():
     info = commons_info()
     os.makedirs(OUT, exist_ok=True)
     for film, piece, start in PLAN:
+        if FILMS_ONLY and film not in FILMS_ONLY:
+            continue
         D, videos = FILMS[film]
         flac = fetch(piece, *info[PIECES[piece]])
         ex = os.path.join(CACHE, f"excerpt_{film}_{piece}.wav")
@@ -87,7 +95,10 @@ def main():
         print(f"{film:8s} {piece:8s} start {start:6.1f} s, {D:.1f} s: {I:.1f} LUFS → gain {gain:+.1f} dB → {I2:.1f} LUFS, peak {tp2:.1f} dBTP")
         for v in videos:
             out = os.path.join(OUT, v[:-4] + "-music.mp4")
-            run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(ROOT, v), "-i", norm, "-map", "0:v:0", "-map", "1:a:0",
+            if not os.path.exists(os.path.join(FILMS_DIR, v)):
+                print("   ", v, "is not in", FILMS_DIR, "yet: skipped")
+                continue
+            run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(FILMS_DIR, v), "-i", norm, "-map", "0:v:0", "-map", "1:a:0",
                  "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out])
             print("   ", os.path.relpath(out, ROOT), os.path.getsize(out), "bytes")
 
