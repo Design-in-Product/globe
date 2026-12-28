@@ -21,6 +21,16 @@ Run (nohup-detached per convention; output OUTSIDE the repo):
 
 Resume is free (complete PNGs are skipped; truncated ones re-rendered).
 Split across workers with FRAME_START/FRAME_END env vars (inclusive indices).
+
+Per-frame textures (the coastline redraw, xian 2026-12-28): set AGES_TSV to the
+table scripts/redraw_camera_path.py writes (columns anim_frame, age_ma, time_ma,
+geo_frame_idx, texture, kind). Then the rows of kind "new" are drawn instead of
+the whole-Ma series, each at its exact (fractional) age under the same ramp,
+jitter and registration, and saved under the row's texture name in OUT_DIR.
+WORKER/WORKERS (env) split those rows round-robin; FRAME_START/FRAME_END are
+ignored in this mode. Every perturbation is a deterministic function of
+(SEED, member, plate_id), so fractional ages between two whole-Ma frames are
+continuous with both.
 """
 
 import os
@@ -34,7 +44,10 @@ import cartopy.crs as ccrs
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA_DIR = os.path.join(ROOT, "data", "plate-models")
+DATA_DIR = os.path.expanduser(os.environ.get("PLATE_DATA_DIR", os.path.join(ROOT, "data", "plate-models")))
+# PLATE_DATA_DIR: a scratch COPY of data/plate-models for production runs. PlateModelManager
+# rewrites the tracked .metadata.json files and writes dated history/ backups wherever it
+# loads from (memory 2026-12-27); a copy keeps that out of the repo.
 OUT_DIR = os.path.expanduser(os.environ.get(
     "PREQUEL_OUT", "~/globe-render/prequel_frames"))
 os.makedirs(OUT_DIR, exist_ok=True)
@@ -270,6 +283,16 @@ def render_member(time_ma, u, member):
 
 
 indices = list(range(0, T_START - T_END + 1))   # 0..800
+AGES_TSV = os.environ.get("AGES_TSV", "")
+plan = None  # whole-Ma series
+if AGES_TSV:
+    import csv
+    rows = [r for r in csv.DictReader(open(AGES_TSV), delimiter="\t") if r["kind"] == "new"]
+    W, NW = int(os.environ.get("WORKER", "0")), int(os.environ.get("WORKERS", "1"))
+    plan = [(r["texture"], float(r["age_ma"])) for i, r in enumerate(rows) if i % NW == W]
+    indices = list(range(len(plan)))
+    FRAME_START = FRAME_END = -1
+    print(f"per-frame mode: worker {W}/{NW}, {len(plan)} of {len(rows)} new textures", flush=True)
 n_rendered = n_skipped = n_out_of_range = n_repaired = 0
 t0 = time.time()
 
@@ -278,14 +301,14 @@ for idx in indices:
        (FRAME_END >= 0 and idx > FRAME_END):
         n_out_of_range += 1
         continue
-    out = os.path.join(OUT_DIR, f"prequel_frame_{idx:04d}.png")
+    out = os.path.join(OUT_DIR, plan[idx][0] if plan else f"prequel_frame_{idx:04d}.png")
     if os.path.exists(out):
         if png_complete(out):
             n_skipped += 1
             continue
         print(f"  ⚠ frame {idx}: TRUNCATED PNG on disk — re-rendering", flush=True)
         n_repaired += 1
-    time_ma = T_START - idx
+    time_ma = plan[idx][1] if plan else T_START - idx
     u = u_ramp(time_ma)
     n = N_MEMBERS if u > 0 else 1
     acc = None
@@ -300,14 +323,14 @@ for idx in indices:
         layer = raster_rotate(render_boundary_layer(time_ma), b_alpha)
         a = (layer[..., 3:4] / 255.0) * b_alpha
         mean = mean * (1 - a) + layer[..., :3] * a
-    Image.fromarray(mean.astype(np.uint8)).save(out)
+    Image.fromarray(mean.astype(np.uint8)).save(out + ".part", format="PNG"); os.replace(out + ".part", out)
     n_rendered += 1
     done = n_rendered
     rate = done / (time.time() - t0)
     remaining = sum(1 for j in indices
                     if not (FRAME_START >= 0 and j < FRAME_START)
                     and not (FRAME_END >= 0 and j > FRAME_END)) - done - n_skipped
-    print(f"  ✓ [{idx:04d}] {time_ma} Ma (u={u:.2f}, {n} members) "
+    print(f"  ✓ [{idx:04d}] {time_ma:.4f} Ma (u={u:.2f}, {n} members) "
           f"— {rate * 3600:.0f} frames/h, ~{remaining / rate / 60:.0f} min left",
           flush=True)
 
