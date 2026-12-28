@@ -62,3 +62,10 @@ Drain: the test rendered, assembled, committed and pushed; the memo to Janus and
 - Fire check on 3318a0c: 82 lines, VERDICT clean, no failure line (the login line green since this afternoon, 0 live declarations). Atlas fire check earlier this fire: all 10 checks OK for 7087471. Mail CLEAN at two consecutive checks after the push.
 
 Drain: closed; nothing deferred without a blocker (the whole-film redraw waits on xian's look at the test and the conversation he asked for; the host restart on Exec's clear to Pard; the other asks on his card answers via Janus).
+
+
+## 18:58 PST, second restart notice from Pard (post-notice commit)
+
+Pard's second restart notice arrived after the 16:22 fire closed. Both trees were already clean and pushed at the notice: globe origin/main d0e1db6, atlas origin/main f460b1b; no Blender process running; the declaration row retired in 3318a0c. Nothing new to record since d0e1db6: no sends, no edits, no decisions. This entry is the one-line post-notice commit the protocol asks for; its sha goes back in the pane as `handoff <sha>`. Exec's 16:21 memo to Pard holds the restart until Piper Morgan's VPN sitting ends, so the restart timing is Pard's and Exec's.
+
+Drain: closed; nothing deferred without a blocker (the whole-film redraw waits on xian's look at the test and the conversation he asked for; the host restart on Exec's clear to Pard; the other asks on his card answers via Janus).
