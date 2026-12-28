@@ -7,4 +7,4 @@
 # does not belong here." Write a row at LAUNCH TIME with scripts/declare_render.sh —
 # never ahead of a pass that has not started. No live row = nothing is running.
 Blender	2026-12-28T15:46	tessera	coastline redraw, main film: all 2738 frames on per-frame textures, no crossfade (xian: redraw first, 12-28 07:02)
-Blender	2026-12-28T09:53	tessera	CPU, not Blender: prequel per-frame textures (1,118, two workers, BLAS threads pinned to one) then their recolour at two jobs; the coastline redraw, xian 12-28 07:05
+Blender	2026-12-28T20:58	tessera	coastline redraw, prequel: all 2318 frames on per-frame textures, no crossfade (xian: yes to the prequel, 12-28 07:05); launched by the chain when the main pass completed
