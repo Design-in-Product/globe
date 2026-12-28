@@ -20,6 +20,9 @@ drop tessera-to-janus-x-2026-12-21.md                           "5: bare filenam
 keep docs/mail/xian-via-janus-to-all-points-of-contact-x.md     "6: a to-all broadcast is mail to me"
 drop docs/mail/question-tessera-to-xian-x-2026-12-21.md         "7: my own question- outbound"
 drop docs/mail/memo-pard-to-janus-globe-topic-2026-12-21.md     "8: a memo about my project that does not name me"
+drop docs/mail/calliope-to-pard-cc-xian-set-routing-to-all-for-probe-6-2026-12-27.md "8b: to-all inside the subject slug is not a broadcast (12-27 false wake)"
+drop docs/mail/janus-to-themis-cc-xian-bounces-are-an-rsvp-to-all-guests-2026-10-24.md "8c: a second to-all shape from the hubs, addressed to another seat"
+keep docs/mail/exec-to-all-xian-thanks-the-crew-2026-10-30.md    "8d: a one-token sender's to-all broadcast is kept"
 fmok() { printf '%b' "$1" | addressed_to_me_fm >/dev/null && ok || bad "$2 — frontmatter should read as addressed to me"; }
 fmno() { printf '%b' "$1" | addressed_to_me_fm >/dev/null && bad "$2 — frontmatter should NOT read as addressed to me" || ok; }
 fmok '---\nfrom: janus\nto: tessera\n---\nbody\n'                 "9: to: tessera"

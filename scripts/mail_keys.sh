@@ -13,8 +13,12 @@
 #
 # naming_me_key: stdin = memo filenames, one per line, with or without the
 # docs/mail/ prefix; prints those addressed to me — to- or cc-tessera, or a
-# broadcast (to-all) — never my own outbound (tessera-to-).
-naming_me_key() { grep -iE 'tessera|to-all' | grep -viE '^(docs/mail/)?(memo-|reply-|question-)?tessera-to-'; }
+# broadcast (to-all) — never my own outbound (tessera-to-). A broadcast is
+# `<sender>-to-all-…`: "to-all" as the memo's FIRST recipient token. A later
+# "to-all" is subject text (12-27: "…-slack-wake-routing-to-all-for-probe-6-…"
+# and "…-rsvp-to-all-guests-…" woke this seat for memos addressed to others;
+# 2 of the 6 to-all filenames in the two hubs were such text).
+naming_me_key() { grep -viE '^(docs/mail/)?(memo-|reply-|question-)?tessera-to-' | awk '{ s=tolower($0) } s ~ /tessera/ { print; next } { sub(/^(docs\/mail\/)?(memo-|reply-|question-)?/, "", s); i=index(s, "-to-"); if (i > 0 && substr(s, i, 8) == "-to-all-") print }'; }
 # naming_me_complement: the same list minus what naming_me_key keeps (the names
 # whose frontmatter must be opened). Exact-line match; the sentinel keeps the
 # pattern file non-empty when nothing matched (an empty -f file is "match
