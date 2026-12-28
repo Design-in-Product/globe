@@ -77,3 +77,9 @@ Drain: did now: the two deploy proofs read, the fire check re-run on the pushed 
 Denominator: 2,738 of 2,738 frames rendered and intact; 3 of 3 holds identical; 2 of 2 upload films muxed; 2 of 2 films on the site; 1 memo delivered; the prequel pass 1 of 1 launched by the chain.
 
 Drain: did now: the pass read back (holds, moving frames, the mask looked at), the globe v9 muxed, both films and the site switch shipped and proved, the fire check run on the pushed commit, the memo sent, the handoff and log. The prequel's assembly, flat, Suk mux and site switch wait on its pass (ends about 20:10; a background watcher reports its end). Moving the YouTube links waits on xian's uploads; clips 04 to 07 and the holds wait on his word.
+
+## 14:15 PST, cont.: the handoff commit deployed and the fire check is clean on it
+
+`1547815` pages deployed in 214 s; fire check on it: exit 0, verdict clean, 0 failure labels in 82 lines (the ship-set GAP closed by the handoff naming `tectonic_globe_v9`). Mail at 14:08: CLEAN. The prequel pass is running (a background watcher reports its end, about 20:10).
+
+Drain: did now: proof read, fire check re-run clean, mail re-checked. The prequel's assembly, flat, mux and site switch wait on its pass; the YouTube links wait on xian's uploads; clips 04 to 07 and the holds wait on his word.
