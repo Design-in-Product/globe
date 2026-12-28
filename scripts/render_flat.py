@@ -37,7 +37,7 @@ FRAME_PREFIX = os.environ.get("FRAME_PREFIX", "globe_frame_")  # prequel: preque
 FPS = 24
 RES_X = 1920
 RES_Y = 960  # 2:1 equirectangular aspect ratio
-CROSSFADE_HALF = 1  # frames from each side of transition = 2-frame crossfade window
+CROSSFADE_HALF = int(os.environ.get("CROSSFADE_HALF", "1"))  # frames from each side of a transition; 1 = the shipped 2-frame crossfade, 0 = one texture per frame (the coastline redraw, 12-28)
 
 # Lens-per-hold reveals (flat-v7, xian-approved arc). Holds are detected as
 # runs of ≥ MIN_HOLD frames at constant time_ma; lenses are assigned in arc
