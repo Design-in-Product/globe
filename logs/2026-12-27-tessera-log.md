@@ -69,3 +69,10 @@ Drain: closed; nothing deferred without a blocker (the whole-film redraw waits o
 Pard's second restart notice arrived after the 16:22 fire closed. Both trees were already clean and pushed at the notice: globe origin/main d0e1db6, atlas origin/main f460b1b; no Blender process running; the declaration row retired in 3318a0c. Nothing new to record since d0e1db6: no sends, no edits, no decisions. This entry is the one-line post-notice commit the protocol asks for; its sha goes back in the pane as `handoff <sha>`. Exec's 16:21 memo to Pard holds the restart until Piper Morgan's VPN sitting ends, so the restart timing is Pard's and Exec's.
 
 Drain: closed; nothing deferred without a blocker (the whole-film redraw waits on xian's look at the test and the conversation he asked for; the host restart on Exec's clear to Pard; the other asks on his card answers via Janus).
+
+
+## 20:00 PST, third restart notice from Pard (post-notice commit)
+
+Pard's third restart notice arrived; the second's handoff sha 52b8d43 was on origin/main already and nothing has changed since: tree clean, no sends, no edits, no Blender process. This is the fresh post-notice line the protocol asks for; its sha goes back in the pane.
+
+Drain: closed; nothing deferred without a blocker (the whole-film redraw waits on xian's look at the test and the conversation he asked for; the host restart on Pard's clock; the other asks on his card answers via Janus).
