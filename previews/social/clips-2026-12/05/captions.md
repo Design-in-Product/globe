@@ -2,6 +2,8 @@
 
 Kit written 2026-12-09 on xian's yes to the social strategy (`docs/design/social-media-strategy-2026-12-05.md` § 3.2). Release 1 (clips plan v2 § 3). Source: main film, animation frames 1709–2262; clock 350 Ma to 201 Ma; about 23 s at 24 fps. Files beside this note when the Release 1 pass has run: `clip05_9x16.mp4` (TikTok, Reels, Shorts), `clip05_16x9.mp4` (Bluesky, Mastodon, LinkedIn). Science claims below are what the Merdith et al. 2021 model shows at these frames, nothing more precise.
 
+**Redrawn 2026-12-29** (xian via Claude Duet, 09:34: "Redraw them"): the same frames and the same camera, every frame on its own coastline map at its exact age with the crossfade off, as the main film's v9 and the prequel's v4 got on 12-28 (1 new texture (272 frames reuse the main redraw's maps, 281 keep the shipped ones)). The two files beside this note were replaced in place under the same names: `clip05_9x16.mp4` 626 frames (footage plus the 3 s end card), `clip05_16x9.mp4` 554 frames cut from `tectonic_globe_v9.mp4` (frames 1709–2262). Length and voice-over plan unchanged. Read-back and numbers: the 12-29 log.
+
 ## Captions (each ends in the URL)
 
 **Hook (TikTok):** Watch a supercontinent form. 350 to 200 million years ago the continents collide into Pangaea. 23 seconds, 150 million years. globe.dinp.xyz
