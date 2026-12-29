@@ -39,7 +39,7 @@ FILMS_DIR = os.environ.get("FILMS_DIR", ROOT)
 FILMS_ONLY = [f for f in os.environ.get("FILMS_ONLY", "").split(",") if f]
 FILMS = {  # film: (duration s by the camera path, videos in FILMS_DIR, the repo root by default)
     "main": (114.083, ["tectonic_globe_v9.mp4", "tectonic_flat_v9.mp4"]),  # v9: the coastline redraw, 12-28
-    "prequel": (96.583, ["tectonic_prequel_globe_v3.mp4", "tectonic_prequel_v3.mp4"]),
+    "prequel": (96.583, ["tectonic_prequel_globe_v4.mp4", "tectonic_prequel_v4.mp4"]),  # v4: the coastline redraw, 12-28
     "sequel": (74.792, ["tectonic_sequel_globe_v3.mp4", "tectonic_sequel_flat_v3.mp4"]),
 }
 PLAN = [("main", "borodin", 0.0), ("prequel", "suk", 65.8), ("sequel", "brahms", 167.5)]

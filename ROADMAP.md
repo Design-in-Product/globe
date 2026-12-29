@@ -23,7 +23,7 @@ During the variable-pacing hold frames at major supercontinents (Rodinia, Gondwa
 
 ---
 
-### 2. Deep time — prequel series — SHIPPED 2026-08-10, now v3 (2026-10-20: opening spin + amber cloud, `tectonic_prequel_globe_v3.mp4` + `tectonic_prequel_v3.mp4`; v1 was `tectonic_prequel_globe_v1.mp4` + `tectonic_prequel_v1.mp4`, 1800→1000 Ma, chains into the main film; commit `03d27b6`)
+### 2. Deep time — prequel series — SHIPPED 2026-08-10, now v4 (2026-12-28: the coastline redraw, one texture per frame and no dissolve, `tectonic_prequel_globe_v4.mp4` + `tectonic_prequel_v4.mp4`; v3 2026-10-20: opening spin + amber cloud, `tectonic_prequel_globe_v3.mp4` + `tectonic_prequel_v3.mp4`; v1 was `tectonic_prequel_globe_v1.mp4` + `tectonic_prequel_v1.mp4`, 1800→1000 Ma, chains into the main film; commit `03d27b6`)
 
 Extend further into the past beyond 1 Ga (Rodinia).
 

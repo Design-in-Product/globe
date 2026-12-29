@@ -28,6 +28,9 @@ previews/social/youtube/music/tectonic_sequel_flat_v3-music.mp4
 # The v9 upload films (the coastline redraw, 2026-12-28), same rule.
 previews/social/youtube/music/tectonic_flat_v9-music.mp4
 previews/social/youtube/music/tectonic_globe_v9-music.mp4
+# The prequel v4 upload films (the coastline redraw, 2026-12-28), same rule.
+previews/social/youtube/music/tectonic_prequel_globe_v4-music.mp4
+previews/social/youtube/music/tectonic_prequel_v4-music.mp4
 # Raw plate-model inputs (GPlates .gpml / rotations), read by the render
 # scripts only; Explore loads scrubber_assets/.
 data/plate-models/
