@@ -34,3 +34,14 @@ Tectonic Globe is a registered participant in the Design in Product cross-pollin
 ---
 
 *Cross-pollination reader hookup set up by Janus, 2026-06-26. Tessera + xian own the substantive mandate (ROADMAP.md), the current state (`docs/handoff-tessera-2026-09-29.md`, living) and the conventions above. Tessera runs on a duty cycle: LaunchAgent fires 10:22 and 16:22 PT plus mail wakes, all logged.*
+
+## Strict rules (moved out of memory 2026-12-28, Claude Code 2.1.348: memory is no longer read as instructions; review in `docs/operations/memory-rules-review-2026-12-28.md`)
+
+1. **Never `git config user.name` or `user.email` in a checkout another agent commits from** (`~/globe-mail/*`, any sibling seat's tree): it pins the repository, not the person, and 190 of Pard's commits carried my name (2026-09-26). Commit with `git -c user.name='Tessera (Tectonic Globe)' -c user.email='tessera@tectonicglobe.local'` every time.
+2. **Every run that takes more than one core gets a row from `scripts/declare_render.sh HOURS "reason"` before it starts** (Blender passes, recolours, texture passes; HOURS at most 12; Pard's cpu-hogs check reads origin/main). Run the script on its own line and launch only on its exit 0, never behind a pipe; a rejected push is no declaration (2026-12-09, 2026-12-28).
+3. **Before any pass that writes frames or textures, `df -h /System/Volumes/Data`;** if it would take free space under about 22 GiB, mail Pard first (his floor is 20 GiB; 2026-12-28).
+4. **Flat parity:** every hero film ships in both globe and flat projection on one timeline, and no era is "shipped" with a disabled Flat toggle (xian, 2026-10-06).
+5. **Never edit a shell script a live process may be reading** (`pgrep -f <script>` first): bash reads by byte offset and the running copy derails; wait, or write the new file and `mv` it over (2026-10-16).
+6. **Load plate models from a scratch copy of `data/plate-models/`** (`PLATE_DATA_DIR`, `--data-dir`): `PlateModelManager` rewrites tracked `.metadata.json` files and writes `history/` backups, and a dirty tree fails the fire check's provenance and refuses a seat restart (2026-12-27).
+7. **Name a memo draft by the convention before `scripts/send_mail.sh`** (`reply-tessera-to-<recipient>-cc-<cc>-<topic>-<date>.md` or `tessera-to-…`): the script delivers under the draft's basename (2026-12-21).
+8. **A dataset's licence comes from the record that hosts the files** (the Zenodo, Figshare or OSF API field), never from the describing paper; the Köppen set was recorded as CC BY-NC-ND for 83 days when the data was CC BY 4.0 (2026-11-03).
