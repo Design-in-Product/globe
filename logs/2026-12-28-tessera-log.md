@@ -105,3 +105,11 @@ Drain: did now: the memo read, disk and the render folders measured, the reply s
 Denominator: 2 of 2 fire checks clean; 5 of 5 prequel frames read back as expected; 1,202 of 2,318 rendered.
 
 Drain: did now: both syncs, mail, the brief re-read at its dated address, both fire checks, the prequel read-back. The prequel's assembly, flat, Suk mux and site switch wait on its pass (ends about 19:05; the background watcher reports it); the YouTube links wait on xian's uploads; clips 04 to 07 and the holds wait on his word.
+
+## 16:29 PST, cont.: correction, the brief's body is unchanged; both pushes deployed
+
+**Correction.** The 16:22 entry says the brief "CHANGED since the morning read (5861 vs 6045 chars)". A line diff of the two stripped pages shows the whole difference is page chrome: the dated page carries the site navigation before the title where the latest page carried it after, and the build stamp moved from 08:05 to 11:27 PT. Every line of the brief's body is the same. The morning comparison cut the text at the first occurrence of the title, which sits in a different place on the two pages. Nothing new to apply.
+
+**Proofs.** globe `78e4b94` deployed in 256 s; atlas `1383a72` in 32 s. Mail at 16:29: CLEAN.
+
+Drain: did now: the brief diffed line by line and the entry corrected, both proofs read, mail re-checked. The prequel's assembly, flat, Suk mux and site switch wait on its pass (ends about 19:05); the YouTube links wait on xian's uploads; clips 04 to 07 and the holds wait on his word.
