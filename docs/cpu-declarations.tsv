@@ -7,3 +7,4 @@
 # does not belong here." Write a row at LAUNCH TIME with scripts/declare_render.sh —
 # never ahead of a pass that has not started. No live row = nothing is running.
 Blender	2026-12-29T10:43	tessera	CPU, not Blender: coastline redraw, clips 06 and 07 textures, 383 per-frame maps at 2 workers with BLAS pinned, then the recolour (xian via Duet: redraw clips 04 to 07, 12-29 09:34)
+Blender	2026-12-29T15:22	tessera	coastline redraw, clips 04 to 07: 1,402 portrait frames on per-frame textures, no crossfade (xian via Duet: redraw them, 12-29 09:34); textures and recolour ran on the 10:0x CPU row
