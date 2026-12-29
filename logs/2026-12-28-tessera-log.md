@@ -93,3 +93,15 @@ Drain: did now: proof read, fire check re-run clean, mail re-checked. The preque
 **Reply** to Pard: `mediajunkie:docs/mail/reply-tessera-to-pard-disk-checked-31-gib-free-no-further-large-pass-today-2026-12-28.md` (`e02734f`, verified on origin/main).
 
 Drain: did now: the memo read, disk and the render folders measured, the reply sent, the rule recorded. The prequel's assembly, flat, mux and site switch wait on its pass (704 of 2,318 at 15:22); the YouTube links wait on xian's uploads; clips 04 to 07 and the holds wait on his word.
+
+## 16:25 PST, 16:22 fire: both checks clean; the prequel pass at 1,202 of 2,318 with 0 crashes and its holds read back identical; mail CLEAN
+
+**Sync and mail.** globe `9524041`, atlas `c62f37c`, both up to date; `mail_check.sh "2026-12-28 15:18"`: CLEAN. Brief 12-28 at its dated address: CHANGED since the morning read (5861 vs 6045 chars) (the three findings were measured at 10:22).
+
+**Fire checks.** globe: exit 0, verdict clean, 0 failure labels in 82 lines (`/private/tmp/claude-501/s/055627880713/scratchpad/fc-globe-1228-1622.txt`). atlas: all 10 checks OK for `c62f37c` (`fc-atlas-1228-1622.txt` beside it).
+
+**The prequel pass** (`~/globe-render/redraw_prequel_2026-12-28/render_prequel`): 1,202 of 2,318 frames at 16:22, 0 relaunches, 8.7 s a frame since 13:58, so it ends near 19:05, inside its row to 20:58. Disk 30 GiB free, load 10. Read back against the shipped v3 render (`palette_cobalt-brass/render_prequel_v3`, compare_frames.py, half resolution, more than 24 levels): inside the 1800 Ma hold `render_0070` 0.000 % (max diff 1); inside the 1452 Ma hold `render_1000` 0.000 % (max diff 1); `render_1150` 0.000 % (max diff 25); the hold's last frame `render_0134` 0.044 % (max diff 39), the shipped frame there carried the dissolve toward the next map and the new one does not; a moving frame `render_0600` 0.048 % (max diff 42). The prequel's maps are soft (the probability cloud), so its redraw moves far fewer pixels than the main film's; the holds are the same pictures.
+
+Denominator: 2 of 2 fire checks clean; 5 of 5 prequel frames read back as expected; 1,202 of 2,318 rendered.
+
+Drain: did now: both syncs, mail, the brief re-read at its dated address, both fire checks, the prequel read-back. The prequel's assembly, flat, Suk mux and site switch wait on its pass (ends about 19:05; the background watcher reports it); the YouTube links wait on xian's uploads; clips 04 to 07 and the holds wait on his word.
