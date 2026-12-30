@@ -32,4 +32,6 @@ deliver=~/Development/mediajunkie/scripts/mail-deliver.sh
 [ -x "$deliver" ] || { echo "send_mail: $deliver missing or not executable (Pard's tool, mediajunkie main)" >&2; exit 2; }
 grep -q '^reply-to: globe:docs/mail/' "$memo" || { echo "send_mail: memo lacks 'reply-to: globe:docs/mail/' (baseline field, 2026-10-08)" >&2; exit 3; }
 grep -qE '^date:[[:space:]]*now' "$memo" || echo "send_mail: note — memo carries a hand stamp; 'date: now' lets the tool write it (xian 10-30)" >&2
+# Name gate (brief 12-30): the delivered name is the draft's basename, so judge it here, before the tool runs.
+bash scripts/check_memo_name.sh "${inbox%/}/$(basename "$memo")" || exit $?
 exec "$deliver" "$clone" "${inbox%/}/$(basename "$memo")" < "$memo"
