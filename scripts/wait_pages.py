@@ -27,7 +27,7 @@ measured 354 s (12-07), 313, 441 and 525 s (12-10); the 525 s run outlived the
 is the path's own ceiling (gates ~90 s + 30 s + 600 s); a timeout is a
 right-censored read, never a measurement (brief 12-10, Klatch unit-602).
 """
-import argparse, json, subprocess, sys, time
+import argparse, json, re, subprocess, sys, time
 
 REPO = "Design-in-Product/globe"
 
@@ -165,8 +165,20 @@ def main():
     ap.add_argument("--timeout", type=int, default=720)
     ap.add_argument("--every", type=int, default=10)
     a = ap.parse_args()
-    # the deployments API matches the full sha only; expand a short one
-    want = sh("git", "rev-parse", a.sha or "origin/main")
+    # the deployments API matches the full sha only; expand a short one.
+    # 12-30: the expansion runs in the CURRENT checkout. Run from another repo's
+    # tree, an unknown short sha expanded to "" and the loop waited the whole
+    # ceiling on a deploy that had been live for 9 minutes (atlas d9da458, proved
+    # from the globe tree). Judge both before waiting: the checkout must be the
+    # repo this copy asks about, and the sha must resolve to a commit in it.
+    origin = sh("git", "remote", "get-url", "origin")
+    if REPO.lower() not in origin.lower().replace(".git", ""):
+        print(f"pages: UNMEASURABLE — this checkout's origin is {origin or 'unset'}, not {REPO}; run the proof from the {REPO} clone", file=sys.stderr)
+        return 2
+    want = sh("git", "rev-parse", "--verify", "--quiet", f"{a.sha or 'origin/main'}^{{commit}}")
+    if not re.fullmatch(r"[0-9a-f]{40}", want):
+        print(f"pages: UNMEASURABLE — {a.sha or 'origin/main'} is not a commit in this checkout (git fetch origin, or check the sha)", file=sys.stderr)
+        return 2
     pages = api(f"repos/{REPO}/pages")
     if pages is None:
         # Cannot even learn which API to ask: say so and exit 2 (UNMEASURABLE),
