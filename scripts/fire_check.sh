@@ -337,6 +337,33 @@ hp=$(git config core.hooksPath); hv=""
 [ -x scripts/hooks/pre-commit ] || hv="${hv:+$hv; }pre-commit not executable"
 bash -n scripts/hooks/pre-commit 2>/dev/null || hv="${hv:+$hv; }pre-commit does not parse"
 [ -z "$hv" ] && echo "  hook: scripts/hooks, pre-commit executable and parses" || echo "  hook: $hv (NOT OK — commits will not be gated)"
+# Identity outcome (brief 12-31, Pard: when a rule forbids the setting a guard
+# demanded, measure what the guard protected). Protected property, one line: no
+# commit of mine lands under another name, and no commit that is not mail lands
+# under mine on a repo other agents commit from. Measured as outcomes, not
+# settings: (a) `git var GIT_AUTHOR_IDENT` in each of my four checkouts, the
+# identity a commit made there now would carry (local, env or global, whichever
+# git resolves); (b) on the two shared repos' origin/main (fetched by the mail
+# block above), commits authored by me in the last 30 days that touch any path
+# outside docs/mail/. Controls: the ident reader must see a `-c user.name`
+# override, and the author filter must match at least one of my mail commits.
+want_id='Tessera (Tectonic Globe) <tessera@tectonicglobe.local>'
+idbad=""; for c in "$PWD" "$HOME/globe-mail/atlas" "$HOME/globe-mail/designinproduct" "$HOME/globe-mail/mediajunkie"; do
+  got=$(git -C "$c" var GIT_AUTHOR_IDENT 2>/dev/null | sed 's/ [0-9][0-9]* [-+][0-9]*$//')
+  [ "$got" = "$want_id" ] || idbad="${idbad:+$idbad; }${c##*/} would commit as '${got:-nothing}'"
+done
+idctl=$(git -c user.name='planted-control' var GIT_AUTHOR_IDENT 2>/dev/null | sed 's/ <.*//')
+stray=0; mailn=0
+for r in designinproduct mediajunkie; do
+  s=$(git -C "$HOME/globe-mail/$r" log origin/main --author='Tessera (Tectonic Globe)' --since='30 days ago' --format='%h' --name-only 2>/dev/null | grep -v '^$' | grep -v '^[0-9a-f]\{7,\}$' | grep -vc '^docs/mail/')
+  m=$(git -C "$HOME/globe-mail/$r" log origin/main --author='Tessera (Tectonic Globe)' --since='120 days ago' --format='%h' -- docs/mail 2>/dev/null | wc -l | tr -d ' ')
+  stray=$((stray + ${s:-0})); mailn=$((mailn + ${m:-0}))
+done
+if [ "$idctl" != "planted-control" ]; then echo "  identity: ident reader control read '${idctl:-nothing}' for a planted -c user.name, expected planted-control — the reader is blind (NOT OK)"
+elif [ "$mailn" -eq 0 ]; then echo "  identity: author filter matched 0 of my mail commits on the shared repos in 120 days — the stray-commit read is blind (UNMEASURABLE) (NOT OK)"
+elif [ -n "$idbad" ]; then echo "  identity: $idbad — expected $want_id (NOT OK)"
+elif [ "$stray" -gt 0 ]; then echo "  identity: $stray commit(s) under my name outside docs/mail/ on designinproduct or mediajunkie origin/main in 30 days — a repo-local identity in someone else's checkout, or a commit of mine in the wrong tree (NOT OK)"
+else echo "  identity: all 4 checkouts would commit as Tessera (Tectonic Globe); 0 commits under my name outside docs/mail/ on the shared repos in 30 days (controls: planted name read back, $mailn mail commits matched)"; fi
 # The scheduler that wakes this seat (brief 11-01: a check needs a reader; the
 # LaunchAgent's own launchd logs are empty by design, so its state is read here,
 # by me, each fire). Fields from `launchctl list`: PID (or -), last exit, label.
