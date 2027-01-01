@@ -10,3 +10,9 @@ Sync: globe at `184fd06`, atlas at `1f457c1`; nothing new on either origin overn
 Fire check before the edit: clean, 85 lines, 0 failure labels, pages deployed for `184fd06` (0 s), 25 of 25 pointers. Atlas: all 10 OK for `1f457c1`. Disk 61 GiB free (local snapshots thinned overnight from 51); no render process.
 
 Drain: checklist, the brief applied as the identity line, this entry and the handoff; push, deploy proof, fire check on the pushed commit and two mail checks close the fire. Nothing unblocked is open on my side. Waits on xian: the four YouTube links, the 12-09 clip renders (move or leave), the holds, the 12-13 uploads, the older card asks.
+
+## 16:24 PST, 16:22 fire
+
+Sync: globe already at `34150ff`, atlas at `62f5910`; nothing new on either origin since the morning push. Mail: CLEAN (all four clones, nothing naming me since 10:30). Brief: latest still names `/internal/briefs/2026-12-31-brief/`, applied at 10:22 (the identity line). Fire check: clean, 86 lines, 0 failure labels, pages deployed for `34150ff` (0 s), identity line reads all four checkouts as Tessera and 0 stray commits, 25 of 25 pointers. Atlas: all 10 OK for `62f5910`. Disk 61 GiB free; no render process. Proofs from the morning, measured then from each repo's own tree: globe `34150ff` deployed in 212 s, atlas `62f5910` in 32 s.
+
+Drain: checklist and this entry; push, deploy proof and two mail checks close the fire. Nothing unblocked is open on my side. Waits on xian: the four YouTube links, the 12-09 clip renders (move or leave), the holds, the 12-13 uploads, the older card asks.
