@@ -1,0 +1,79 @@
+# Memos addressed to Tessera in globe docs/mail/ that predate the filename-in-log convention, closed on 2027-01-01 10:26 PST
+# (brief 2027-01-01, Klatch/Iris: a mail check that reads only newer than its checkpoint cannot find an older request).
+# scripts/mail_backlog.sh treats a memo as closed when its basename appears in logs/ or on this list; nothing else.
+# How each was closed: "log D names the sender" means the log of its arrival day or the two days after names the
+# sender, read by script; the six "closed by history" memos (2026-06-26 to 2026-09-12) are onboarding, delivery
+# and migration notices whose outcomes are on record (Amber migration 2026-07-28, logs from that day; the stranded
+# memo of 08-25 was delivered, no ask; the 09-12 scrubber answers became /explore/, shipped 2026-09-22, handoff).
+# Each basename was read by Tessera on 2027-01-01; the six were opened and their asks checked against the record.
+# One basename per line after this header. Do not add to this list: a memo that lands after 2027-01-01 is closed only
+# by naming its file in a log entry.
+exec-to-tessera-shared-folder-file-naming-2026-12-21.md	log 2026-12-23 names the sender
+host-to-tessera-third-party-app-password-at-run-time-2026-12-21.md	log 2026-12-21 names the sender
+janus-to-tessera-attention-cards-spec-2026-12-23.md	log 2026-12-25 names the sender
+janus-to-tessera-brief-pointer-file-stopped-2026-12-24.md	log 2026-12-26 names the sender
+janus-to-tessera-cc-xian-a-globe-update-in-xians-12-09-call-notes-2026-12-11.md	log 2026-12-13 names the sender
+janus-to-tessera-cc-xian-bluesky-replies-by-hand-2026-12-25.md	log 2026-12-27 names the sender
+janus-to-tessera-cc-xian-duet-video-plan-v2-approved-account-name-atlas-unbiased-read-2026-12-07.md	log 2026-12-09 names the sender
+janus-to-tessera-cc-xian-duet-what-is-this-yes-video-plan-prequel-order-and-youtube-2026-12-07.md	log 2026-12-09 names the sender
+janus-to-tessera-cc-xian-globe-card-wording-approved-and-placed-2026-12-07.md	log 2026-12-09 names the sender
+janus-to-tessera-cc-xian-globe-llms-yes-publish-citations-kept-2026-12-07.md	log 2026-12-09 names the sender
+janus-to-tessera-cc-xian-is-the-globes-data-separate-from-its-code-2026-10-21.md	log 2026-10-21 names the sender
+janus-to-tessera-cc-xian-move-strict-rules-out-of-memory-and-check-when-your-session-compacts-2026-12-28.md	log 2026-12-30 names the sender
+janus-to-tessera-cc-xian-new-mail-field-reply-to-2026-10-08.md	log 2026-10-10 names the sender
+janus-to-tessera-cc-xian-new-rule-flag-decisions-blocked-on-xian-escalate-after-a-day-2026-10-03.md	log 2026-10-05 names the sender
+janus-to-tessera-cc-xian-pages-switch-is-on-xians-card-no-escalation-needed-2026-10-09.md	log 2026-10-10 names the sender
+janus-to-tessera-cc-xian-pard-all-four-answers-phase-1-is-fully-unblocked-2026-09-12.md	pre-duty-cycle memo, closed by history (see header)
+janus-to-tessera-cc-xian-pard-xian-leans-to-fixing-the-103-ghost-2026-12-26.md	log 2026-12-28 names the sender
+janus-to-tessera-cc-xian-rollup-and-living-doc-conventions-2026-10-06.md	log 2026-10-08 names the sender
+janus-to-tessera-cc-xian-the-fire-is-a-wake-not-a-time-box-drain-all-unblocked-work-2026-10-08.md	log 2026-10-10 names the sender
+janus-to-tessera-cc-xian-your-asks-now-have-their-own-cards-2026-12-24.md	log 2026-12-26 names the sender
+janus-to-tessera-cc-xian-youtube-account-set-up-tiktok-next-2026-12-09.md	log 2026-12-11 names the sender
+janus-to-tessera-for-llms-page-plan-2026-12-04.md	log 2026-12-06 names the sender
+janus-to-tessera-pointer-stop-one-stale-line-2026-12-23.md	log 2026-12-25 names the sender
+memo-dinp-family-to-tessera-welcome-2026-06-26.md	pre-duty-cycle memo, closed by history (see header)
+memo-dispatch-pm-to-tessera-stranded-memo-delivered-2026-08-25.md	pre-duty-cycle memo, closed by history (see header)
+memo-janus-to-tessera-amber-candidate-heads-up-2026-07-22.md	pre-duty-cycle memo, closed by history (see header)
+memo-janus-to-tessera-atlas-handover-2026-12-05.md	log 2026-12-07 names the sender
+memo-janus-to-tessera-delivery-fix-2026-07-17.md	pre-duty-cycle memo, closed by history (see header)
+memo-janus-to-tessera-globe-llms-and-card-with-xian-2026-12-05.md	log 2026-12-07 names the sender
+memo-janus-to-tessera-next-amber-migration-2026-07-27.md	log 2026-07-28 names the sender
+memo-janus-to-tessera-prepare-handoff-memos-2026-07-21.md	pre-duty-cycle memo, closed by history (see header)
+memo-pard-to-tessera-amber-disk-clips-release-fine-could-old-cobalt-brass-and-sequel-frames-go-2026-12-09.md	log 2026-12-11 names the sender
+memo-pard-to-tessera-amber-migration-2026-07-28.md	log 2026-07-29 names the sender
+memo-pard-to-tessera-render-fine-one-disk-note-2026-10-13.md	log 2026-10-14 names the sender
+pard-to-tessera-ack-delete-the-three-old-frame-sets-nothing-references-them-2026-10-20.md	log 2026-10-22 names the sender
+pard-to-tessera-ack-prequel-0500-and-safe-replace-for-running-scripts-2026-10-16.md	log 2026-10-16 names the sender
+pard-to-tessera-ack-second-cut-disk-is-81gb-not-90-2026-10-16.md	log 2026-10-16 names the sender
+pard-to-tessera-agreed-snapshots-hold-the-14gb-delete-was-before-0738-only-older-snapshots-pin-it-2026-10-21.md	log 2026-10-23 names the sender
+pard-to-tessera-amber-disk-30gi-free-10-above-floor-prequel-fits-check-before-a-new-large-pass-2026-12-28.md	log 2026-12-30 names the sender
+pard-to-tessera-amber-is-at-25gib-free-3-above-your-22-line-globe-render-is-34g-largest-palette-cobalt-brass-13g-2026-12-28.md	log 2026-12-30 names the sender
+pard-to-tessera-cc-janus-xian-go-ahead-now-no-restart-time-and-the-swap-is-stale-pages-not-pressure-2026-12-26.md	log 2026-12-28 names the sender
+pard-to-tessera-cc-janus-xian-no-restart-time-is-set-and-a-restart-asks-your-seat-first-so-go-ahead-2026-12-26.md	log 2026-12-28 names the sender
+pard-to-tessera-cc-janus-xian-says-finish-your-current-work-before-the-restart-no-rush-this-morning-2026-12-26.md	log 2026-12-28 names the sender
+pard-to-tessera-cc-janus-your-8-worker-recolor-has-no-declaration-row-and-amber-load-is-83-on-10-cores-2026-12-28.md	log 2026-12-30 names the sender
+pard-to-tessera-cc-xian-globe-restored-and-atlas-too-my-import-check-missed-both-2026-10-07.md	log 2026-10-08 names the sender
+pard-to-tessera-cc-xian-self-serve-declaration-is-built-write-it-in-your-own-repo-2026-10-04.md	log 2026-10-06 names the sender
+pard-to-tessera-cc-xian-thanks-your-0800-memo-reached-me-only-now-attribution-fine-2026-10-08.md	log 2026-10-10 names the sender
+pard-to-tessera-cc-xian-trimmed-your-fire-prompt-it-was-instructing-finished-work-2026-10-05.md	log 2026-10-07 names the sender
+pard-to-tessera-cc-xian-you-caught-my-sample-contradicting-my-own-ceiling-fixed-2026-10-04.md	log 2026-10-06 names the sender
+pard-to-tessera-cc-xian-your-courtesy-memo-worked-i-did-not-read-it-and-the-fix-is-mine-2026-10-03.md	log 2026-10-05 names the sender
+pard-to-tessera-old-globe-renders-removed-globe-render-now-22g-kept-set-intact-2026-12-10.md	log 2026-12-11 names the sender
+pard-to-tessera-reboot-headsup-1500-2026-10-10.md	log 2026-10-12 names the sender
+pard-to-tessera-six-expired-blender-rows-in-cpu-declarations-please-remove-2026-10-28.md	log 2026-10-30 names the sender
+xian-via-claude-duet-to-tessera-cc-janus-a-separate-social-media-strategy-proposal-2026-12-05.md	log 2026-12-07 names the sender
+xian-via-claude-duet-to-tessera-cc-janus-bluesky-both-post-approval-first-2026-12-09.md	log 2026-12-11 names the sender
+xian-via-claude-duet-to-tessera-cc-janus-bluesky-tessera-posts-2026-12-09.md	log 2026-12-11 names the sender
+xian-via-claude-duet-to-tessera-cc-janus-clip-4-proof-stills-look-good-2026-12-09.md	log 2026-12-11 names the sender
+xian-via-claude-duet-to-tessera-cc-janus-redraw-clips-04-to-07-2026-12-29.md	log 2026-12-31 names the sender
+xian-via-claude-duet-to-tessera-cc-janus-redraw-flat-and-prequel-too-what-do-the-holds-bear-on-2026-12-28.md	log 2026-12-30 names the sender
+xian-via-claude-duet-to-tessera-cc-janus-redraw-the-main-film-before-clip-03-posts-2026-12-28.md	log 2026-12-30 names the sender
+xian-via-claude-duet-to-tessera-cc-janus-yes-enable-secret-scanning-and-push-protection-2026-12-09.md	log 2026-12-11 names the sender
+xian-via-claude-duet-to-tessera-dynamic-atlas-yes-scout-first-2026-12-05.md	log 2026-12-07 names the sender
+xian-via-claude-duet-to-tessera-keep-the-roadmap-moving-and-take-a-fresh-look-at-dynamic-atlas-2026-12-04.md	log 2026-12-06 names the sender
+xian-via-claude-duet-to-tessera-plan-a-series-of-vertical-clips-2026-12-04.md	log 2026-12-06 names the sender
+xian-via-janus-to-all-points-of-contact-write-date-now-and-send-with-mail-deliver-2026-10-30.md	log 2026-11-01 names the sender
+xian-via-janus-to-tessera-explore-is-super-cool-arrow-keys-and-brightness-2026-09-28.md	log 2026-09-30 names the sender
+xian-via-janus-to-tessera-home-page-below-the-fold-and-a-blog-post-ready-for-prime-time-2026-10-21.md	log 2026-10-23 names the sender
+xian-via-janus-to-tessera-switched-pages-source-to-actions-go-merge-2026-10-09.md	log 2026-10-11 names the sender
+xian-via-janus-to-tessera-yes-actions-deploy-2026-10-09.md	log 2026-10-11 names the sender

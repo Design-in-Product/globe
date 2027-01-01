@@ -208,6 +208,10 @@ for r in mediajunkie designinproduct atlas; do   # atlas added 2026-12-16 (brief
   lc=$(git -C "$c" ls-tree -r --name-only origin/main -- docs/mail | grep -ciE "$FAILKEY" || true); lcase=$((lcase+${lc:-0}))
 done
 echo "  addressed to tessera (shared key: to-/cc-tessera or to-all), newest 2:"; ls -t docs/mail | naming_me_key | head -2 | sed "s/^/    /"
+# Second arm (brief 2027-01-01, Klatch/Iris): the SINCE windows above cannot see
+# a memo older than their checkpoint; this reads the whole inbox against the
+# logs and the frozen pre-2027 closed list, with its own planted control.
+bash scripts/mail_backlog.sh 2>&1 | sed 's/^/  /'
 
 echo "--- brief age (threshold derived from the delivery record; newest of disk and the hub's latest page) ---"
 # Inline here until 12-21; now scripts/brief_age.sh, which a 12-case suite
