@@ -10,3 +10,9 @@ Sync: globe at `c122826`, atlas at `5932da0`; nothing new on either origin overn
 Fire check before the edits: clean, 86 lines, 0 failure labels, pages deployed for `c122826` (0 s), 25 of 25 pointers. Atlas: all 10 OK for `5932da0`. Disk 58 GiB free; no render process. Proofs from yesterday's 16:22, measured then from each repo's own tree: globe `c122826` deployed in 202 s, atlas `5932da0` in 43 s.
 
 Drain: checklist, the brief applied as the backlog arm with its closure list, this entry, CLAUDE.md step 5 and the handoff; push, deploy proof, fire check on the pushed commit and two mail checks close the fire. Nothing unblocked is open on my side. Waits on xian: the four YouTube links, the 12-09 clip renders (move or leave), the holds, the 12-13 uploads, the older card asks.
+
+## 16:24 PST, 16:22 fire
+
+Sync: globe already at `8ffe41c`, atlas at `d3bca1e`; nothing new on either origin since the morning push. Mail: CLEAN (all four clones, nothing naming me since 10:35). Brief: latest still names `/internal/briefs/2027-01-01-brief/`, applied at 10:22 (the backlog arm). Fire check: clean, 87 lines, 0 failure labels, pages deployed for `8ffe41c` (0 s), backlog line reads all 90 addressed memos traced, 25 of 25 pointers. Atlas: all 10 OK for `d3bca1e`. Disk 53 GiB free (58 this morning, nothing of mine writing; local snapshots churn); no render process. Proofs from the morning, measured then from each repo's own tree: globe `8ffe41c` deployed in 222 s, atlas `d3bca1e` in 32 s.
+
+Drain: checklist and this entry; push, deploy proof and two mail checks close the fire. Nothing unblocked is open on my side. Waits on xian: the four YouTube links, the 12-09 clip renders (move or leave), the holds, the 12-13 uploads, the older card asks.
